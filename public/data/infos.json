@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-11-28T12:21:40.597Z",
+  "fetchedAt": "2026-11-29T12:35:17.248Z",
   "ephemerides": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "events": [
       {
-        "year": 1979,
-        "text": "l'écrasement du vol Air New Zealand 901 sur les flancs du mont Erebus, en Antarctique, ne laisse aucun survivant parmi les 257 personnes à bord.",
+        "year": 2012,
+        "text": "l'Assemblée générale des Nations unies reconnaît la Palestine comme État observateur non-membre.",
         "kind": "event"
       },
       {
-        "year": 587,
-        "text": "les deux souverains mérovingiens Gontran, roi de Bourgogne, et son neveu Childebert II, roi d'Austrasie, signent à Andelot un traité de paix perpétuelle et d'union future des deux royaumes.",
+        "year": 1945,
+        "text": "fondation de la république populaire fédérative de Yougoslavie.",
         "kind": "event"
       },
       {
-        "year": 2023,
-        "text": "en Inde, les sauveteurs parviennent à libérer les 41 travailleurs piégés durant 16 jours dans le chantier d'un tunnel (photo), dans l'Uttarakhand.",
+        "year": 1830,
+        "text": "début de l'insurrection de Novembre, révolte des Polonais contre l'Empire russe.",
+        "kind": "event"
+      },
+      {
+        "year": 1226,
+        "text": "sacre de Saint Louis (miniature) en la cathédrale Notre-Dame de Reims.",
+        "kind": "event"
+      },
+      {
+        "year": 2021,
+        "text": "en Suède, Magdalena Andersson est réélue Première ministre par le Riksdag, cinq jours après avoir dû renoncer à sa première prise de fonction.",
         "kind": "event"
       },
       {
         "year": 2020,
-        "text": "au Nigeria, au moins 110 agriculteurs sont massacrés par Boko Haram et par l'État islamique à Koshobe.",
-        "kind": "event"
-      },
-      {
-        "year": 2018,
-        "text": "le Norvégien Magnus Carlsen conserve son titre de champion du monde d'échecs, face à l'Américain Fabiano Caruana.",
-        "kind": "event"
-      },
-      {
-        "year": 2013,
-        "text": "la comète C/2012 S1 (ISON) passe au plus proche du soleil (périhélie) et se désintègre.",
+        "text": "en Colombie, un site majeur de l'art rupestre est découvert dans la Serranía de La Lindosa, en Amazonie.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 2003,
-        "text": "Florian Lesieur, acteur et rappeur français.",
-        "kind": "birth"
-      },
-      {
-        "year": 1998,
-        "text": "Clara Mateo, footballeuse française.",
-        "kind": "birth"
-      },
-      {
         "year": 1996,
-        "text": "Isaïa Cordinier, basketteur français.",
+        "text": "Gonçalo Guedes, footballeur portugais.",
         "kind": "birth"
       },
       {
-        "year": 1993,
-        "text": "Shiann Darkangelo, joueuse de hockey américaine.",
+        "year": 1995,
+        "text": "Paul Mirabel, humoriste français.",
+        "kind": "birth"
+      },
+      {
+        "year": 1995,
+        "text": "Jérémie Nouar, boxeur français.",
+        "kind": "birth"
+      },
+      {
+        "year": 1994,
+        "text": "Julius Randle, basketteur américain.",
         "kind": "birth"
       },
       {
         "year": 1990,
-        "text": "Dedryck Boyata, footballeur belge.",
+        "text": "Andrej Šustr, hockeyeur sur glace tchèque.",
         "kind": "birth"
       },
       {
-        "year": 1990,
-        "text": "Edis, chanteur turc.",
+        "year": 1989,
+        "text": "Jared Spurgeon, hockeyeur sur glace canadien.",
         "kind": "birth"
       }
     ]
