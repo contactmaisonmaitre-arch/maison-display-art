@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-11-29T12:35:17.248Z",
+  "fetchedAt": "2026-11-30T14:27:13.262Z",
   "ephemerides": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "events": [
       {
-        "year": 2012,
-        "text": "l'Assemblée générale des Nations unies reconnaît la Palestine comme État observateur non-membre.",
+        "year": 1975,
+        "text": "le Dahomey adopte le nom de république populaire du Bénin quinze ans après son indépendance.",
         "kind": "event"
       },
       {
-        "year": 1945,
-        "text": "fondation de la république populaire fédérative de Yougoslavie.",
+        "year": 1961,
+        "text": "U Thant est élu secrétaire général des Nations unies.",
         "kind": "event"
       },
       {
-        "year": 1830,
-        "text": "début de l'insurrection de Novembre, révolte des Polonais contre l'Empire russe.",
+        "year": 1918,
+        "text": "vingt-et-un jours après l'abdication du kaiser Guillaume II, celle du roi Guillaume II de Wurtemberg (photo) met fin à toute monarchie dans une Allemagne désormais républicaine.",
         "kind": "event"
       },
       {
-        "year": 1226,
-        "text": "sacre de Saint Louis (miniature) en la cathédrale Notre-Dame de Reims.",
+        "year": 2023,
+        "text": "Les emballages jetables sont interdits dans tous les fast-foods de France. Les enseignes devront désormais proposer de la vaisselle réutilisable.",
         "kind": "event"
       },
       {
         "year": 2021,
-        "text": "en Suède, Magdalena Andersson est réélue Première ministre par le Riksdag, cinq jours après avoir dû renoncer à sa première prise de fonction.",
+        "text": "à l'occasion du 55e anniversaire de son indépendance et de son jour de fête nationale, la Barbade met fin à son statut de royaume du Commonwealth pour devenir une république.",
         "kind": "event"
       },
       {
-        "year": 2020,
-        "text": "en Colombie, un site majeur de l'art rupestre est découvert dans la Serranía de La Lindosa, en Amazonie.",
+        "year": 2018,
+        "text": "en Argentine, ouverture du sommet du G20, qui se déroule jusqu'au 1er décembre 2018 à Buenos Aires,.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 1996,
-        "text": "Gonçalo Guedes, footballeur portugais.",
-        "kind": "birth"
-      },
-      {
         "year": 1995,
-        "text": "Paul Mirabel, humoriste français.",
+        "text": "Najwa Dassalm, gymnaste artistique marocaine.",
         "kind": "birth"
       },
       {
-        "year": 1995,
-        "text": "Jérémie Nouar, boxeur français.",
+        "year": 1992,
+        "text": "Koffi Djidji, footballeur franco-ivoirien.",
         "kind": "birth"
       },
       {
-        "year": 1994,
-        "text": "Julius Randle, basketteur américain.",
+        "year": 1991,
+        "text": "Romain Filstroff dit Monté, vidéaste de vulgarisation linguistique français.",
         "kind": "birth"
       },
       {
         "year": 1990,
-        "text": "Andrej Šustr, hockeyeur sur glace tchèque.",
+        "text": "Magnus Carlsen, joueur d'échecs norvégien.",
         "kind": "birth"
       },
       {
         "year": 1989,
-        "text": "Jared Spurgeon, hockeyeur sur glace canadien.",
+        "text": "Dieylani Fall, footballeur sénégalais.",
+        "kind": "birth"
+      },
+      {
+        "year": 1989,
+        "text": "Cody Goloubef, hockeyeur sur glace canadien.",
         "kind": "birth"
       }
     ]
