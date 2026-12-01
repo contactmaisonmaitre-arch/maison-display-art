@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-11-30T14:27:13.262Z",
+  "fetchedAt": "2026-12-01T21:57:09.071Z",
   "ephemerides": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "events": [
       {
-        "year": 1975,
-        "text": "le Dahomey adopte le nom de république populaire du Bénin quinze ans après son indépendance.",
-        "kind": "event"
-      },
-      {
-        "year": 1961,
-        "text": "U Thant est élu secrétaire général des Nations unies.",
+        "year": 1990,
+        "text": "jonction des tunnels de service du tunnel sous la Manche.",
         "kind": "event"
       },
       {
         "year": 1918,
-        "text": "vingt-et-un jours après l'abdication du kaiser Guillaume II, celle du roi Guillaume II de Wurtemberg (photo) met fin à toute monarchie dans une Allemagne désormais républicaine.",
+        "text": "la Transylvanie austro-hongroise est rattachée à la Roumanie, choix entériné en juin 1920 par le traité de Trianon qui réduit le territoire de la Hongrie.",
         "kind": "event"
       },
       {
-        "year": 2023,
-        "text": "Les emballages jetables sont interdits dans tous les fast-foods de France. Les enseignes devront désormais proposer de la vaisselle réutilisable.",
+        "year": 1640,
+        "text": "le Portugal regagne son indépendance vis-à-vis de l'Espagne et Jean IV devient roi.",
         "kind": "event"
       },
       {
-        "year": 2021,
-        "text": "à l'occasion du 55e anniversaire de son indépendance et de son jour de fête nationale, la Barbade met fin à son statut de royaume du Commonwealth pour devenir une république.",
+        "year": 2024,
+        "text": "prise de fonction de la Commission von der Leyen II.",
         "kind": "event"
       },
       {
-        "year": 2018,
-        "text": "en Argentine, ouverture du sommet du G20, qui se déroule jusqu'au 1er décembre 2018 à Buenos Aires,.",
+        "year": 2020,
+        "text": "Effondrement du radiotélescope d'Arecibo (Porto Rico)",
+        "kind": "event"
+      },
+      {
+        "year": 2020,
+        "text": "atterrissage réussi de la sonde spatiale chinoise Chang'e 5, visant à prélever des échantillons de la Lune dans l'océan des Tempêtes ; elle avait été lancée le 23 novembre.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 1995,
-        "text": "Najwa Dassalm, gymnaste artistique marocaine.",
+        "year": 2001,
+        "text": "Aiko de Toshi (敬宮愛子内親王), prince héritier japonais.",
         "kind": "birth"
       },
       {
-        "year": 1992,
-        "text": "Koffi Djidji, footballeur franco-ivoirien.",
+        "year": 1998,
+        "text": "Devon Bagby (it), acteur américain.",
         "kind": "birth"
       },
       {
-        "year": 1991,
-        "text": "Romain Filstroff dit Monté, vidéaste de vulgarisation linguistique français.",
+        "year": 1998,
+        "text": "Joaquin Pereyra (it), footballeur argentin.",
         "kind": "birth"
       },
       {
-        "year": 1990,
-        "text": "Magnus Carlsen, joueur d'échecs norvégien.",
+        "year": 1997,
+        "text": "Ismaël Bennacer, footballeur français",
         "kind": "birth"
       },
       {
-        "year": 1989,
-        "text": "Dieylani Fall, footballeur sénégalais.",
+        "year": 1996,
+        "text": "Chiara Di Battista (it), gymnaste italienne.",
         "kind": "birth"
       },
       {
-        "year": 1989,
-        "text": "Cody Goloubef, hockeyeur sur glace canadien.",
+        "year": 1996,
+        "text": "Zoë Straub, chanteuse et actrice autrichienne.",
         "kind": "birth"
       }
     ]
