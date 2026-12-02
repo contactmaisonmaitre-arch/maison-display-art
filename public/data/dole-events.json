@@ -1,12 +1,84 @@
 {
   "source": "https://www.sortiradole.fr/",
-  "fetchedAt": "2026-11-30T17:20:38.738Z",
+  "fetchedAt": "2026-12-02T00:12:43.994Z",
   "facts": [
     {
+      "emoji": "👨‍👩‍👧",
+      "title": "Cycle d'éveil à la nature",
+      "body": "Mercredi 02 déc. à Dole · Maison de la Parentalité.",
+      "date": "2026-12-02"
+    },
+    {
+      "emoji": "🥖",
+      "title": "MARCHE DE NOËL",
+      "body": "Mercredi 02 déc. à Dole · Maison des Orphelins.",
+      "date": "2026-12-02"
+    },
+    {
       "emoji": "📍",
-      "title": "La Guinguette de Noël",
-      "body": "Lundi 30 nov. à Dole · La Commanderie.",
-      "date": "2026-11-30"
+      "title": "Descente aux lampions",
+      "body": "Vendredi 04 déc. à Dole ·.",
+      "date": "2026-12-04"
+    },
+    {
+      "emoji": "👨‍👩‍👧",
+      "title": "Le Manège enfants",
+      "body": "Vendredi 04 déc. à Dole · Place aux Fleurs.",
+      "date": "2026-12-04"
+    },
+    {
+      "emoji": "📍",
+      "title": "La Patinoire de Noël",
+      "body": "Vendredi 04 déc. à Dole · Place Nationale.",
+      "date": "2026-12-04"
+    },
+    {
+      "emoji": "📍",
+      "title": "Le Village de Noël",
+      "body": "Vendredi 04 déc. à Dole · Place Nationale.",
+      "date": "2026-12-04"
+    },
+    {
+      "emoji": "📍",
+      "title": "Les Boutiques Éphémères de Noël",
+      "body": "Vendredi 04 déc. à Dole · Centre-Ville.",
+      "date": "2026-12-04"
+    },
+    {
+      "emoji": "📍",
+      "title": "La Boîte aux Lettres du Père Noël",
+      "body": "Vendredi 04 déc. à Dole · Place du 8 Mai 1945.",
+      "date": "2026-12-04"
+    },
+    {
+      "emoji": "📍",
+      "title": "Comment les droits contribuent à la cohésion sociale : droist sociaux, droits environnementaux, droiits à l'éducation",
+      "body": "Mercredi 09 déc. à Dole · Salle des Commards.",
+      "date": "2026-12-09"
+    },
+    {
+      "emoji": "🎶",
+      "title": "Concert de Noel",
+      "body": "Vendredi 11 déc. à Dole · Eglise.",
+      "date": "2026-12-11"
+    },
+    {
+      "emoji": "☕",
+      "title": "Café Diabète",
+      "body": "Samedi 12 déc. à Dole · Espace Santé Dole Nord Jura.",
+      "date": "2026-12-12"
+    },
+    {
+      "emoji": "📚",
+      "title": "Le Bus Micro-Folie ouvre ses portes",
+      "body": "Mercredi 16 déc. à Tavaux · Médiathèque de Tavaux.",
+      "date": "2026-12-16"
+    },
+    {
+      "emoji": "👨‍👩‍👧",
+      "title": "Atelier Famille : Chocolat",
+      "body": "Mercredi 30 déc. à Dole · Maison Natale de Louis Pasteur.",
+      "date": "2026-12-30"
     }
   ]
 }
