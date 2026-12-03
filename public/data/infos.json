@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-01T21:57:09.071Z",
+  "fetchedAt": "2026-12-03T03:07:39.876Z",
   "ephemerides": {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "events": [
       {
-        "year": 1990,
-        "text": "jonction des tunnels de service du tunnel sous la Manche.",
+        "year": 2007,
+        "text": "en Sicile, Daniele Emanuello, chef de la mafia Cosa nostra, est abattu par la police lors de l'assaut de sa cachette.",
         "kind": "event"
       },
       {
-        "year": 1918,
-        "text": "la Transylvanie austro-hongroise est rattachée à la Roumanie, choix entériné en juin 1920 par le traité de Trianon qui réduit le territoire de la Hongrie.",
-        "kind": "event"
-      },
-      {
-        "year": 1640,
-        "text": "le Portugal regagne son indépendance vis-à-vis de l'Espagne et Jean IV devient roi.",
+        "year": 1810,
+        "text": "le Royaume-Uni prend l'île Maurice, alors nommée « île de France » (carte), aux Français.",
         "kind": "event"
       },
       {
         "year": 2024,
-        "text": "prise de fonction de la Commission von der Leyen II.",
+        "text": "le petit astéroïde 2024 XA1 se désintègre au-dessus de la Sibérie et devient ainsi le onzième détecté et suivi dans l'espace avant sa chute sur Terre et le quatrième en 2024.",
         "kind": "event"
       },
       {
-        "year": 2020,
-        "text": "Effondrement du radiotélescope d'Arecibo (Porto Rico)",
+        "year": 2011,
+        "text": "concours Eurovision de la chanson junior.",
         "kind": "event"
       },
       {
-        "year": 2020,
-        "text": "atterrissage réussi de la sonde spatiale chinoise Chang'e 5, visant à prélever des échantillons de la Lune dans l'océan des Tempêtes ; elle avait été lancée le 23 novembre.",
+        "year": 2007,
+        "text": "Daniele Emanuello, chef de la mafia Cosa nostra, est tué dans une rixe avec les forces de l'ordre.",
+        "kind": "event"
+      },
+      {
+        "year": 2003,
+        "text": "premier vol du Honda HA-420 HondaJet.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 2001,
-        "text": "Aiko de Toshi (敬宮愛子内親王), prince héritier japonais.",
+        "year": 2005,
+        "text": "Sverre Magnus de Norvège, prince de Norvège.",
         "kind": "birth"
       },
       {
-        "year": 1998,
-        "text": "Devon Bagby (it), acteur américain.",
+        "year": 1995,
+        "text": "Angèle (Angèle Van Laeken dite), chanteuse belge.",
         "kind": "birth"
       },
       {
-        "year": 1998,
-        "text": "Joaquin Pereyra (it), footballeur argentin.",
+        "year": 1995,
+        "text": "Anna Iriyama (入山 杏奈), chanteuse et actrice japonaise.",
         "kind": "birth"
       },
       {
-        "year": 1997,
-        "text": "Ismaël Bennacer, footballeur français",
+        "year": 1994,
+        "text": "Jake Torenzo Austin, acteur américain.",
         "kind": "birth"
       },
       {
-        "year": 1996,
-        "text": "Chiara Di Battista (it), gymnaste italienne.",
+        "year": 1994,
+        "text": "Vaimalama Chaves, miss France 2019.",
         "kind": "birth"
       },
       {
-        "year": 1996,
-        "text": "Zoë Straub, chanteuse et actrice autrichienne.",
+        "year": 1994,
+        "text": "Lil Baby, rappeur américain.",
         "kind": "birth"
       }
     ]
