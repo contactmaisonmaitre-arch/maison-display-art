@@ -1,23 +1,23 @@
 {
   "source": "https://www.sortiradole.fr/",
-  "fetchedAt": "2026-12-02T00:12:43.994Z",
+  "fetchedAt": "2026-12-03T05:29:46.301Z",
   "facts": [
     {
-      "emoji": "👨‍👩‍👧",
-      "title": "Cycle d'éveil à la nature",
-      "body": "Mercredi 02 déc. à Dole · Maison de la Parentalité.",
-      "date": "2026-12-02"
-    },
-    {
-      "emoji": "🥖",
-      "title": "MARCHE DE NOËL",
-      "body": "Mercredi 02 déc. à Dole · Maison des Orphelins.",
-      "date": "2026-12-02"
+      "emoji": "🎨",
+      "title": "EXPOSITION VENTE D'ARTISANAT MALGACHE",
+      "body": "Vendredi 04 déc. à Dole · Le Temple.",
+      "date": "2026-12-04"
     },
     {
       "emoji": "📍",
-      "title": "Descente aux lampions",
-      "body": "Vendredi 04 déc. à Dole ·.",
+      "title": "La Boîte aux Lettres du Père Noël",
+      "body": "Vendredi 04 déc. à Dole · Place du 8 Mai 1945.",
+      "date": "2026-12-04"
+    },
+    {
+      "emoji": "📍",
+      "title": "Les Boutiques Éphémères de Noël",
+      "body": "Vendredi 04 déc. à Dole · Centre-Ville.",
       "date": "2026-12-04"
     },
     {
@@ -39,46 +39,40 @@
       "date": "2026-12-04"
     },
     {
-      "emoji": "📍",
-      "title": "Les Boutiques Éphémères de Noël",
-      "body": "Vendredi 04 déc. à Dole · Centre-Ville.",
-      "date": "2026-12-04"
-    },
-    {
-      "emoji": "📍",
-      "title": "La Boîte aux Lettres du Père Noël",
-      "body": "Vendredi 04 déc. à Dole · Place du 8 Mai 1945.",
-      "date": "2026-12-04"
-    },
-    {
-      "emoji": "📍",
-      "title": "Comment les droits contribuent à la cohésion sociale : droist sociaux, droits environnementaux, droiits à l'éducation",
-      "body": "Mercredi 09 déc. à Dole · Salle des Commards.",
-      "date": "2026-12-09"
+      "emoji": "🥖",
+      "title": "Marché de Noël de l’EHPAD Saint Joseph",
+      "body": "Samedi 05 déc. à Dole ·.",
+      "date": "2026-12-05"
     },
     {
       "emoji": "🎶",
-      "title": "Concert de Noel",
-      "body": "Vendredi 11 déc. à Dole · Eglise.",
+      "title": "Concert de Noël - Duo Recuerdos, les plus beaux chefs-d'oeuvre classiques et sud-américains",
+      "body": "Dimanche 06 déc. à Dole · Eglise Sacré-Coeur.",
+      "date": "2026-12-06"
+    },
+    {
+      "emoji": "📍",
+      "title": "Loto de fin d'année",
+      "body": "Mercredi 09 déc. à Tavaux · Salle Gérard Philipe.",
+      "date": "2026-12-09"
+    },
+    {
+      "emoji": "📍",
+      "title": "Laurent Gerra",
+      "body": "Jeudi 10 déc. à Dole · La Commanderie.",
+      "date": "2026-12-10"
+    },
+    {
+      "emoji": "📍",
+      "title": "Soirée des Illuminations",
+      "body": "Vendredi 11 déc. à Tavaux · Gymnase Pierre Mendes.",
       "date": "2026-12-11"
     },
     {
-      "emoji": "☕",
-      "title": "Café Diabète",
-      "body": "Samedi 12 déc. à Dole · Espace Santé Dole Nord Jura.",
-      "date": "2026-12-12"
-    },
-    {
-      "emoji": "📚",
-      "title": "Le Bus Micro-Folie ouvre ses portes",
-      "body": "Mercredi 16 déc. à Tavaux · Médiathèque de Tavaux.",
-      "date": "2026-12-16"
-    },
-    {
-      "emoji": "👨‍👩‍👧",
-      "title": "Atelier Famille : Chocolat",
-      "body": "Mercredi 30 déc. à Dole · Maison Natale de Louis Pasteur.",
-      "date": "2026-12-30"
+      "emoji": "📍",
+      "title": "Visite guidée, Dole s’illumine",
+      "body": "Mercredi 23 déc. à Dole · Dole Tourisme.",
+      "date": "2026-12-23"
     }
   ]
 }
