@@ -1,29 +1,11 @@
 {
   "source": "https://www.sortiradole.fr/",
-  "fetchedAt": "2026-12-03T05:29:46.301Z",
+  "fetchedAt": "2026-12-04T06:17:43.100Z",
   "facts": [
     {
-      "emoji": "🎨",
-      "title": "EXPOSITION VENTE D'ARTISANAT MALGACHE",
-      "body": "Vendredi 04 déc. à Dole · Le Temple.",
-      "date": "2026-12-04"
-    },
-    {
-      "emoji": "📍",
-      "title": "La Boîte aux Lettres du Père Noël",
-      "body": "Vendredi 04 déc. à Dole · Place du 8 Mai 1945.",
-      "date": "2026-12-04"
-    },
-    {
-      "emoji": "📍",
-      "title": "Les Boutiques Éphémères de Noël",
-      "body": "Vendredi 04 déc. à Dole · Centre-Ville.",
-      "date": "2026-12-04"
-    },
-    {
-      "emoji": "👨‍👩‍👧",
-      "title": "Le Manège enfants",
-      "body": "Vendredi 04 déc. à Dole · Place aux Fleurs.",
+      "emoji": "🍷",
+      "title": "12ème Nuit des Bars de Nowel",
+      "body": "Vendredi 04 déc. à Dole ·.",
       "date": "2026-12-04"
     },
     {
@@ -34,45 +16,45 @@
     },
     {
       "emoji": "📍",
+      "title": "Les Boutiques Éphémères de Noël",
+      "body": "Vendredi 04 déc. à Dole · Centre-Ville.",
+      "date": "2026-12-04"
+    },
+    {
+      "emoji": "📍",
       "title": "Le Village de Noël",
       "body": "Vendredi 04 déc. à Dole · Place Nationale.",
       "date": "2026-12-04"
     },
     {
-      "emoji": "🥖",
-      "title": "Marché de Noël de l’EHPAD Saint Joseph",
-      "body": "Samedi 05 déc. à Dole ·.",
-      "date": "2026-12-05"
+      "emoji": "👨‍👩‍👧",
+      "title": "Le Manège enfants",
+      "body": "Vendredi 04 déc. à Dole · Place aux Fleurs.",
+      "date": "2026-12-04"
     },
     {
-      "emoji": "🎶",
-      "title": "Concert de Noël - Duo Recuerdos, les plus beaux chefs-d'oeuvre classiques et sud-américains",
-      "body": "Dimanche 06 déc. à Dole · Eglise Sacré-Coeur.",
-      "date": "2026-12-06"
-    },
-    {
-      "emoji": "📍",
-      "title": "Loto de fin d'année",
-      "body": "Mercredi 09 déc. à Tavaux · Salle Gérard Philipe.",
+      "emoji": "🎉",
+      "title": "NOEL A LA FERME",
+      "body": "Mercredi 09 déc. à Foucherans · Salle des Fêtes de Foucherans.",
       "date": "2026-12-09"
     },
     {
       "emoji": "📍",
-      "title": "Laurent Gerra",
-      "body": "Jeudi 10 déc. à Dole · La Commanderie.",
-      "date": "2026-12-10"
+      "title": "Noël des Animaux à la SPA de Dole et sa région",
+      "body": "Samedi 12 déc. à Biarne · SPA de Dole.",
+      "date": "2026-12-12"
     },
     {
-      "emoji": "📍",
-      "title": "Soirée des Illuminations",
-      "body": "Vendredi 11 déc. à Tavaux · Gymnase Pierre Mendes.",
-      "date": "2026-12-11"
+      "emoji": "🎨",
+      "title": "Les RDV de l'Histoire de Dole : Anselme de Marenches et les siens, au service du prince",
+      "body": "Mardi 15 déc. à Dole · Musée des Beaux-Arts.",
+      "date": "2026-12-15"
     },
     {
-      "emoji": "📍",
-      "title": "Visite guidée, Dole s’illumine",
-      "body": "Mercredi 23 déc. à Dole · Dole Tourisme.",
-      "date": "2026-12-23"
+      "emoji": "🎭",
+      "title": "Grand spectacle de Noël",
+      "body": "Dimanche 20 déc. à Dole · Le Pasquier.",
+      "date": "2026-12-20"
     }
   ]
 }
