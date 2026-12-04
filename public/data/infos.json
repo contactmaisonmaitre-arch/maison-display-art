@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-03T03:07:39.876Z",
+  "fetchedAt": "2026-12-04T04:48:44.439Z",
   "ephemerides": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "events": [
       {
-        "year": 2007,
-        "text": "en Sicile, Daniele Emanuello, chef de la mafia Cosa nostra, est abattu par la police lors de l'assaut de sa cachette.",
+        "year": 1926,
+        "text": "inauguration du nouveau bâtiment du Bauhaus transféré à Dessau-Roßlau.",
         "kind": "event"
       },
       {
-        "year": 1810,
-        "text": "le Royaume-Uni prend l'île Maurice, alors nommée « île de France » (carte), aux Français.",
+        "year": 1563,
+        "text": "fin du concile de Trente (tableau).",
         "kind": "event"
       },
       {
-        "year": 2024,
-        "text": "le petit astéroïde 2024 XA1 se désintègre au-dessus de la Sibérie et devient ainsi le onzième détecté et suivi dans l'espace avant sa chute sur Terre et le quatrième en 2024.",
+        "year": 2018,
+        "text": "la mission de la NASA OSIRIS-REx atteint l’astéroïde Bénou.",
         "kind": "event"
       },
       {
-        "year": 2011,
-        "text": "concours Eurovision de la chanson junior.",
+        "year": 1999,
+        "text": "mariage du prince Philippe de Belgique et de Mathilde d'Udekem d'Acoz.",
         "kind": "event"
       },
       {
-        "year": 2007,
-        "text": "Daniele Emanuello, chef de la mafia Cosa nostra, est tué dans une rixe avec les forces de l'ordre.",
+        "year": 1996,
+        "text": "lancement de Mars Pathfinder.",
         "kind": "event"
       },
       {
-        "year": 2003,
-        "text": "premier vol du Honda HA-420 HondaJet.",
+        "year": 1995,
+        "text": "le ministre français des sports et ancien athlète Guy Drut dévoile le nom du grand stade construit à Saint-Denis d'abord pour le Mondial de football de 1998 (finalement \"Stade de France\").",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 2005,
-        "text": "Sverre Magnus de Norvège, prince de Norvège.",
+        "year": 1997,
+        "text": "Maxime Lopez, footballeur français.",
         "kind": "birth"
       },
       {
-        "year": 1995,
-        "text": "Angèle (Angèle Van Laeken dite), chanteuse belge.",
-        "kind": "birth"
-      },
-      {
-        "year": 1995,
-        "text": "Anna Iriyama (入山 杏奈), chanteuse et actrice japonaise.",
+        "year": 1996,
+        "text": "Diogo Jota, footballeur portugais.",
         "kind": "birth"
       },
       {
         "year": 1994,
-        "text": "Jake Torenzo Austin, acteur américain.",
+        "text": "Déborah Lukumuena, actrice française.",
         "kind": "birth"
       },
       {
         "year": 1994,
-        "text": "Vaimalama Chaves, miss France 2019.",
+        "text": "Leandro Trossard, footballeur belge.",
         "kind": "birth"
       },
       {
-        "year": 1994,
-        "text": "Lil Baby, rappeur américain.",
+        "year": 1992,
+        "text": "Jin, chanteur sud-coréen.",
+        "kind": "birth"
+      },
+      {
+        "year": 1991,
+        "text": "Lomepal, rappeur et chanteur français.",
         "kind": "birth"
       }
     ]

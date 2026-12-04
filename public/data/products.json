@@ -1,7 +1,20 @@
 {
   "source": "https://maisonmaitre.com",
-  "fetchedAt": "2026-11-29T12:35:13.361Z",
+  "fetchedAt": "2026-12-04T04:48:40.532Z",
   "products": [
+    {
+      "handle": "petit-colis-cadeau-maison-maitre",
+      "name": "Petit coffret cadeau Maison Maitre",
+      "cat": "Maison Maitre",
+      "type": "coffret",
+      "notes": "Un joli colis à offrir, préparé à la boutique.",
+      "price": "18 €",
+      "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/petit-coffret-cadeau-maison-maitre.jpg?v=1796304323",
+      "available": true,
+      "vendor": "Maison Maitre",
+      "createdAt": "2026-12-03",
+      "online": true
+    },
     {
       "handle": "instant-present",
       "name": "Instant Présent",
@@ -1790,7 +1803,7 @@
       "type": "accessoire",
       "notes": "Un tote bag en coton bio, avec l’illustration Maison Maitre.",
       "price": "29 €",
-      "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/eco-tote-bag-oyster-front-67f4179c59483.png?v=1778012350",
+      "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/eco-tote-bag-oyster-front-6b11764c9198c.jpg?v=1796306514",
       "available": true,
       "vendor": "Maison Maitre",
       "createdAt": "2025-04-07",
@@ -1879,7 +1892,7 @@
       "name": "Altiplano, café de spécialité Pérou-Honduras",
       "cat": "Café des Maitre",
       "type": "café",
-      "notes": "Altiplano, votre rendez-vous café Une tasse ronde et gourmande, au profil praliné,…",
+      "notes": "Doux, rond, praliné.",
       "price": "11,50 € · 250 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/cafe-des-maitre-altiplano-2000.jpg?v=1794411149",
       "available": true,
