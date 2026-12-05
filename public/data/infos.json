@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-04T04:48:44.439Z",
+  "fetchedAt": "2026-12-05T12:36:58.079Z",
   "ephemerides": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "events": [
       {
-        "year": 1926,
-        "text": "inauguration du nouveau bâtiment du Bauhaus transféré à Dessau-Roßlau.",
+        "year": 2013,
+        "text": "après des combats inter-religieux meurtriers à Bangui, la résolution 2127 du Conseil de sécurité des Nations unies met en place la MISCA en République centrafricaine.",
         "kind": "event"
       },
       {
-        "year": 1563,
-        "text": "fin du concile de Trente (tableau).",
+        "year": 1492,
+        "text": "Christophe Colomb découvre l'île d'Hispaniola.",
         "kind": "event"
       },
       {
-        "year": 2018,
-        "text": "la mission de la NASA OSIRIS-REx atteint l’astéroïde Bénou.",
+        "year": 633,
+        "text": "début du IVe concile de Tolède dans le royaume wisigoth.",
         "kind": "event"
       },
       {
-        "year": 1999,
-        "text": "mariage du prince Philippe de Belgique et de Mathilde d'Udekem d'Acoz.",
+        "year": 2024,
+        "text": "en Syrie, la ville de Hama est prise par les rebelles.",
         "kind": "event"
       },
       {
-        "year": 1996,
-        "text": "lancement de Mars Pathfinder.",
+        "year": 2020,
+        "text": "la sonde spatiale japonaise Hayabusa 2, lancée en 2014, largue sur Terre une capsule avec des échantillons de l'astéroïde (162173) Ryugu.",
         "kind": "event"
       },
       {
-        "year": 1995,
-        "text": "le ministre français des sports et ancien athlète Guy Drut dévoile le nom du grand stade construit à Saint-Denis d'abord pour le Mondial de football de 1998 (finalement \"Stade de France\").",
+        "year": 2014,
+        "text": "arrestation de l'ancien ministre chinois Zhou Yongkang.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 1997,
-        "text": "Maxime Lopez, footballeur français.",
+        "year": 2006,
+        "text": "Ava Kolker, actrice américaine.",
         "kind": "birth"
       },
       {
-        "year": 1996,
-        "text": "Diogo Jota, footballeur portugais.",
+        "year": 1998,
+        "text": "Vincent Claude, acteur français.",
         "kind": "birth"
       },
       {
-        "year": 1994,
-        "text": "Déborah Lukumuena, actrice française.",
+        "year": 1998,
+        "text": "Randal Kolo Muani, footballeur français.",
         "kind": "birth"
       },
       {
-        "year": 1994,
-        "text": "Leandro Trossard, footballeur belge.",
+        "year": 1995,
+        "text": "Levy Rozman, joueur d'échecs américain.",
         "kind": "birth"
       },
       {
         "year": 1992,
-        "text": "Jin, chanteur sud-coréen.",
+        "text": "Nathan Beaulieu, hockeyeur sur glace canadien.",
         "kind": "birth"
       },
       {
-        "year": 1991,
-        "text": "Lomepal, rappeur et chanteur français.",
+        "year": 1992,
+        "text": "Hornet la Frappe (Mounir Ben Chettouh dit), rappeur français.",
         "kind": "birth"
       }
     ]
