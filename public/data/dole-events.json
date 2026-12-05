@@ -1,60 +1,102 @@
 {
   "source": "https://www.sortiradole.fr/",
-  "fetchedAt": "2026-12-04T06:17:43.100Z",
+  "fetchedAt": "2026-12-05T14:39:00.871Z",
   "facts": [
     {
-      "emoji": "🍷",
-      "title": "12ème Nuit des Bars de Nowel",
-      "body": "Vendredi 04 déc. à Dole ·.",
-      "date": "2026-12-04"
-    },
-    {
-      "emoji": "📍",
-      "title": "La Patinoire de Noël",
-      "body": "Vendredi 04 déc. à Dole · Place Nationale.",
-      "date": "2026-12-04"
-    },
-    {
-      "emoji": "📍",
-      "title": "Les Boutiques Éphémères de Noël",
-      "body": "Vendredi 04 déc. à Dole · Centre-Ville.",
-      "date": "2026-12-04"
-    },
-    {
-      "emoji": "📍",
-      "title": "Le Village de Noël",
-      "body": "Vendredi 04 déc. à Dole · Place Nationale.",
-      "date": "2026-12-04"
-    },
-    {
       "emoji": "👨‍👩‍👧",
-      "title": "Le Manège enfants",
-      "body": "Vendredi 04 déc. à Dole · Place aux Fleurs.",
-      "date": "2026-12-04"
-    },
-    {
-      "emoji": "🎉",
-      "title": "NOEL A LA FERME",
-      "body": "Mercredi 09 déc. à Foucherans · Salle des Fêtes de Foucherans.",
-      "date": "2026-12-09"
+      "title": "Jeux en famille avec la Ludothèque du Grand Dole",
+      "body": "Samedi 05 déc. à Dole · Maison de la Parentalité.",
+      "date": "2026-12-05"
     },
     {
       "emoji": "📍",
-      "title": "Noël des Animaux à la SPA de Dole et sa région",
-      "body": "Samedi 12 déc. à Biarne · SPA de Dole.",
-      "date": "2026-12-12"
+      "title": "VENEZ EN BUS, C'EST GRATUIT",
+      "body": "Samedi 05 déc. à Grand Dole · Centre-Ville.",
+      "date": "2026-12-05"
+    },
+    {
+      "emoji": "☕",
+      "title": "CAFÉ RÉPARATION & DÉBROUILLE INFORMATIQUE",
+      "body": "Samedi 05 déc. à Dole · MJC - Maison des Jeunes et de la Culture.",
+      "date": "2026-12-05"
+    },
+    {
+      "emoji": "📍",
+      "title": "Journée Nationale d’Hommage aux « Morts pour la France » pendant la Guerre d’Algérie et les Combats du Maroc et de la Tunisie",
+      "body": "Samedi 05 déc. à Dole · Cimetière de Landon.",
+      "date": "2026-12-05"
+    },
+    {
+      "emoji": "📍",
+      "title": "TELETHON 2026",
+      "body": "Samedi 05 déc. à Tavaux · Salle Gérard Philipe.",
+      "date": "2026-12-05"
+    },
+    {
+      "emoji": "📍",
+      "title": "Bourse aux jouets, à la puériculture et aux vêtements",
+      "body": "Samedi 05 déc. à Tavaux · Salle Gérard Philipe.",
+      "date": "2026-12-05"
+    },
+    {
+      "emoji": "📍",
+      "title": "The Amy Winehouse Band",
+      "body": "Samedi 05 déc. à Dole · La Commanderie.",
+      "date": "2026-12-05"
+    },
+    {
+      "emoji": "🎶",
+      "title": "Concert gourmand : clarinettes et dégustation de pâtisseries",
+      "body": "Samedi 05 déc. à Dole · Auditorium Karl-Riepp.",
+      "date": "2026-12-05"
     },
     {
       "emoji": "🎨",
-      "title": "Les RDV de l'Histoire de Dole : Anselme de Marenches et les siens, au service du prince",
-      "body": "Mardi 15 déc. à Dole · Musée des Beaux-Arts.",
-      "date": "2026-12-15"
+      "title": "L’ART DE PRENDRE SOIN DE SOI",
+      "body": "Samedi 05 déc. à Dole · MJC - Maison des Jeunes et de la Culture.",
+      "date": "2026-12-05"
     },
     {
-      "emoji": "🎭",
-      "title": "Grand spectacle de Noël",
-      "body": "Dimanche 20 déc. à Dole · Le Pasquier.",
-      "date": "2026-12-20"
+      "emoji": "🍷",
+      "title": "La Naissance du Spiritisme et ses Outils.",
+      "body": "Samedi 05 déc. à Dole · Au delà des mystères, 5 rue Jean Boyvin.",
+      "date": "2026-12-05"
+    },
+    {
+      "emoji": "🎉",
+      "title": "Soirée Téléthon à Rochefort",
+      "body": "Samedi 05 déc. à Rochefort-sur-Nenon · Salle des Fêtes de Rochefort-sur-Nenon.",
+      "date": "2026-12-05"
+    },
+    {
+      "emoji": "👨‍👩‍👧",
+      "title": "CROC'MOUV",
+      "body": "Samedi 05 déc. à Dole · Maison de la Parentalité.",
+      "date": "2026-12-05"
+    },
+    {
+      "emoji": "🥖",
+      "title": "Marché de Noël de l’EHPAD Saint Joseph",
+      "body": "Samedi 05 déc. à Dole ·.",
+      "date": "2026-12-05"
+    },
+    {
+      "emoji": "🎶",
+      "title": "Concert de Noël - Duo Recuerdos, les plus beaux chefs-d'oeuvre classiques et sud-américains",
+      "body": "Dimanche 06 déc. à Dole · Eglise Sacré-Coeur.",
+      "date": "2026-12-06"
+    },
+    {
+      "emoji": "🎨",
+      "title": "Visite guidée - Exposition temporaire « Ctrl + Alt + Art - Peindre le jeu vidéo »",
+      "body": "Dimanche 06 déc. à Dole · Musée des Beaux-Arts.",
+      "date": "2026-12-06"
+    },
+    {
+      "emoji": "🎨",
+      "title": "Un dimanche au musée - Jeux de société",
+      "body": "Dimanche 06 déc. à Dole · Musée des Beaux-Arts.",
+      "date": "2026-12-06"
     }
   ]
 }
