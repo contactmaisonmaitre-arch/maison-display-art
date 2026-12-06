@@ -1,6 +1,6 @@
 {
   "source": "https://maisonmaitre.com",
-  "fetchedAt": "2026-12-05T12:36:54.744Z",
+  "fetchedAt": "2026-12-06T12:37:19.289Z",
   "products": [
     {
       "handle": "le-gobelet-maison-maitre",
@@ -87,7 +87,7 @@
       "type": "coffret",
       "notes": "Coffret de Noël · 4 boîtes × 25 g (2 thés et 2 infusions) Éclat de Spéculoos · Thé…",
       "price": "29,90 € · 25 g",
-      "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/coffret-de-noel-packshot.jpg?v=1795902519",
+      "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/coffret-de-noel-detoure_76379a42-8b58-458b-b520-82a8cbc724c4.png?v=1796547291",
       "available": true,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
@@ -491,7 +491,7 @@
       "notes": "THÉ NOIR Origine : Inde · Assam · District de Dibrugarh · Jardin de Mokalbari Créé en…",
       "price": "19,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/vrac-macro-assam-mokalbari.jpg?v=1795894124",
-      "available": true,
+      "available": false,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
@@ -608,7 +608,7 @@
       "notes": "THÉ VERT AROMATISÉ Ingrédients : THÉ VERT, ARÔME NATUREL DE BERGAMOTE, ARÔME…",
       "price": "10,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/vrac-macro-theatre-royal.jpg?v=1795894113",
-      "available": true,
+      "available": false,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
@@ -764,7 +764,7 @@
       "notes": "THÉ BLANC Ingrédients : THÉ BLANC CHINOIS NATURE Préparation : 11 g/L · 85 °C · 3 min…",
       "price": "16,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/vrac-macro-pai-mu-tan.jpg?v=1795894098",
-      "available": true,
+      "available": false,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
@@ -972,7 +972,7 @@
       "notes": "INFUSION Ingrédients : CITRONNELLE, FLEURS DE TILLEUL, MENTHE POIVRÉE, CARTHAME,…",
       "price": "13,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/vrac-macro-evasion-en-montagne.jpg?v=1795894079",
-      "available": true,
+      "available": false,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
@@ -1089,7 +1089,7 @@
       "notes": "INFUSION Ingrédients : HIBISCUS, CYNORHODON, MORCEAUX DE POMME (POMME, ANTIOXYDANT :…",
       "price": "10,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/vrac-macro-delice-des-vergers.jpg?v=1795894067",
-      "available": true,
+      "available": false,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
@@ -1193,7 +1193,7 @@
       "notes": "THÉ NOIR Origine : Kenya · Hauts plateaux Cultivé et récolté à la main par un…",
       "price": "10,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/vrac-macro-noir-du-kenya.jpg?v=1795894057",
-      "available": true,
+      "available": false,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
@@ -1204,7 +1204,7 @@
       "cat": "Maison Maitre",
       "type": "thé violet",
       "notes": "THÉ VIOLET Ingrédients : THÉ VIOLET DU KENYA Préparation : 12 g/L · 85 °C · 4 min…",
-      "price": "19,90 € · 100 g",
+      "price": "4,90 € · 20 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/vrac-macro-violet-du-kenya.jpg?v=1795894056",
       "available": true,
       "vendor": "Thé des Maitre",
@@ -1217,7 +1217,7 @@
       "cat": "Maison Maitre",
       "type": "oolong",
       "notes": "OOLONG Ingrédients : OOLONG SEMI-FERMENTÉ DU KENYA Préparation : 12 g/L · 85 °C · 5…",
-      "price": "20,90 € · 100 g",
+      "price": "4,90 € · 20 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/vrac-macro-oolong-du-kenya.jpg?v=1795894054",
       "available": true,
       "vendor": "Thé des Maitre",
@@ -1258,7 +1258,7 @@
       "notes": "THÉ VERT Origine : Kenya · Hauts plateaux Cultivé et récolté à la main par un…",
       "price": "9,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/vrac-macro-vert-du-kenya.jpg?v=1795894050",
-      "available": true,
+      "available": false,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
@@ -1323,7 +1323,7 @@
       "notes": "THÉ VERT Origine : Japon · Thé d'ombre « Gyokuro » signifie « noble goutte de rosée ».",
       "price": "49,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/vrac-macro-gyokuro-asahi.jpg?v=1795894044",
-      "available": true,
+      "available": false,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true

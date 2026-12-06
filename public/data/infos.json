@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-05T12:36:58.079Z",
+  "fetchedAt": "2026-12-06T12:37:23.843Z",
   "ephemerides": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "events": [
       {
-        "year": 2013,
-        "text": "après des combats inter-religieux meurtriers à Bangui, la résolution 2127 du Conseil de sécurité des Nations unies met en place la MISCA en République centrafricaine.",
-        "kind": "event"
-      },
-      {
-        "year": 1492,
-        "text": "Christophe Colomb découvre l'île d'Hispaniola.",
-        "kind": "event"
-      },
-      {
-        "year": 633,
-        "text": "début du IVe concile de Tolède dans le royaume wisigoth.",
-        "kind": "event"
-      },
-      {
-        "year": 2024,
-        "text": "en Syrie, la ville de Hama est prise par les rebelles.",
-        "kind": "event"
-      },
-      {
-        "year": 2020,
-        "text": "la sonde spatiale japonaise Hayabusa 2, lancée en 2014, largue sur Terre une capsule avec des échantillons de l'astéroïde (162173) Ryugu.",
-        "kind": "event"
-      },
-      {
         "year": 2014,
-        "text": "arrestation de l'ancien ministre chinois Zhou Yongkang.",
+        "text": "la sonde spatiale New Horizons, qui doit survoler Pluton, sort d'hibernation après neuf ans de trajet.",
+        "kind": "event"
+      },
+      {
+        "year": 1992,
+        "text": "destruction de la mosquée de Babri en Inde lors de conflits intercommunautaires.",
+        "kind": "event"
+      },
+      {
+        "year": 1921,
+        "text": "signature du traité anglo-irlandais à Londres permettant la création, un an plus tard, de l'État libre d'Irlande.",
+        "kind": "event"
+      },
+      {
+        "year": 1917,
+        "text": "explosion d'Halifax au Canada, tuant environ 2 000 personnes.",
+        "kind": "event"
+      },
+      {
+        "year": 1768,
+        "text": "première édition de l'Encyclopædia Britannica.",
+        "kind": "event"
+      },
+      {
+        "year": 2021,
+        "text": "en Autriche, Karl Nehammer est investi chancelier fédéral après la démission d'Alexander Schallenberg, au pouvoir depuis moins de deux mois.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 2006,
-        "text": "Ava Kolker, actrice américaine.",
+        "year": 1999,
+        "text": "Amanda Manopo, actrice et chanteuse indonésienne",
         "kind": "birth"
       },
       {
-        "year": 1998,
-        "text": "Vincent Claude, acteur français.",
+        "year": 1997,
+        "text": "Sabrina Ionescu, basketteuse américaine.",
         "kind": "birth"
       },
       {
-        "year": 1998,
-        "text": "Randal Kolo Muani, footballeur français.",
+        "year": 1996,
+        "text": "Sofia Karlberg, chanteuse suédoise.",
+        "kind": "birth"
+      },
+      {
+        "year": 1996,
+        "text": "Stefanie Scott, actrice et chanteuse américaine.",
         "kind": "birth"
       },
       {
         "year": 1995,
-        "text": "Levy Rozman, joueur d'échecs américain.",
+        "text": "Fatima Zahra El Qorachi, judokate marocaine.",
         "kind": "birth"
       },
       {
-        "year": 1992,
-        "text": "Nathan Beaulieu, hockeyeur sur glace canadien.",
-        "kind": "birth"
-      },
-      {
-        "year": 1992,
-        "text": "Hornet la Frappe (Mounir Ben Chettouh dit), rappeur français.",
+        "year": 1994,
+        "text": "Giánnis Antetokoúnmpo, basketteur grec.",
         "kind": "birth"
       }
     ]
