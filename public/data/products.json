@@ -1,7 +1,20 @@
 {
   "source": "https://maisonmaitre.com",
-  "fetchedAt": "2026-12-06T12:37:19.289Z",
+  "fetchedAt": "2026-12-07T14:13:29.897Z",
   "products": [
+    {
+      "handle": "le-chat-heureux-the-des-maitre-100g",
+      "name": "Le Chat Heureux",
+      "cat": "Infusion des Maitre",
+      "type": "infusion",
+      "notes": "Le Chat Heureux, l’infusion phare de Maison Maitre.",
+      "price": "11,50 €",
+      "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/B3483265-1FC7-4780-956F-F47DDDC0DEA8.png?v=1780757291",
+      "available": true,
+      "vendor": "Thé des Maitre",
+      "createdAt": "2025-02-04",
+      "online": true
+    },
     {
       "handle": "le-gobelet-maison-maitre",
       "name": "Le gobelet maison maitre",
@@ -56,7 +69,7 @@
     },
     {
       "handle": "petit-colis-cadeau-maison-maitre",
-      "name": "Petit coffret cadeau Maison Maitre",
+      "name": "Coffret cadeau Maison Maitre",
       "cat": "Maison Maitre",
       "type": "coffret",
       "notes": "Un joli colis à offrir, préparé à la boutique.",
@@ -1204,9 +1217,9 @@
       "cat": "Maison Maitre",
       "type": "thé violet",
       "notes": "THÉ VIOLET Ingrédients : THÉ VIOLET DU KENYA Préparation : 12 g/L · 85 °C · 4 min…",
-      "price": "4,90 € · 20 g",
+      "price": "19,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/vrac-macro-violet-du-kenya.jpg?v=1795894056",
-      "available": true,
+      "available": false,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
@@ -2054,18 +2067,6 @@
       "available": true,
       "vendor": "Maison Maitre",
       "createdAt": "2024-08-26",
-      "online": false
-    },
-    {
-      "handle": "le-chat-heureux-the-des-maitre-100g",
-      "name": "Le Chat Heureux, infusion agrumes et plantes",
-      "cat": "Infusion des Maitre",
-      "type": "infusion",
-      "notes": "Le Chat Heureux, l’infusion phare de Maison Maitre.",
-      "price": "11,50 € · 100 g",
-      "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/B3483265-1FC7-4780-956F-F47DDDC0DEA8.png?v=1780757291",
-      "available": true,
-      "vendor": "Maison Maitre",
       "online": false
     },
     {

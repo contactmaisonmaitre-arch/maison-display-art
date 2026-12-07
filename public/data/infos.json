@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-06T12:37:23.843Z",
+  "fetchedAt": "2026-12-07T14:13:33.262Z",
   "ephemerides": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "events": [
       {
-        "year": 2014,
-        "text": "la sonde spatiale New Horizons, qui doit survoler Pluton, sort d'hibernation après neuf ans de trajet.",
+        "year": 1888,
+        "text": "l'inventeur écossais John Boyd Dunlop dépose le brevet du pneumatique.",
         "kind": "event"
       },
       {
-        "year": 1992,
-        "text": "destruction de la mosquée de Babri en Inde lors de conflits intercommunautaires.",
+        "year": 1877,
+        "text": "démonstration du premier phonographe inventé par Thomas Edison.",
         "kind": "event"
       },
       {
-        "year": 1921,
-        "text": "signature du traité anglo-irlandais à Londres permettant la création, un an plus tard, de l'État libre d'Irlande.",
+        "year": 1858,
+        "text": "la France impériale et l'Espagne annoncent le blocus de la Cochinchine.",
         "kind": "event"
       },
       {
-        "year": 1917,
-        "text": "explosion d'Halifax au Canada, tuant environ 2 000 personnes.",
+        "year": 2025,
+        "text": "en Roumanie, le libéral-conservateur Ciprian Ciucu (photo) est élu maire de Bucarest.",
         "kind": "event"
       },
       {
-        "year": 1768,
-        "text": "première édition de l'Encyclopædia Britannica.",
+        "year": 2022,
+        "text": "en Suisse, Albert Rösti et Élisabeth Baume-Schneider sont élus au Conseil fédéral.",
         "kind": "event"
       },
       {
-        "year": 2021,
-        "text": "en Autriche, Karl Nehammer est investi chancelier fédéral après la démission d'Alexander Schallenberg, au pouvoir depuis moins de deux mois.",
+        "year": 2017,
+        "text": "l'UNESCO annonce que l'arte tradizionale dei pizzaiuoli napoletani (l'art traditionnel des pizzaiuoli napolitains) entre au patrimoine culturel immatériel de l'humanité.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 1999,
-        "text": "Amanda Manopo, actrice et chanteuse indonésienne",
+        "year": 2003,
+        "text": "Catharina-Amalia, princesse néerlandaise.",
         "kind": "birth"
       },
       {
-        "year": 1997,
-        "text": "Sabrina Ionescu, basketteuse américaine.",
+        "year": 2001,
+        "text": "Léa Fontaine, judokate française.",
+        "kind": "birth"
+      },
+      {
+        "year": 1998,
+        "text": "Manon Petit-Lenoir, snowboardeuse française.",
         "kind": "birth"
       },
       {
         "year": 1996,
-        "text": "Sofia Karlberg, chanteuse suédoise.",
-        "kind": "birth"
-      },
-      {
-        "year": 1996,
-        "text": "Stefanie Scott, actrice et chanteuse américaine.",
+        "text": "Marisa Abela, actrice britannique.",
         "kind": "birth"
       },
       {
         "year": 1995,
-        "text": "Fatima Zahra El Qorachi, judokate marocaine.",
+        "text": "Kim So Jung (Sowon), chanteuse sud-coréenne du groupe Gfriend.",
         "kind": "birth"
       },
       {
         "year": 1994,
-        "text": "Giánnis Antetokoúnmpo, basketteur grec.",
+        "text": "Yuzuru Hanyū, patineur artistique japonais.",
         "kind": "birth"
       }
     ]
