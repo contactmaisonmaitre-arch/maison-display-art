@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-07T14:13:33.262Z",
+  "fetchedAt": "2026-12-08T14:54:16.788Z",
   "ephemerides": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "events": [
       {
-        "year": 1888,
-        "text": "l'inventeur écossais John Boyd Dunlop dépose le brevet du pneumatique.",
+        "year": 1991,
+        "text": "création de la Communauté des États indépendants par trois anciennes républiques socialistes soviétiques : la Biélorussie, la Russie et l'Ukraine.",
         "kind": "event"
       },
       {
-        "year": 1877,
-        "text": "démonstration du premier phonographe inventé par Thomas Edison.",
+        "year": 1985,
+        "text": "réunis au Bangladesh, sept États créent l'Association de coopération régionale de l'Asie du Sud.",
         "kind": "event"
       },
       {
-        "year": 1858,
-        "text": "la France impériale et l'Espagne annoncent le blocus de la Cochinchine.",
+        "year": 1965,
+        "text": "clôture du concile Vatican II, considéré comme l'événement le plus important de l'histoire de l'Église catholique au XXe siècle.",
         "kind": "event"
       },
       {
-        "year": 2025,
-        "text": "en Roumanie, le libéral-conservateur Ciprian Ciucu (photo) est élu maire de Bucarest.",
+        "year": 1944,
+        "text": "en France, création des Compagnies républicaines de sécurité à la suite de la dissolution des Groupes mobiles de réserve.",
         "kind": "event"
       },
       {
         "year": 2022,
-        "text": "en Suisse, Albert Rösti et Élisabeth Baume-Schneider sont élus au Conseil fédéral.",
+        "text": "Emmanuel Macron annonce la gratuité des préservatifs en pharmacie pour les 18-25 ans.",
         "kind": "event"
       },
       {
-        "year": 2017,
-        "text": "l'UNESCO annonce que l'arte tradizionale dei pizzaiuoli napoletani (l'art traditionnel des pizzaiuoli napolitains) entre au patrimoine culturel immatériel de l'humanité.",
+        "year": 2018,
+        "text": "béatification des martyrs d'Algérie, incluant les moines de Tibhirine.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 2003,
-        "text": "Catharina-Amalia, princesse néerlandaise.",
+        "year": 1993,
+        "text": "AnnaSophia Robb, actrice et chanteuse américaine.",
         "kind": "birth"
       },
       {
-        "year": 2001,
-        "text": "Léa Fontaine, judokate française.",
+        "year": 1992,
+        "text": "Mattias Janmark, hockeyeur sur glace suédois.",
         "kind": "birth"
       },
       {
-        "year": 1998,
-        "text": "Manon Petit-Lenoir, snowboardeuse française.",
+        "year": 1992,
+        "text": "Moritz Leitner, footballeur allemand.",
         "kind": "birth"
       },
       {
-        "year": 1996,
-        "text": "Marisa Abela, actrice britannique.",
+        "year": 1992,
+        "text": "Yui Yokoyama (横山由依), chanteuse japonaise.",
         "kind": "birth"
       },
       {
-        "year": 1995,
-        "text": "Kim So Jung (Sowon), chanteuse sud-coréenne du groupe Gfriend.",
+        "year": 1990,
+        "text": "Amaury Faye, pianiste français",
         "kind": "birth"
       },
       {
-        "year": 1994,
-        "text": "Yuzuru Hanyū, patineur artistique japonais.",
+        "year": 1990,
+        "text": "Kevin Fey, joueur de hockey sur glace suisse.",
         "kind": "birth"
       }
     ]
