@@ -1,6 +1,6 @@
 {
   "source": "https://maisonmaitre.com",
-  "fetchedAt": "2026-12-07T14:13:29.897Z",
+  "fetchedAt": "2026-12-09T17:21:31.425Z",
   "products": [
     {
       "handle": "le-chat-heureux-the-des-maitre-100g",
@@ -1381,19 +1381,6 @@
       "online": true
     },
     {
-      "handle": "le-trio-de-noel-bourbon-pomelo-et-kanelbulle",
-      "name": "Le trio de Noël, Bourbon, Pomelo et Kanelbulle",
-      "cat": "Maison Maitre",
-      "type": "coffret",
-      "notes": "Trois cafés de la gamme Sapidité, pour les fêtes.",
-      "price": "47 €",
-      "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/trio-de-noel-sapidite-packshot.jpg?v=1795903276",
-      "available": true,
-      "vendor": "Maison Maitre",
-      "createdAt": "2026-11-27",
-      "online": true
-    },
-    {
       "handle": "bourbon-cafe-colombie-huila-250-g-sapidite",
       "name": "Bourbon, café Colombie Huila",
       "cat": "Sélection · Sapidité",
@@ -1847,6 +1834,19 @@
       "vendor": "Maison Maitre",
       "createdAt": "2024-02-06",
       "online": true
+    },
+    {
+      "handle": "le-trio-de-noel-bourbon-pomelo-et-kanelbulle",
+      "name": "Le trio de Noël, Bourbon, Pomelo et Kanelbulle",
+      "cat": "Maison Maitre",
+      "type": "coffret",
+      "notes": "Trois cafés de la gamme Sapidité, pour les fêtes.",
+      "price": "47 €",
+      "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/trio-de-noel-sapidite-packshot.jpg?v=1795903276",
+      "available": true,
+      "vendor": "Maison Maitre",
+      "createdAt": "2026-11-27",
+      "online": false
     },
     {
       "handle": "le-pull-de-noel-maison-maitre-jacquard-cafe",

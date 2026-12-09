@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-08T14:54:16.788Z",
+  "fetchedAt": "2026-12-09T17:21:42.023Z",
   "ephemerides": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "events": [
       {
-        "year": 1991,
-        "text": "création de la Communauté des États indépendants par trois anciennes républiques socialistes soviétiques : la Biélorussie, la Russie et l'Ukraine.",
+        "year": 1987,
+        "text": "début de la première intifada en Palestine qui conduit à la signature des accords d'Oslo près de six ans plus tard.",
         "kind": "event"
       },
       {
-        "year": 1985,
-        "text": "réunis au Bangladesh, sept États créent l'Association de coopération régionale de l'Asie du Sud.",
+        "year": 1986,
+        "text": "ouverture du musée d'Orsay à Paris, dans le bâtiment de l'ancienne gare homonyme.",
         "kind": "event"
       },
       {
-        "year": 1965,
-        "text": "clôture du concile Vatican II, considéré comme l'événement le plus important de l'histoire de l'Église catholique au XXe siècle.",
+        "year": 1931,
+        "text": "en Espagne, adoption de la Constitution de la Seconde République.",
         "kind": "event"
       },
       {
-        "year": 1944,
-        "text": "en France, création des Compagnies républicaines de sécurité à la suite de la dissolution des Groupes mobiles de réserve.",
+        "year": 1905,
+        "text": "la loi de séparation des Églises et de l'État est votée en France à l'initiative du député Aristide Briand.",
         "kind": "event"
       },
       {
-        "year": 2022,
-        "text": "Emmanuel Macron annonce la gratuité des préservatifs en pharmacie pour les 18-25 ans.",
+        "year": 1777,
+        "text": "rétablissement du mont-de-piété à Paris par ordonnance du roi Louis XVI (portrait).",
         "kind": "event"
       },
       {
-        "year": 2018,
-        "text": "béatification des martyrs d'Algérie, incluant les moines de Tibhirine.",
+        "year": 536,
+        "text": "prise de Rome, alors contrôlée par le royaume ostrogoth de Vitigès, par le général Bélisaire pour le compte de Justinien Ier, empereur romain d'Orient.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 1993,
-        "text": "AnnaSophia Robb, actrice et chanteuse américaine.",
+        "year": 2003,
+        "text": "Yuna (Shin Yu-na / 신유나 dite), chanteuse sud-coréenne Itzy.",
+        "kind": "birth"
+      },
+      {
+        "year": 1997,
+        "text": "Nawal Meniker, athlète française.",
+        "kind": "birth"
+      },
+      {
+        "year": 1994,
+        "text": "Camille Cerf, Miss France 2015.",
+        "kind": "birth"
+      },
+      {
+        "year": 1994,
+        "text": "Jonathan Destin, écrivain français († 20 août 2022).",
         "kind": "birth"
       },
       {
         "year": 1992,
-        "text": "Mattias Janmark, hockeyeur sur glace suédois.",
+        "text": "Ibrahim El Bouni, kick-boxeur néerlando-marocain.",
         "kind": "birth"
       },
       {
-        "year": 1992,
-        "text": "Moritz Leitner, footballeur allemand.",
-        "kind": "birth"
-      },
-      {
-        "year": 1992,
-        "text": "Yui Yokoyama (横山由依), chanteuse japonaise.",
-        "kind": "birth"
-      },
-      {
-        "year": 1990,
-        "text": "Amaury Faye, pianiste français",
-        "kind": "birth"
-      },
-      {
-        "year": 1990,
-        "text": "Kevin Fey, joueur de hockey sur glace suisse.",
+        "year": 1991,
+        "text": "Joachim de Belgique, prince belge.",
         "kind": "birth"
       }
     ]
