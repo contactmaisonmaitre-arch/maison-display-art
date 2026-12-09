@@ -1,25 +1,7 @@
 {
   "source": "https://www.sortiradole.fr/",
-  "fetchedAt": "2026-12-08T17:05:28.247Z",
+  "fetchedAt": "2026-12-09T19:19:03.077Z",
   "facts": [
-    {
-      "emoji": "👨‍👩‍👧",
-      "title": "Temps de rencontre après la perte d'un enfant",
-      "body": "Mardi 08 déc. à Dole · Maison de la Parentalité.",
-      "date": "2026-12-08"
-    },
-    {
-      "emoji": "🎨",
-      "title": "Les RDV de l'Histoire de l'art - Taddeo Gaddi dans la Florence du Trecento",
-      "body": "Mardi 08 déc. à Dole · Musée des Beaux-Arts.",
-      "date": "2026-12-08"
-    },
-    {
-      "emoji": "🎶",
-      "title": "Paroles de Jazz",
-      "body": "Mardi 08 déc. à Dole · Librairie La Passerelle.",
-      "date": "2026-12-08"
-    },
     {
       "emoji": "🎉",
       "title": "NOEL A LA FERME",
@@ -34,14 +16,14 @@
     },
     {
       "emoji": "📍",
-      "title": "Loto de fin d'année",
-      "body": "Mercredi 09 déc. à Tavaux · Salle Gérard Philipe.",
+      "title": "Comment les droits contribuent à la cohésion sociale : droist sociaux, droits environnementaux, droiits à l'éducation",
+      "body": "Mercredi 09 déc. à Dole · Salle des Commards.",
       "date": "2026-12-09"
     },
     {
       "emoji": "📍",
-      "title": "Comment les droits contribuent à la cohésion sociale : droist sociaux, droits environnementaux, droiits à l'éducation",
-      "body": "Mercredi 09 déc. à Dole · Salle des Commards.",
+      "title": "Loto de fin d'année",
+      "body": "Mercredi 09 déc. à Tavaux · Salle Gérard Philipe.",
       "date": "2026-12-09"
     },
     {
@@ -58,14 +40,8 @@
     },
     {
       "emoji": "📍",
-      "title": "Soirée des Illuminations",
-      "body": "Vendredi 11 déc. à Tavaux · Gymnase Pierre Mendes.",
-      "date": "2026-12-11"
-    },
-    {
-      "emoji": "🎉",
-      "title": "SUPER LOTO",
-      "body": "Vendredi 11 déc. à Saint-Aubin · Salle des Fêtes de Saint-Aubin.",
+      "title": "ETOFFE DE PHILOSOPHE",
+      "body": "Vendredi 11 déc. à Dole · MJC - Maison des Jeunes et de la Culture.",
       "date": "2026-12-11"
     },
     {
@@ -81,9 +57,9 @@
       "date": "2026-12-11"
     },
     {
-      "emoji": "📍",
-      "title": "Soirée filles",
-      "body": "Vendredi 11 déc. à Dole · Espace Pierre-Talagrand.",
+      "emoji": "🎉",
+      "title": "SUPER LOTO",
+      "body": "Vendredi 11 déc. à Saint-Aubin · Salle des Fêtes de Saint-Aubin.",
       "date": "2026-12-11"
     },
     {
@@ -94,9 +70,33 @@
     },
     {
       "emoji": "📍",
-      "title": "ETOFFE DE PHILOSOPHE",
-      "body": "Vendredi 11 déc. à Dole · MJC - Maison des Jeunes et de la Culture.",
+      "title": "Soirée filles",
+      "body": "Vendredi 11 déc. à Dole · Espace Pierre-Talagrand.",
       "date": "2026-12-11"
+    },
+    {
+      "emoji": "📍",
+      "title": "Soirée des Illuminations",
+      "body": "Vendredi 11 déc. à Tavaux · Gymnase Pierre Mendes.",
+      "date": "2026-12-11"
+    },
+    {
+      "emoji": "📍",
+      "title": "Sellig",
+      "body": "Samedi 12 déc. à Dole · La Commanderie.",
+      "date": "2026-12-12"
+    },
+    {
+      "emoji": "📍",
+      "title": "Meeting International du Grand Dole de Natation",
+      "body": "Samedi 12 déc. à Dole · Espace Pierre-Talagrand.",
+      "date": "2026-12-12"
+    },
+    {
+      "emoji": "👨‍👩‍👧",
+      "title": "Atelier Murmures et petits Elans",
+      "body": "Samedi 12 déc. à Dole · Maison de la Parentalité.",
+      "date": "2026-12-12"
     }
   ]
 }
