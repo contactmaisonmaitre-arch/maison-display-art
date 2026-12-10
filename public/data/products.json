@@ -1,6 +1,6 @@
 {
   "source": "https://maisonmaitre.com",
-  "fetchedAt": "2026-12-09T17:21:31.425Z",
+  "fetchedAt": "2026-12-10T18:55:29.251Z",
   "products": [
     {
       "handle": "le-chat-heureux-the-des-maitre-100g",
@@ -9,7 +9,7 @@
       "type": "infusion",
       "notes": "Le Chat Heureux, l’infusion phare de Maison Maitre.",
       "price": "11,50 €",
-      "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/B3483265-1FC7-4780-956F-F47DDDC0DEA8.png?v=1780757291",
+      "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/le-chat-heureux-packshot-sachet.jpg?v=1796902428",
       "available": true,
       "vendor": "Thé des Maitre",
       "createdAt": "2025-02-04",
@@ -283,7 +283,7 @@
       "notes": "INFUSION AROMATISÉE Ingrédients : MÉLANGE DE PLANTES (FENOUIL, MÉLISSE, ANIS, CARVI,…",
       "price": "10,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/sentier-givre-packshot.jpg?v=1795894142",
-      "available": true,
+      "available": false,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
@@ -1810,7 +1810,7 @@
       "online": true
     },
     {
-      "handle": "cafe-des-maitre-ethiopie-moka-sidamo-250g",
+      "handle": "sidama-cafe-de-specialite-ethiopie-250g",
       "name": "Sidama, café de spécialité Éthiopie",
       "cat": "Café des Maitre",
       "type": "café",
@@ -1834,6 +1834,19 @@
       "vendor": "Maison Maitre",
       "createdAt": "2024-02-06",
       "online": true
+    },
+    {
+      "handle": "cafe-des-maitre-ethiopie-moka-sidamo-250g",
+      "name": "Sidama, café de spécialité Éthiopie",
+      "cat": "Café des Maitre",
+      "type": "café",
+      "notes": "Sidama, une tasse florale et lumineuse.",
+      "price": "14 € · 250 g",
+      "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/cafe-des-maitre-sidama-2000.jpg?v=1794411288",
+      "available": true,
+      "vendor": "Maison Maitre",
+      "createdAt": "2024-08-26",
+      "online": false
     },
     {
       "handle": "le-trio-de-noel-bourbon-pomelo-et-kanelbulle",

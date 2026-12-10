@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-09T17:21:42.023Z",
+  "fetchedAt": "2026-12-10T18:55:32.443Z",
   "ephemerides": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "events": [
       {
-        "year": 1987,
-        "text": "début de la première intifada en Palestine qui conduit à la signature des accords d'Oslo près de six ans plus tard.",
+        "year": 1989,
+        "text": "le 14e dalaï-lama reçoit le prix Nobel de la paix.",
         "kind": "event"
       },
       {
-        "year": 1986,
-        "text": "ouverture du musée d'Orsay à Paris, dans le bâtiment de l'ancienne gare homonyme.",
+        "year": 1948,
+        "text": "adoption de la Déclaration universelle des droits de l'homme par l'Organisation des Nations unies.",
         "kind": "event"
       },
       {
-        "year": 1931,
-        "text": "en Espagne, adoption de la Constitution de la Seconde République.",
+        "year": 1792,
+        "text": "à Paris, début du procès de l'ancien roi Louis XVI.",
         "kind": "event"
       },
       {
-        "year": 1905,
-        "text": "la loi de séparation des Églises et de l'État est votée en France à l'initiative du député Aristide Briand.",
+        "year": 1582,
+        "text": "le royaume de France adopte le calendrier grégorien (timbre) en remplacement du calendrier julien.",
         "kind": "event"
       },
       {
-        "year": 1777,
-        "text": "rétablissement du mont-de-piété à Paris par ordonnance du roi Louis XVI (portrait).",
+        "year": 1520,
+        "text": "Martin Luther brûle en public la bulle pontificale qui condamne certaines de ses thèses.",
         "kind": "event"
       },
       {
-        "year": 536,
-        "text": "prise de Rome, alors contrôlée par le royaume ostrogoth de Vitigès, par le général Bélisaire pour le compte de Justinien Ier, empereur romain d'Orient.",
+        "year": 2025,
+        "text": "en Australie, l'interdiction de l'utilisation de certaines plateformes de médias sociaux par les moins de 16 ans entre en vigueur.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 2003,
-        "text": "Yuna (Shin Yu-na / 신유나 dite), chanteuse sud-coréenne Itzy.",
+        "year": 2014,
+        "text": "Jacques et Gabriella de Monaco, prince héréditaire et princesse de Monaco, jumeaux d’Albert II de Monaco et de Charlene Wittstock.",
         "kind": "birth"
       },
       {
-        "year": 1997,
-        "text": "Nawal Meniker, athlète française.",
+        "year": 1996,
+        "text": "Jérémy Gabriel, chanteur canadien.",
         "kind": "birth"
       },
       {
-        "year": 1994,
-        "text": "Camille Cerf, Miss France 2015.",
-        "kind": "birth"
-      },
-      {
-        "year": 1994,
-        "text": "Jonathan Destin, écrivain français († 20 août 2022).",
-        "kind": "birth"
-      },
-      {
-        "year": 1992,
-        "text": "Ibrahim El Bouni, kick-boxeur néerlando-marocain.",
+        "year": 1993,
+        "text": "Adrien Thomasson, footballeur franco-croate.",
         "kind": "birth"
       },
       {
         "year": 1991,
-        "text": "Joachim de Belgique, prince belge.",
+        "text": "Audrey Bastien, actrice française.",
+        "kind": "birth"
+      },
+      {
+        "year": 1990,
+        "text": "William Bradford « Wil » Myers, joueur de baseball américain.",
+        "kind": "birth"
+      },
+      {
+        "year": 1990,
+        "text": "Shoya Tomizawa (富沢 祥也), pilote de vitesse moto japonais († 5 septembre 2010).",
         "kind": "birth"
       }
     ]
