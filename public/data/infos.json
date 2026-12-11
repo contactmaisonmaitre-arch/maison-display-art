@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-10T18:55:32.443Z",
+  "fetchedAt": "2026-12-11T20:06:27.686Z",
   "ephemerides": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "events": [
       {
-        "year": 1989,
-        "text": "le 14e dalaï-lama reçoit le prix Nobel de la paix.",
+        "year": 2001,
+        "text": "la Chine adhère à l'Organisation mondiale du commerce.",
         "kind": "event"
       },
       {
-        "year": 1948,
-        "text": "adoption de la Déclaration universelle des droits de l'homme par l'Organisation des Nations unies.",
+        "year": 1997,
+        "text": "dans le but de réduire l'émission de gaz à effet de serre, 159 pays adoptent le protocole de Kyoto élaboré lors de la COP 3.",
         "kind": "event"
       },
       {
-        "year": 1792,
-        "text": "à Paris, début du procès de l'ancien roi Louis XVI.",
+        "year": 1946,
+        "text": "l'Organisation des Nations unies crée le Fonds des Nations unies pour l'enfance (UNICEF).",
         "kind": "event"
       },
       {
-        "year": 1582,
-        "text": "le royaume de France adopte le calendrier grégorien (timbre) en remplacement du calendrier julien.",
+        "year": 1944,
+        "text": "en France, Hubert Beuve-Méry fonde le journal Le Monde.",
         "kind": "event"
       },
       {
-        "year": 1520,
-        "text": "Martin Luther brûle en public la bulle pontificale qui condamne certaines de ses thèses.",
+        "year": 2020,
+        "text": "au Nigeria, environ 500 lycéens d'un pensionnat de Kankara sont enlevés par Boko Haram. 344 lycéens sont libérés le 17 décembre suivant.",
         "kind": "event"
       },
       {
-        "year": 2025,
-        "text": "en Australie, l'interdiction de l'utilisation de certaines plateformes de médias sociaux par les moins de 16 ans entre en vigueur.",
+        "year": 2018,
+        "text": "Au Mali, une quarantaine de civils touaregs sont massacrés, près de Ménaka, par des hommes armés suspectés d'être affiliés à l'État islamique dans le Grand Sahara.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 2014,
-        "text": "Jacques et Gabriella de Monaco, prince héréditaire et princesse de Monaco, jumeaux d’Albert II de Monaco et de Charlene Wittstock.",
-        "kind": "birth"
-      },
-      {
-        "year": 1996,
-        "text": "Jérémy Gabriel, chanteur canadien.",
-        "kind": "birth"
-      },
-      {
         "year": 1993,
-        "text": "Adrien Thomasson, footballeur franco-croate.",
-        "kind": "birth"
-      },
-      {
-        "year": 1991,
-        "text": "Audrey Bastien, actrice française.",
+        "text": "Thibaut Vion, footballeur français.",
         "kind": "birth"
       },
       {
         "year": 1990,
-        "text": "William Bradford « Wil » Myers, joueur de baseball américain.",
+        "text": "William « Billy » Baron, basketteur américain.",
         "kind": "birth"
       },
       {
         "year": 1990,
-        "text": "Shoya Tomizawa (富沢 祥也), pilote de vitesse moto japonais († 5 septembre 2010).",
+        "text": "Hyorin (Kim Hyo-jeong / 김효정 dite), chanteuse et danseuse sud-coréenne.",
+        "kind": "birth"
+      },
+      {
+        "year": 1986,
+        "text": "Roy Hibbert, basketteur américano-jamaïcain.",
+        "kind": "birth"
+      },
+      {
+        "year": 1984,
+        "text": "Olga Skabeïeva, personnalité de la télévision et politique russe.",
+        "kind": "birth"
+      },
+      {
+        "year": 1983,
+        "text": "David Joy, romancier américain.",
         "kind": "birth"
       }
     ]
