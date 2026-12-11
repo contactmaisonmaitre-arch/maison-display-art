@@ -1,37 +1,7 @@
 {
   "source": "https://www.sortiradole.fr/",
-  "fetchedAt": "2026-12-10T21:14:31.390Z",
+  "fetchedAt": "2026-12-11T22:18:25.018Z",
   "facts": [
-    {
-      "emoji": "📍",
-      "title": "Laurent Gerra",
-      "body": "Jeudi 10 déc. à Dole · La Commanderie.",
-      "date": "2026-12-10"
-    },
-    {
-      "emoji": "📍",
-      "title": "ETOFFE DE PHILOSOPHE",
-      "body": "Vendredi 11 déc. à Dole · MJC - Maison des Jeunes et de la Culture.",
-      "date": "2026-12-11"
-    },
-    {
-      "emoji": "🎶",
-      "title": "Concert de Noel",
-      "body": "Vendredi 11 déc. à Dole · Eglise.",
-      "date": "2026-12-11"
-    },
-    {
-      "emoji": "🎨",
-      "title": "Visite du Parlement européen et marchés de Noël de Strasbourg au départ de Dole",
-      "body": "Vendredi 11 déc. à Dole · La Commanderie.",
-      "date": "2026-12-11"
-    },
-    {
-      "emoji": "📍",
-      "title": "Soirée des Illuminations",
-      "body": "Vendredi 11 déc. à Tavaux · Gymnase Pierre Mendes.",
-      "date": "2026-12-11"
-    },
     {
       "emoji": "📍",
       "title": "Opération Bien Rentrer",
@@ -39,9 +9,9 @@
       "date": "2026-12-11"
     },
     {
-      "emoji": "📍",
-      "title": "ETOFFE DE PHILOSOPHE",
-      "body": "Vendredi 11 déc. à Dole · MJC - Maison des Jeunes et de la Culture.",
+      "emoji": "🎶",
+      "title": "Concert de Noel",
+      "body": "Vendredi 11 déc. à Dole · Eglise.",
       "date": "2026-12-11"
     },
     {
@@ -57,21 +27,33 @@
       "date": "2026-12-11"
     },
     {
-      "emoji": "📚",
-      "title": "Etre et avoir été La Madeleine Proust",
-      "body": "Samedi 12 déc. à Dole · Médiathèque de l'Hôtel-Dieu.",
-      "date": "2026-12-12"
+      "emoji": "📍",
+      "title": "Soirée des Illuminations",
+      "body": "Vendredi 11 déc. à Tavaux · Gymnase Pierre Mendes.",
+      "date": "2026-12-11"
     },
     {
-      "emoji": "🎶",
-      "title": "J’PEUT PAS J’AI APEROCK",
-      "body": "Samedi 12 déc. à Foucherans · Salle des Fêtes de Foucherans.",
-      "date": "2026-12-12"
+      "emoji": "🎨",
+      "title": "Visite du Parlement européen et marchés de Noël de Strasbourg au départ de Dole",
+      "body": "Vendredi 11 déc. à Dole · La Commanderie.",
+      "date": "2026-12-11"
     },
     {
       "emoji": "📍",
-      "title": "Noël des Animaux à la SPA de Dole et sa région",
-      "body": "Samedi 12 déc. à Biarne · SPA de Dole.",
+      "title": "ETOFFE DE PHILOSOPHE",
+      "body": "Vendredi 11 déc. à Dole · MJC - Maison des Jeunes et de la Culture.",
+      "date": "2026-12-11"
+    },
+    {
+      "emoji": "📍",
+      "title": "ETOFFE DE PHILOSOPHE",
+      "body": "Vendredi 11 déc. à Dole · MJC - Maison des Jeunes et de la Culture.",
+      "date": "2026-12-11"
+    },
+    {
+      "emoji": "📍",
+      "title": "Grande Braderie Solidaire",
+      "body": "Samedi 12 déc. à Dole · Manège de Brack.",
       "date": "2026-12-12"
     },
     {
@@ -81,15 +63,33 @@
       "date": "2026-12-12"
     },
     {
+      "emoji": "📍",
+      "title": "Meeting International du Grand Dole de Natation",
+      "body": "Samedi 12 déc. à Dole · Espace Pierre-Talagrand.",
+      "date": "2026-12-12"
+    },
+    {
+      "emoji": "🎶",
+      "title": "J’PEUT PAS J’AI APEROCK",
+      "body": "Samedi 12 déc. à Foucherans · Salle des Fêtes de Foucherans.",
+      "date": "2026-12-12"
+    },
+    {
+      "emoji": "🎨",
+      "title": "Visite thématique : Visite à la lampe torche",
+      "body": "Samedi 12 déc. à Dole · Musée des Beaux-Arts.",
+      "date": "2026-12-12"
+    },
+    {
       "emoji": "🥖",
       "title": "Craquez pour nos douceurs de Noel",
       "body": "Samedi 12 déc. à Dole · Marché couvert.",
       "date": "2026-12-12"
     },
     {
-      "emoji": "👨‍👩‍👧",
-      "title": "Atelier Murmures et petits Elans",
-      "body": "Samedi 12 déc. à Dole · Maison de la Parentalité.",
+      "emoji": "📍",
+      "title": "Les oiseaux au fil des saisons",
+      "body": "Samedi 12 déc. à Gevry · Réserve Naturelle Nationale de l'Île du Girard.",
       "date": "2026-12-12"
     },
     {
