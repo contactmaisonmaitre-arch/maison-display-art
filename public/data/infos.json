@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-11T20:06:27.686Z",
+  "fetchedAt": "2026-12-12T18:55:28.658Z",
   "ephemerides": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "events": [
       {
-        "year": 2001,
-        "text": "la Chine adhère à l'Organisation mondiale du commerce.",
+        "year": 1952,
+        "text": "début du Congrès mondial des peuples pour la paix à Vienne.",
         "kind": "event"
       },
       {
-        "year": 1997,
-        "text": "dans le but de réduire l'émission de gaz à effet de serre, 159 pays adoptent le protocole de Kyoto élaboré lors de la COP 3.",
+        "year": 1901,
+        "text": "le premier message transatlantique par télégraphie sans fil est reçu par Guglielmo Marconi.",
         "kind": "event"
       },
       {
-        "year": 1946,
-        "text": "l'Organisation des Nations unies crée le Fonds des Nations unies pour l'enfance (UNICEF).",
+        "year": 1830,
+        "text": "l'Empire ottoman reconnaît l'autonomie de la principauté de Serbie.",
         "kind": "event"
       },
       {
-        "year": 1944,
-        "text": "en France, Hubert Beuve-Méry fonde le journal Le Monde.",
+        "year": 2024,
+        "text": "l'Indien Gukesh D devient champion du monde d'échecs, le plus jeune de l'Histoire à 18 ans.",
         "kind": "event"
       },
       {
-        "year": 2020,
-        "text": "au Nigeria, environ 500 lycéens d'un pensionnat de Kankara sont enlevés par Boko Haram. 344 lycéens sont libérés le 17 décembre suivant.",
+        "year": 2024,
+        "text": "Astro Bot remporte le Jeu vidéo de l'année aux Game Awards.",
         "kind": "event"
       },
       {
-        "year": 2018,
-        "text": "Au Mali, une quarantaine de civils touaregs sont massacrés, près de Ménaka, par des hommes armés suspectés d'être affiliés à l'État islamique dans le Grand Sahara.",
+        "year": 2024,
+        "text": "Edith Heard, biologiste spécialiste d'épigénétique, directrice du Laboratoire européen de biologie moléculaire, reçoit la médaille d'or du CNRS.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 1993,
-        "text": "Thibaut Vion, footballeur français.",
+        "year": 2004,
+        "text": "Sky Katz (Skylar Jade Katz dite), actrice et chanteuse américaine de rap.",
         "kind": "birth"
       },
       {
-        "year": 1990,
-        "text": "William « Billy » Baron, basketteur américain.",
+        "year": 2002,
+        "text": "Iris Apatow, actrice américaine.",
         "kind": "birth"
       },
       {
-        "year": 1990,
-        "text": "Hyorin (Kim Hyo-jeong / 김효정 dite), chanteuse et danseuse sud-coréenne.",
+        "year": 2001,
+        "text": "Michael Olise, footballeur français.",
         "kind": "birth"
       },
       {
-        "year": 1986,
-        "text": "Roy Hibbert, basketteur américano-jamaïcain.",
+        "year": 1997,
+        "text": "Gaspard G, vidéaste et producteur franco-canadien.",
         "kind": "birth"
       },
       {
-        "year": 1984,
-        "text": "Olga Skabeïeva, personnalité de la télévision et politique russe.",
+        "year": 1996,
+        "text": "Marwa Loud, chanteuse française.",
         "kind": "birth"
       },
       {
-        "year": 1983,
-        "text": "David Joy, romancier américain.",
+        "year": 1995,
+        "text": "Manon Barbaza, pentathlonienne française.",
         "kind": "birth"
       }
     ]
