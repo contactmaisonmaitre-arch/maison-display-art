@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-12T18:55:28.658Z",
+  "fetchedAt": "2026-12-13T18:26:53.896Z",
   "ephemerides": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "events": [
       {
-        "year": 1952,
-        "text": "début du Congrès mondial des peuples pour la paix à Vienne.",
+        "year": 1963,
+        "text": "adoption d'une charte du droit de l'espace par les Nations unies.",
         "kind": "event"
       },
       {
-        "year": 1901,
-        "text": "le premier message transatlantique par télégraphie sans fil est reçu par Guglielmo Marconi.",
+        "year": 1938,
+        "text": "construction du camp de concentration de Neuengamme près de Hambourg par un Kommando de Sachsenhausen.",
         "kind": "event"
       },
       {
-        "year": 1830,
-        "text": "l'Empire ottoman reconnaît l'autonomie de la principauté de Serbie.",
+        "year": 1642,
+        "text": "découverte européenne de la Nouvelle-Zélande par le navigateur néerlandais Abel Tasman.",
         "kind": "event"
       },
       {
-        "year": 2024,
-        "text": "l'Indien Gukesh D devient champion du monde d'échecs, le plus jeune de l'Histoire à 18 ans.",
+        "year": 1545,
+        "text": "début du concile de Trente.",
         "kind": "event"
       },
       {
-        "year": 2024,
-        "text": "Astro Bot remporte le Jeu vidéo de l'année aux Game Awards.",
+        "year": 2022,
+        "text": "en Nouvelle-Zélande, les personnes nées après 2008 ne pourront plus jamais acheter de cigarettes. L'âge légal pour fumer sera relevé chaque année afin d'interdire complètement le tabac.",
         "kind": "event"
       },
       {
-        "year": 2024,
-        "text": "Edith Heard, biologiste spécialiste d'épigénétique, directrice du Laboratoire européen de biologie moléculaire, reçoit la médaille d'or du CNRS.",
+        "year": 2017,
+        "text": "la Norvège arrête définitivement la FM, le pays écoutant désormais la radio numérique terrestre.",
         "kind": "event"
       }
     ],
     "births": [
       {
         "year": 2004,
-        "text": "Sky Katz (Skylar Jade Katz dite), actrice et chanteuse américaine de rap.",
+        "text": "Alejandra Villareal, musicienne mexicaine, bassiste de The Warning",
         "kind": "birth"
       },
       {
-        "year": 2002,
-        "text": "Iris Apatow, actrice américaine.",
+        "year": 2003,
+        "text": "Maisy Stella, chanteuse et musicienne canadienne.",
         "kind": "birth"
       },
       {
-        "year": 2001,
-        "text": "Michael Olise, footballeur français.",
+        "year": 1994,
+        "text": "Lisa-Kaindé Diaz, chanteuse française du groupe franco-cubain Ibeyi.",
         "kind": "birth"
       },
       {
-        "year": 1997,
-        "text": "Gaspard G, vidéaste et producteur franco-canadien.",
+        "year": 1994,
+        "text": "Naomi Diaz, chanteuse française du groupe franco-cubain Ibeyi.",
         "kind": "birth"
       },
       {
-        "year": 1996,
-        "text": "Marwa Loud, chanteuse française.",
+        "year": 1993,
+        "text": "Danielle Collins, joueuse de tennis américaine.",
         "kind": "birth"
       },
       {
-        "year": 1995,
-        "text": "Manon Barbaza, pentathlonienne française.",
+        "year": 1992,
+        "text": "Roméo Elvis, chanteur belge.",
         "kind": "birth"
       }
     ]
