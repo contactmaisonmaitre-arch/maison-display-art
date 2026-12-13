@@ -1,83 +1,17 @@
 {
   "source": "https://www.sortiradole.fr/",
-  "fetchedAt": "2026-12-12T20:58:59.634Z",
+  "fetchedAt": "2026-12-13T20:15:11.529Z",
   "facts": [
-    {
-      "emoji": "🥖",
-      "title": "Craquez pour nos douceurs de Noel",
-      "body": "Samedi 12 déc. à Dole · Marché couvert.",
-      "date": "2026-12-12"
-    },
-    {
-      "emoji": "🎶",
-      "title": "J’PEUT PAS J’AI APEROCK",
-      "body": "Samedi 12 déc. à Foucherans · Salle des Fêtes de Foucherans.",
-      "date": "2026-12-12"
-    },
-    {
-      "emoji": "🎨",
-      "title": "Visite thématique : Visite à la lampe torche",
-      "body": "Samedi 12 déc. à Dole · Musée des Beaux-Arts.",
-      "date": "2026-12-12"
-    },
-    {
-      "emoji": "📚",
-      "title": "Etre et avoir été La Madeleine Proust",
-      "body": "Samedi 12 déc. à Dole · Médiathèque de l'Hôtel-Dieu.",
-      "date": "2026-12-12"
-    },
-    {
-      "emoji": "👨‍👩‍👧",
-      "title": "Atelier Murmures et petits Elans",
-      "body": "Samedi 12 déc. à Dole · Maison de la Parentalité.",
-      "date": "2026-12-12"
-    },
-    {
-      "emoji": "☕",
-      "title": "Café Diabète",
-      "body": "Samedi 12 déc. à Dole · Espace Santé Dole Nord Jura.",
-      "date": "2026-12-12"
-    },
-    {
-      "emoji": "📍",
-      "title": "Sellig",
-      "body": "Samedi 12 déc. à Dole · La Commanderie.",
-      "date": "2026-12-12"
-    },
-    {
-      "emoji": "📍",
-      "title": "Les oiseaux au fil des saisons",
-      "body": "Samedi 12 déc. à Gevry · Réserve Naturelle Nationale de l'Île du Girard.",
-      "date": "2026-12-12"
-    },
-    {
-      "emoji": "📍",
-      "title": "Meeting International du Grand Dole de Natation",
-      "body": "Samedi 12 déc. à Dole · Espace Pierre-Talagrand.",
-      "date": "2026-12-12"
-    },
-    {
-      "emoji": "🥖",
-      "title": "Marché de Noël",
-      "body": "Samedi 12 déc. à Champdivers ·.",
-      "date": "2026-12-12"
-    },
-    {
-      "emoji": "📍",
-      "title": "Grande Braderie Solidaire",
-      "body": "Samedi 12 déc. à Dole · Manège de Brack.",
-      "date": "2026-12-12"
-    },
-    {
-      "emoji": "📍",
-      "title": "Noël des Animaux à la SPA de Dole et sa région",
-      "body": "Samedi 12 déc. à Biarne · SPA de Dole.",
-      "date": "2026-12-12"
-    },
     {
       "emoji": "🎨",
       "title": "Marché de producteurs et d'artisans de Rainans",
       "body": "Dimanche 13 déc. à Rainans ·.",
+      "date": "2026-12-13"
+    },
+    {
+      "emoji": "📍",
+      "title": "Balade des Pères Noël Motards",
+      "body": "Dimanche 13 déc. à Dole · Place Grévy.",
       "date": "2026-12-13"
     },
     {
@@ -93,10 +27,76 @@
       "date": "2026-12-13"
     },
     {
-      "emoji": "📍",
-      "title": "Balade des Pères Noël Motards",
-      "body": "Dimanche 13 déc. à Dole · Place Grévy.",
+      "emoji": "🎨",
+      "title": "Art-thérapie et musée : Quand l'art nous rencontre…",
+      "body": "Dimanche 13 déc. à Dole · Musée des Beaux-Arts.",
       "date": "2026-12-13"
+    },
+    {
+      "emoji": "🎨",
+      "title": "Les RDV de l'Histoire de Dole : Anselme de Marenches et les siens, au service du prince",
+      "body": "Mardi 15 déc. à Dole · Musée des Beaux-Arts.",
+      "date": "2026-12-15"
+    },
+    {
+      "emoji": "🎭",
+      "title": "Un contre un",
+      "body": "Mardi 15 déc. à Dole · Théâtre municipal.",
+      "date": "2026-12-15"
+    },
+    {
+      "emoji": "🎭",
+      "title": "Atelier cirque parent/enfant autour du spectacle \"un contre un\"",
+      "body": "Mercredi 16 déc. à Dole · Maison de la Parentalité.",
+      "date": "2026-12-16"
+    },
+    {
+      "emoji": "🎭",
+      "title": "Un contre un",
+      "body": "Mercredi 16 déc. à Dole · Théâtre municipal.",
+      "date": "2026-12-16"
+    },
+    {
+      "emoji": "📍",
+      "title": "RENDEZ-VOUS CONTES sur le thème de l'amitié",
+      "body": "Vendredi 18 déc. à Dole · MJC - Maison des Jeunes et de la Culture.",
+      "date": "2026-12-18"
+    },
+    {
+      "emoji": "📍",
+      "title": "RENDEZ-VOUS CONTES !",
+      "body": "Vendredi 18 déc. à Dole · MJC - Maison des Jeunes et de la Culture.",
+      "date": "2026-12-18"
+    },
+    {
+      "emoji": "📍",
+      "title": "Retraite aux flambeaux",
+      "body": "Vendredi 18 déc. à Foucherans ·.",
+      "date": "2026-12-18"
+    },
+    {
+      "emoji": "🎶",
+      "title": "Concert d'EUTERPE",
+      "body": "Vendredi 18 déc. à Champvans · Eglise.",
+      "date": "2026-12-18"
+    },
+    {
+      "emoji": "📍",
+      "title": "Hiba Tawaji invite Ibrahim Maalouf",
+      "body": "Samedi 19 déc. à Dole · La Commanderie.",
+      "date": "2026-12-19"
+    },
+    {
+      "emoji": "🎶",
+      "title": "Concert de Noël autour de J.S Bach",
+      "body": "Samedi 19 déc. à Dole · Auditorium Karl-Riepp.",
+      "date": "2026-12-19"
+    },
+    {
+      "emoji": "🎭",
+      "title": "Grand spectacle de Noël",
+      "body": "Dimanche 20 déc. à Dole · Le Pasquier.",
+      "date": "2026-12-20"
     }
   ]
 }
