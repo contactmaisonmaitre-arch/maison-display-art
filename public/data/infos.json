@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-13T18:26:53.896Z",
+  "fetchedAt": "2026-12-14T20:00:21.165Z",
   "ephemerides": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "events": [
       {
-        "year": 1963,
-        "text": "adoption d'une charte du droit de l'espace par les Nations unies.",
+        "year": 1995,
+        "text": "signature des accords de paix de Dayton sur l'ex-Yougoslavie.",
         "kind": "event"
       },
       {
-        "year": 1938,
-        "text": "construction du camp de concentration de Neuengamme près de Hambourg par un Kommando de Sachsenhausen.",
+        "year": 1944,
+        "text": "nationalisation des grandes mines de charbon en France.",
         "kind": "event"
       },
       {
-        "year": 1642,
-        "text": "découverte européenne de la Nouvelle-Zélande par le navigateur néerlandais Abel Tasman.",
+        "year": 1911,
+        "text": "Roald Amundsen, explorateur norvégien, est le premier homme à atteindre le pôle Sud.",
         "kind": "event"
       },
       {
-        "year": 1545,
-        "text": "début du concile de Trente.",
+        "year": 2024,
+        "text": "dans l'océan Indien, le cyclone Chido dévaste le département français de Mayotte.",
+        "kind": "event"
+      },
+      {
+        "year": 2023,
+        "text": "le Conseil européen donne le feu vert à l'ouverture des négociations d'adhésion à l'Union européenne avec l'Ukraine et la Moldavie et accorde le statut de candidat à la Géorgie (carte).",
         "kind": "event"
       },
       {
         "year": 2022,
-        "text": "en Nouvelle-Zélande, les personnes nées après 2008 ne pourront plus jamais acheter de cigarettes. L'âge légal pour fumer sera relevé chaque année afin d'interdire complètement le tabac.",
-        "kind": "event"
-      },
-      {
-        "year": 2017,
-        "text": "la Norvège arrête définitivement la FM, le pays écoutant désormais la radio numérique terrestre.",
+        "text": "La France remporte son match face au Maroc et gagne sa place pour la finale de la Coupe du monde 2022.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 2004,
-        "text": "Alejandra Villareal, musicienne mexicaine, bassiste de The Warning",
-        "kind": "birth"
-      },
-      {
-        "year": 2003,
-        "text": "Maisy Stella, chanteuse et musicienne canadienne.",
+        "year": 1996,
+        "text": "Raphinha, footballeur brésilien.",
         "kind": "birth"
       },
       {
         "year": 1994,
-        "text": "Lisa-Kaindé Diaz, chanteuse française du groupe franco-cubain Ibeyi.",
+        "text": "Hayley Scamurra, joueuse de hockey américaine.",
         "kind": "birth"
       },
       {
-        "year": 1994,
-        "text": "Naomi Diaz, chanteuse française du groupe franco-cubain Ibeyi.",
+        "year": 1991,
+        "text": "Offset, rappeur américain.",
         "kind": "birth"
       },
       {
-        "year": 1993,
-        "text": "Danielle Collins, joueuse de tennis américaine.",
+        "year": 1990,
+        "text": "Robert Covington, basketteur américain.",
         "kind": "birth"
       },
       {
-        "year": 1992,
-        "text": "Roméo Elvis, chanteur belge.",
+        "year": 1988,
+        "text": "Nicolas Batum, joueur français de basket-ball.",
+        "kind": "birth"
+      },
+      {
+        "year": 1988,
+        "text": "Vanessa Hudgens, actrice et chanteuse américaine.",
         "kind": "birth"
       }
     ]

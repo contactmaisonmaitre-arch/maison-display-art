@@ -1,7 +1,20 @@
 {
   "source": "https://maisonmaitre.com",
-  "fetchedAt": "2026-12-12T18:55:24.060Z",
+  "fetchedAt": "2026-12-14T20:00:14.420Z",
   "products": [
+    {
+      "handle": "bourbon-cafe-colombie-huila-250-g-sapidite",
+      "name": "Bourbon, café Colombie Huila",
+      "cat": "Sélection · Sapidité",
+      "type": "café",
+      "notes": "Le café de Noël de Maison Maitre.",
+      "price": "16 € · 250 g",
+      "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/sapidite-bourbon-packshot-transparent.png?v=1794429189",
+      "available": false,
+      "vendor": "Maison Maitre",
+      "createdAt": "2026-02-25",
+      "online": true
+    },
     {
       "handle": "le-chat-heureux-the-des-maitre-100g",
       "name": "Le Chat Heureux",
@@ -1378,19 +1391,6 @@
       "available": true,
       "vendor": "Maison Maitre",
       "createdAt": "2026-11-27",
-      "online": true
-    },
-    {
-      "handle": "bourbon-cafe-colombie-huila-250-g-sapidite",
-      "name": "Bourbon, café Colombie Huila",
-      "cat": "Sélection · Sapidité",
-      "type": "café",
-      "notes": "Le café de Noël de Maison Maitre.",
-      "price": "16 € · 250 g",
-      "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/sapidite-bourbon-packshot-transparent.png?v=1794429189",
-      "available": true,
-      "vendor": "Maison Maitre",
-      "createdAt": "2026-02-25",
       "online": true
     },
     {
