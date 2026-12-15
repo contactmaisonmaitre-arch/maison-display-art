@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-14T20:00:21.165Z",
+  "fetchedAt": "2026-12-15T23:49:17.217Z",
   "ephemerides": {
-    "date": "2026-12-14",
+    "date": "2026-12-16",
     "events": [
       {
-        "year": 1995,
-        "text": "signature des accords de paix de Dayton sur l'ex-Yougoslavie.",
+        "year": 2020,
+        "text": "la sonde spatiale chinoise Chang'e 5, lancée le 23 novembre, largue sur Terre une capsule avec des échantillons de sol lunaire, les premiers obtenus depuis Luna 24 en 1976.",
         "kind": "event"
       },
       {
-        "year": 1944,
-        "text": "nationalisation des grandes mines de charbon en France.",
+        "year": 2012,
+        "text": "affaire du viol collectif de New Delhi.",
         "kind": "event"
       },
       {
-        "year": 1911,
-        "text": "Roald Amundsen, explorateur norvégien, est le premier homme à atteindre le pôle Sud.",
+        "year": 2008,
+        "text": "création de l'Organisation de coopération spatiale Asie-Pacifique.",
         "kind": "event"
       },
       {
-        "year": 2024,
-        "text": "dans l'océan Indien, le cyclone Chido dévaste le département français de Mayotte.",
+        "year": 2004,
+        "text": "la sonde Voyager 1 quitte l'héliosphère, elle est la première création humaine à naviguer au-delà de l'une des principales « frontières » du Système solaire.",
         "kind": "event"
       },
       {
-        "year": 2023,
-        "text": "le Conseil européen donne le feu vert à l'ouverture des négociations d'adhésion à l'Union européenne avec l'Ukraine et la Moldavie et accorde le statut de candidat à la Géorgie (carte).",
+        "year": 2004,
+        "text": "Ouverture à la circulation du viaduc de Millau.",
         "kind": "event"
       },
       {
-        "year": 2022,
-        "text": "La France remporte son match face au Maroc et gagne sa place pour la finale de la Coupe du monde 2022.",
+        "year": 2002,
+        "text": "fermeture définitive du centre de Sangatte, en France.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 1996,
-        "text": "Raphinha, footballeur brésilien.",
+        "year": 1997,
+        "text": "Rashmita Minz, joueuse indienne de hockey sur gazon.",
         "kind": "birth"
       },
       {
-        "year": 1994,
-        "text": "Hayley Scamurra, joueuse de hockey américaine.",
+        "year": 1997,
+        "text": "Zara Larsson, chanteuse suédoise.",
         "kind": "birth"
       },
       {
-        "year": 1991,
-        "text": "Offset, rappeur américain.",
-        "kind": "birth"
-      },
-      {
-        "year": 1990,
-        "text": "Robert Covington, basketteur américain.",
+        "year": 1989,
+        "text": "Mikkel Bødker, hockeyeur professionnel danois.",
         "kind": "birth"
       },
       {
         "year": 1988,
-        "text": "Nicolas Batum, joueur français de basket-ball.",
+        "text": "Mats Hummels, footballeur international allemand.",
         "kind": "birth"
       },
       {
         "year": 1988,
-        "text": "Vanessa Hudgens, actrice et chanteuse américaine.",
+        "text": "Anna Popplewell, actrice britannique.",
+        "kind": "birth"
+      },
+      {
+        "year": 1987,
+        "text": "Michael Weber, hockeyeur professionnel américain.",
         "kind": "birth"
       }
     ]
