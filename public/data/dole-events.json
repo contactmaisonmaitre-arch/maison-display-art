@@ -1,25 +1,7 @@
 {
   "source": "https://www.sortiradole.fr/",
-  "fetchedAt": "2026-12-14T23:13:20.112Z",
+  "fetchedAt": "2026-12-16T01:28:25.652Z",
   "facts": [
-    {
-      "emoji": "🎨",
-      "title": "Les RDV de l'Histoire de Dole : Anselme de Marenches et les siens, au service du prince",
-      "body": "Mardi 15 déc. à Dole · Musée des Beaux-Arts.",
-      "date": "2026-12-15"
-    },
-    {
-      "emoji": "🎭",
-      "title": "Un contre un",
-      "body": "Mardi 15 déc. à Dole · Théâtre municipal.",
-      "date": "2026-12-15"
-    },
-    {
-      "emoji": "🎭",
-      "title": "Un contre un",
-      "body": "Mercredi 16 déc. à Dole · Théâtre municipal.",
-      "date": "2026-12-16"
-    },
     {
       "emoji": "📚",
       "title": "Le bus Micro-Folie ouvre ses portes",
@@ -33,21 +15,15 @@
       "date": "2026-12-16"
     },
     {
-      "emoji": "🎶",
-      "title": "Concert d'EUTERPE",
-      "body": "Vendredi 18 déc. à Champvans · Eglise.",
-      "date": "2026-12-18"
+      "emoji": "🎭",
+      "title": "Un contre un",
+      "body": "Mercredi 16 déc. à Dole · Théâtre municipal.",
+      "date": "2026-12-16"
     },
     {
       "emoji": "📍",
       "title": "Retraite aux flambeaux",
       "body": "Vendredi 18 déc. à Foucherans ·.",
-      "date": "2026-12-18"
-    },
-    {
-      "emoji": "📍",
-      "title": "RENDEZ-VOUS CONTES sur le thème de l'amitié",
-      "body": "Vendredi 18 déc. à Dole · MJC - Maison des Jeunes et de la Culture.",
       "date": "2026-12-18"
     },
     {
@@ -58,14 +34,26 @@
     },
     {
       "emoji": "🎶",
-      "title": "Concert de Noël autour de J.S Bach",
-      "body": "Samedi 19 déc. à Dole · Auditorium Karl-Riepp.",
-      "date": "2026-12-19"
+      "title": "Concert d'EUTERPE",
+      "body": "Vendredi 18 déc. à Champvans · Eglise.",
+      "date": "2026-12-18"
+    },
+    {
+      "emoji": "📍",
+      "title": "RENDEZ-VOUS CONTES sur le thème de l'amitié",
+      "body": "Vendredi 18 déc. à Dole · MJC - Maison des Jeunes et de la Culture.",
+      "date": "2026-12-18"
     },
     {
       "emoji": "📍",
       "title": "Hiba Tawaji invite Ibrahim Maalouf",
       "body": "Samedi 19 déc. à Dole · La Commanderie.",
+      "date": "2026-12-19"
+    },
+    {
+      "emoji": "🎶",
+      "title": "Concert de Noël autour de J.S Bach",
+      "body": "Samedi 19 déc. à Dole · Auditorium Karl-Riepp.",
       "date": "2026-12-19"
     },
     {
@@ -76,14 +64,14 @@
     },
     {
       "emoji": "👨‍👩‍👧",
-      "title": "Ateliers PARCOURSUP",
-      "body": "Lundi 21 déc. à Dole · CIO de Dole.",
+      "title": "Atelier Famille : Chocolat",
+      "body": "Lundi 21 déc. à Dole · Maison Natale de Louis Pasteur.",
       "date": "2026-12-21"
     },
     {
       "emoji": "👨‍👩‍👧",
-      "title": "Atelier Famille : Chocolat",
-      "body": "Lundi 21 déc. à Dole · Maison Natale de Louis Pasteur.",
+      "title": "Ateliers PARCOURSUP",
+      "body": "Lundi 21 déc. à Dole · CIO de Dole.",
       "date": "2026-12-21"
     },
     {
@@ -97,6 +85,18 @@
       "title": "Visite guidée, Dole s’illumine",
       "body": "Mercredi 23 déc. à Dole · Dole Tourisme.",
       "date": "2026-12-23"
+    },
+    {
+      "emoji": "📍",
+      "title": "Montées au clocher",
+      "body": "Samedi 26 déc. à Dole · Collégiale Notre-Dame.",
+      "date": "2026-12-26"
+    },
+    {
+      "emoji": "📍",
+      "title": "Marie Pasteur",
+      "body": "Dimanche 27 déc. à Dole · Maison Natale de Louis Pasteur.",
+      "date": "2026-12-27"
     }
   ]
 }
