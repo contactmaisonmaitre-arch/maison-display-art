@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-15T23:49:17.217Z",
+  "fetchedAt": "2026-12-17T10:32:49.005Z",
   "ephemerides": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "events": [
       {
-        "year": 2020,
-        "text": "la sonde spatiale chinoise Chang'e 5, lancée le 23 novembre, largue sur Terre une capsule avec des échantillons de sol lunaire, les premiers obtenus depuis Luna 24 en 1976.",
+        "year": 1946,
+        "text": "en France, la Météorologie nationale présente son premier bulletin météo télévisé.",
         "kind": "event"
       },
       {
-        "year": 2012,
-        "text": "affaire du viol collectif de New Delhi.",
+        "year": 1819,
+        "text": "formée des actuels Venezuela, Équateur, Panama et Colombie, la Grande Colombie est fondée par Simón Bolívar.",
         "kind": "event"
       },
       {
-        "year": 2008,
-        "text": "création de l'Organisation de coopération spatiale Asie-Pacifique.",
+        "year": 2024,
+        "text": "au Danemark, la justice rejette la demande japonaise d'extradition du militant écologiste canadien Paul Watson, détenu au Groenland depuis le 21 juillet, et le libère.",
         "kind": "event"
       },
       {
-        "year": 2004,
-        "text": "la sonde Voyager 1 quitte l'héliosphère, elle est la première création humaine à naviguer au-delà de l'une des principales « frontières » du Système solaire.",
+        "year": 2015,
+        "text": "Vivendi annonce l'acquisition majoritaire du capital de Radionomy, acteur majeur de la radio numérique dans le monde.",
         "kind": "event"
       },
       {
-        "year": 2004,
-        "text": "Ouverture à la circulation du viaduc de Millau.",
+        "year": 2014,
+        "text": "Annonce d'un rapprochement américano-cubain.",
         "kind": "event"
       },
       {
-        "year": 2002,
-        "text": "fermeture définitive du centre de Sangatte, en France.",
+        "year": 1998,
+        "text": "en Islande, le Parlement adopte une loi permettant le recueil de données médicales et génétiques de la population par des compagnies privées.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 1997,
-        "text": "Rashmita Minz, joueuse indienne de hockey sur gazon.",
+        "year": 2007,
+        "text": "James Mountbatten-Windsor, prince britannique.",
+        "kind": "birth"
+      },
+      {
+        "year": 1998,
+        "text": "Martin Ødegaard, footballeur international norvégien.",
+        "kind": "birth"
+      },
+      {
+        "year": 1998,
+        "text": "Manu Ríos, acteur espagnol.",
         "kind": "birth"
       },
       {
         "year": 1997,
-        "text": "Zara Larsson, chanteuse suédoise.",
+        "text": "Jessie Eldridge, joueuse de hockey canadienne.",
         "kind": "birth"
       },
       {
-        "year": 1989,
-        "text": "Mikkel Bødker, hockeyeur professionnel danois.",
+        "year": 1996,
+        "text": "Kungs (Valentin Brunel), DJ, auteur-compositeur et musicien français.",
         "kind": "birth"
       },
       {
-        "year": 1988,
-        "text": "Mats Hummels, footballeur international allemand.",
-        "kind": "birth"
-      },
-      {
-        "year": 1988,
-        "text": "Anna Popplewell, actrice britannique.",
-        "kind": "birth"
-      },
-      {
-        "year": 1987,
-        "text": "Michael Weber, hockeyeur professionnel américain.",
+        "year": 1993,
+        "text": "Chavano Rainier « Buddy » Hield, basketteur bahaméen.",
         "kind": "birth"
       }
     ]
