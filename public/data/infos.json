@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-17T10:32:49.005Z",
+  "fetchedAt": "2026-12-18T10:02:43.170Z",
   "ephemerides": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "events": [
       {
-        "year": 1946,
-        "text": "en France, la Météorologie nationale présente son premier bulletin météo télévisé.",
-        "kind": "event"
-      },
-      {
-        "year": 1819,
-        "text": "formée des actuels Venezuela, Équateur, Panama et Colombie, la Grande Colombie est fondée par Simón Bolívar.",
-        "kind": "event"
-      },
-      {
         "year": 2024,
-        "text": "au Danemark, la justice rejette la demande japonaise d'extradition du militant écologiste canadien Paul Watson, détenu au Groenland depuis le 21 juillet, et le libère.",
+        "text": "le pape François canonise par équipollence les seize carmélites de Compiègne (vitrail).",
         "kind": "event"
       },
       {
-        "year": 2015,
-        "text": "Vivendi annonce l'acquisition majoritaire du capital de Radionomy, acteur majeur de la radio numérique dans le monde.",
+        "year": 2013,
+        "text": "à Paris, première implantation d'un cœur artificiel « total » à l'hôpital européen Georges-Pompidou.",
         "kind": "event"
       },
       {
-        "year": 2014,
-        "text": "Annonce d'un rapprochement américano-cubain.",
+        "year": 2006,
+        "text": "en France, inauguration de SOLEIL, synchrotron de troisième génération.",
         "kind": "event"
       },
       {
-        "year": 1998,
-        "text": "en Islande, le Parlement adopte une loi permettant le recueil de données médicales et génétiques de la population par des compagnies privées.",
+        "year": 1986,
+        "text": "en Amérique latine, huit pays forment le groupe de Rio, association visant à améliorer la coopération au sein du continent.",
+        "kind": "event"
+      },
+      {
+        "year": 1865,
+        "text": "aux États-Unis, le XIIIe amendement de la Constitution abolissant l'esclavage entre en vigueur après son adoption par le Congrès douze jours plus tôt.",
+        "kind": "event"
+      },
+      {
+        "year": 1118,
+        "text": "en Aragon, Alphonse Ier reprend Saragosse aux Almoravides.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 2007,
-        "text": "James Mountbatten-Windsor, prince britannique.",
+        "year": 2003,
+        "text": "Adama Bal, basketteur français.",
         "kind": "birth"
       },
       {
-        "year": 1998,
-        "text": "Martin Ødegaard, footballeur international norvégien.",
+        "year": 2001,
+        "text": "Billie Eilish, chanteuse américaine.",
         "kind": "birth"
       },
       {
-        "year": 1998,
-        "text": "Manu Ríos, acteur espagnol.",
+        "year": 2001,
+        "text": "Jalen Johnson, basketteur américain.",
         "kind": "birth"
       },
       {
-        "year": 1997,
-        "text": "Jessie Eldridge, joueuse de hockey canadienne.",
+        "year": 1994,
+        "text": "Gerard Gumbau, footballeur espagnol.",
         "kind": "birth"
       },
       {
-        "year": 1996,
-        "text": "Kungs (Valentin Brunel), DJ, auteur-compositeur et musicien français.",
+        "year": 1992,
+        "text": "Bridgit Mendler, actrice et chanteuse américaine.",
         "kind": "birth"
       },
       {
-        "year": 1993,
-        "text": "Chavano Rainier « Buddy » Hield, basketteur bahaméen.",
+        "year": 1992,
+        "text": "Kristen Faulkner, cycliste américaine, championne olympique.",
         "kind": "birth"
       }
     ]
