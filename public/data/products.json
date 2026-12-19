@@ -1,6 +1,6 @@
 {
   "source": "https://maisonmaitre.com",
-  "fetchedAt": "2026-12-16T14:51:48.280Z",
+  "fetchedAt": "2026-12-19T09:38:24.920Z",
   "products": [
     {
       "handle": "bourbon-cafe-colombie-huila-250-g-sapidite",
@@ -296,7 +296,7 @@
       "notes": "INFUSION AROMATISÉE Ingrédients : MÉLANGE DE PLANTES (FENOUIL, MÉLISSE, ANIS, CARVI,…",
       "price": "10,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/sentier-givre-packshot.jpg?v=1795894142",
-      "available": false,
+      "available": true,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
@@ -517,7 +517,7 @@
       "notes": "THÉ NOIR Origine : Inde · Assam · District de Dibrugarh · Jardin de Mokalbari Créé en…",
       "price": "19,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/vrac-macro-assam-mokalbari.jpg?v=1797080767",
-      "available": false,
+      "available": true,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
@@ -595,7 +595,7 @@
       "notes": "THÉ VERT Ingrédients : THÉ VERT, RIZ GRILLÉ, GENMAICHA (THÉ VERT, RIZ GRILLÉ, RIZ…",
       "price": "15,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/vrac-macro-gen-mai-cha.jpg?v=1795894117",
-      "available": false,
+      "available": true,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
@@ -634,7 +634,7 @@
       "notes": "THÉ VERT AROMATISÉ Ingrédients : THÉ VERT, ARÔME NATUREL DE BERGAMOTE, ARÔME…",
       "price": "10,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/vrac-macro-theatre-royal.jpg?v=1795894113",
-      "available": false,
+      "available": true,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
@@ -790,7 +790,7 @@
       "notes": "THÉ BLANC Ingrédients : THÉ BLANC CHINOIS NATURE Préparation : 11 g/L · 85 °C · 3 min…",
       "price": "16,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/vrac-macro-pai-mu-tan.jpg?v=1797080767",
-      "available": false,
+      "available": true,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
@@ -998,7 +998,7 @@
       "notes": "INFUSION Ingrédients : CITRONNELLE, FLEURS DE TILLEUL, MENTHE POIVRÉE, CARTHAME,…",
       "price": "13,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/vrac-macro-evasion-en-montagne.jpg?v=1795894079",
-      "available": false,
+      "available": true,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
@@ -1115,7 +1115,7 @@
       "notes": "INFUSION Ingrédients : HIBISCUS, CYNORHODON, MORCEAUX DE POMME (POMME, ANTIOXYDANT :…",
       "price": "10,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/vrac-macro-delice-des-vergers.jpg?v=1797080767",
-      "available": false,
+      "available": true,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true

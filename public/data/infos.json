@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-18T10:02:43.170Z",
+  "fetchedAt": "2026-12-19T09:38:28.955Z",
   "ephemerides": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "events": [
       {
-        "year": 2024,
-        "text": "le pape François canonise par équipollence les seize carmélites de Compiègne (vitrail).",
-        "kind": "event"
-      },
-      {
         "year": 2013,
-        "text": "à Paris, première implantation d'un cœur artificiel « total » à l'hôpital européen Georges-Pompidou.",
+        "text": "Gaia, satellite européen ayant pour mission la constitution d’un catalogue astronomique d'environ un milliard d'objets, est lancé depuis le Centre spatial guyanais.",
         "kind": "event"
       },
       {
-        "year": 2006,
-        "text": "en France, inauguration de SOLEIL, synchrotron de troisième génération.",
+        "year": 1978,
+        "text": "panne d'électricité géante en France.",
         "kind": "event"
       },
       {
-        "year": 1986,
-        "text": "en Amérique latine, huit pays forment le groupe de Rio, association visant à améliorer la coopération au sein du continent.",
+        "year": 1964,
+        "text": "André Malraux prononce son discours « Entre ici » lors de la panthéonisation de Jean Moulin.",
         "kind": "event"
       },
       {
-        "year": 1865,
-        "text": "aux États-Unis, le XIIIe amendement de la Constitution abolissant l'esclavage entre en vigueur après son adoption par le Congrès douze jours plus tôt.",
+        "year": 1914,
+        "text": "les Britanniques imposent leur protectorat à l'Égypte.",
         "kind": "event"
       },
       {
-        "year": 1118,
-        "text": "en Aragon, Alphonse Ier reprend Saragosse aux Almoravides.",
+        "year": 1180,
+        "text": "au Japon, le Kōfuku-ji est réduit en cendres durant le siège de Nara.",
+        "kind": "event"
+      },
+      {
+        "year": 2024,
+        "text": "en France, Dominique Pelicot et cinquante autres hommes sont reconnus coupables du viol collectif de son ex-femme Gisèle Pelicot.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 2003,
-        "text": "Adama Bal, basketteur français.",
-        "kind": "birth"
-      },
-      {
-        "year": 2001,
-        "text": "Billie Eilish, chanteuse américaine.",
-        "kind": "birth"
-      },
-      {
-        "year": 2001,
-        "text": "Jalen Johnson, basketteur américain.",
+        "year": 1994,
+        "text": "Maudy Ayunda, actrice et chanteuse-compositrice indonésienne.",
         "kind": "birth"
       },
       {
         "year": 1994,
-        "text": "Gerard Gumbau, footballeur espagnol.",
+        "text": "M'Baye Niang, footballeur français.",
         "kind": "birth"
       },
       {
-        "year": 1992,
-        "text": "Bridgit Mendler, actrice et chanteuse américaine.",
+        "year": 1993,
+        "text": "Hermione Corfield, actrice britannique.",
         "kind": "birth"
       },
       {
-        "year": 1992,
-        "text": "Kristen Faulkner, cycliste américaine, championne olympique.",
+        "year": 1990,
+        "text": "Sally Fitzgibbons, surfeuse australienne.",
+        "kind": "birth"
+      },
+      {
+        "year": 1988,
+        "text": "Niklas Landin Jacobsen, handballeur danois.",
+        "kind": "birth"
+      },
+      {
+        "year": 1988,
+        "text": "Alexis Sánchez, footballeur chilien.",
         "kind": "birth"
       }
     ]
