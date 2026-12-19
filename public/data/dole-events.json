@@ -1,31 +1,7 @@
 {
   "source": "https://www.sortiradole.fr/",
-  "fetchedAt": "2026-12-18T11:33:28.712Z",
+  "fetchedAt": "2026-12-19T10:57:31.117Z",
   "facts": [
-    {
-      "emoji": "🎶",
-      "title": "Concert d'EUTERPE",
-      "body": "Vendredi 18 déc. à Champvans · Eglise.",
-      "date": "2026-12-18"
-    },
-    {
-      "emoji": "📍",
-      "title": "RENDEZ-VOUS CONTES !",
-      "body": "Vendredi 18 déc. à Dole · MJC - Maison des Jeunes et de la Culture.",
-      "date": "2026-12-18"
-    },
-    {
-      "emoji": "📍",
-      "title": "RENDEZ-VOUS CONTES sur le thème de l'amitié",
-      "body": "Vendredi 18 déc. à Dole · MJC - Maison des Jeunes et de la Culture.",
-      "date": "2026-12-18"
-    },
-    {
-      "emoji": "📍",
-      "title": "Retraite aux flambeaux",
-      "body": "Vendredi 18 déc. à Foucherans ·.",
-      "date": "2026-12-18"
-    },
     {
       "emoji": "📍",
       "title": "Hiba Tawaji invite Ibrahim Maalouf",
@@ -57,15 +33,15 @@
       "date": "2026-12-21"
     },
     {
-      "emoji": "📍",
-      "title": "Visite guidée, Dole s’illumine",
-      "body": "Mercredi 23 déc. à Dole · Dole Tourisme.",
-      "date": "2026-12-23"
-    },
-    {
       "emoji": "👨‍👩‍👧",
       "title": "Atelier Famille : Science des couleurs",
       "body": "Mercredi 23 déc. à Dole · Maison Natale de Louis Pasteur.",
+      "date": "2026-12-23"
+    },
+    {
+      "emoji": "📍",
+      "title": "Visite guidée, Dole s’illumine",
+      "body": "Mercredi 23 déc. à Dole · Dole Tourisme.",
       "date": "2026-12-23"
     },
     {
@@ -81,6 +57,12 @@
       "date": "2026-12-27"
     },
     {
+      "emoji": "📍",
+      "title": "La Société des amis de Pasteur, 100 ans de passion",
+      "body": "Dimanche 27 déc. à Dole · Maison Natale de Louis Pasteur.",
+      "date": "2026-12-27"
+    },
+    {
       "emoji": "👨‍👩‍👧",
       "title": "Atelier Famille : Détective du goût",
       "body": "Lundi 28 déc. à Dole · Maison Natale de Louis Pasteur.",
@@ -90,6 +72,12 @@
       "emoji": "🏺",
       "title": "RDV DU PATRIMOINE : Les secrets de l'apothicairerie",
       "body": "Mercredi 30 déc. à Dole · L'Apothicairerie de l'hôtel-Dieu.",
+      "date": "2026-12-30"
+    },
+    {
+      "emoji": "👨‍👩‍👧",
+      "title": "Atelier Famille : Chocolat",
+      "body": "Mercredi 30 déc. à Dole · Maison Natale de Louis Pasteur.",
       "date": "2026-12-30"
     },
     {
