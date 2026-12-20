@@ -1,19 +1,7 @@
 {
   "source": "https://www.sortiradole.fr/",
-  "fetchedAt": "2026-12-19T10:57:31.117Z",
+  "fetchedAt": "2026-12-20T11:04:00.113Z",
   "facts": [
-    {
-      "emoji": "📍",
-      "title": "Hiba Tawaji invite Ibrahim Maalouf",
-      "body": "Samedi 19 déc. à Dole · La Commanderie.",
-      "date": "2026-12-19"
-    },
-    {
-      "emoji": "🎶",
-      "title": "Concert de Noël autour de J.S Bach",
-      "body": "Samedi 19 déc. à Dole · Auditorium Karl-Riepp.",
-      "date": "2026-12-19"
-    },
     {
       "emoji": "🎭",
       "title": "Grand spectacle de Noël",
@@ -69,9 +57,9 @@
       "date": "2026-12-28"
     },
     {
-      "emoji": "🏺",
-      "title": "RDV DU PATRIMOINE : Les secrets de l'apothicairerie",
-      "body": "Mercredi 30 déc. à Dole · L'Apothicairerie de l'hôtel-Dieu.",
+      "emoji": "📍",
+      "title": "Noël ouvre les portes des chapelles",
+      "body": "Mercredi 30 déc. à Dole · Dole Tourisme.",
       "date": "2026-12-30"
     },
     {
@@ -81,9 +69,9 @@
       "date": "2026-12-30"
     },
     {
-      "emoji": "📍",
-      "title": "Noël ouvre les portes des chapelles",
-      "body": "Mercredi 30 déc. à Dole · Dole Tourisme.",
+      "emoji": "🏺",
+      "title": "RDV DU PATRIMOINE : Les secrets de l'apothicairerie",
+      "body": "Mercredi 30 déc. à Dole · L'Apothicairerie de l'hôtel-Dieu.",
       "date": "2026-12-30"
     }
   ]
