@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-19T09:38:28.955Z",
+  "fetchedAt": "2026-12-20T09:44:23.283Z",
   "ephemerides": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "events": [
       {
-        "year": 2013,
-        "text": "Gaia, satellite européen ayant pour mission la constitution d’un catalogue astronomique d'environ un milliard d'objets, est lancé depuis le Centre spatial guyanais.",
+        "year": 1812,
+        "text": "à Berlin, les frères Grimm publient la première édition des Contes de l'enfance et du foyer.",
         "kind": "event"
       },
       {
-        "year": 1978,
-        "text": "panne d'électricité géante en France.",
+        "year": 1582,
+        "text": "en raison de l'adoption du calendrier grégorien par Henri III, la journée du 20 décembre suit celle du 9 décembre en France.",
         "kind": "event"
       },
       {
-        "year": 1964,
-        "text": "André Malraux prononce son discours « Entre ici » lors de la panthéonisation de Jean Moulin.",
+        "year": 2011,
+        "text": "découverte des deux premières exoplanètes de taille terrestre, Kepler-20e et Kepler-20f.",
         "kind": "event"
       },
       {
-        "year": 1914,
-        "text": "les Britanniques imposent leur protectorat à l'Égypte.",
+        "year": 1999,
+        "text": "établissement de la région administrative spéciale de Macao, territoire rétrocédé par le Portugal à la Chine.",
         "kind": "event"
       },
       {
-        "year": 1180,
-        "text": "au Japon, le Kōfuku-ji est réduit en cendres durant le siège de Nara.",
+        "year": 1997,
+        "text": "en Afrique du Sud, Nelson Mandela fait ses adieux à l'ANC ; son « dauphin » Thabo Mbeki lui succède à la présidence.",
         "kind": "event"
       },
       {
-        "year": 2024,
-        "text": "en France, Dominique Pelicot et cinquante autres hommes sont reconnus coupables du viol collectif de son ex-femme Gisèle Pelicot.",
+        "year": 1995,
+        "text": "passation officielle des pouvoirs de l'ONU à l'OTAN, en Bosnie-Herzégovine.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 1994,
-        "text": "Maudy Ayunda, actrice et chanteuse-compositrice indonésienne.",
+        "year": 1998,
+        "text": "Kylian Mbappé, footballeur international français.",
+        "kind": "birth"
+      },
+      {
+        "year": 1996,
+        "text": "Jarrod Bowen, footballeur international anglais.",
+        "kind": "birth"
+      },
+      {
+        "year": 1995,
+        "text": "Irama né Filippo Maria Fanti (1995-) chanteur italien.",
+        "kind": "birth"
+      },
+      {
+        "year": 1995,
+        "text": "Feliks Zemdegs, champion australien de Rubik's Cube.",
         "kind": "birth"
       },
       {
         "year": 1994,
-        "text": "M'Baye Niang, footballeur français.",
+        "text": "Wes Iwundu, basketteur américain.",
         "kind": "birth"
       },
       {
-        "year": 1993,
-        "text": "Hermione Corfield, actrice britannique.",
-        "kind": "birth"
-      },
-      {
-        "year": 1990,
-        "text": "Sally Fitzgibbons, surfeuse australienne.",
-        "kind": "birth"
-      },
-      {
-        "year": 1988,
-        "text": "Niklas Landin Jacobsen, handballeur danois.",
-        "kind": "birth"
-      },
-      {
-        "year": 1988,
-        "text": "Alexis Sánchez, footballeur chilien.",
+        "year": 1994,
+        "text": "Emmanuel Niyoyabikoze, sage-femme et militant écologiste burundais.",
         "kind": "birth"
       }
     ]
