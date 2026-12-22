@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-21T11:12:04.493Z",
+  "fetchedAt": "2026-12-22T10:47:13.396Z",
   "ephemerides": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "events": [
       {
-        "year": 1979,
-        "text": "à Londres, la signature des accords de Lancaster House donne ses bases constitutionnelles à la Rhodésie du Sud, futur Zimbabwe.",
+        "year": 1937,
+        "text": "à New York, ouverture du tunnel Lincoln.",
         "kind": "event"
       },
       {
-        "year": 1972,
-        "text": "à Berlin, signature du traité fondamental par lequel l'Allemagne de l'Ouest et la République démocratique allemande se reconnaissent mutuellement.",
+        "year": 1666,
+        "text": "à Paris, séance inaugurale de l'Académie royale des sciences.",
         "kind": "event"
       },
       {
-        "year": 1968,
-        "text": "lancement d’Apollo 8, premier vol spatial habité au-delà de l'orbite terrestre.",
+        "year": 2012,
+        "text": "le pape Benoît XVI gracie son majordome, Paolo Gabriele, qui avait été condamné par le Tribunal de la Cité du Vatican pour son implication dans les Vatileaks.",
         "kind": "event"
       },
       {
-        "year": 1880,
-        "text": "Camille Sée, député de la gauche républicaine, fait adopter la loi sur l'enseignement des jeunes filles en France.",
+        "year": 2012,
+        "text": "125e anniversaire de la naissance de Srinivasa Ramanujan, point d'orgue de l'Année nationale des mathématiques en Inde.",
         "kind": "event"
       },
       {
-        "year": 1163,
-        "text": "raz-de-marée de la Saint-Thomas en Hollande.",
+        "year": 1949,
+        "text": "en Côte d'Ivoire, début de la marche des femmes sur Grand-Bassam pour demander la libération de prisonniers politiques.",
         "kind": "event"
       },
       {
-        "year": 2019,
-        "text": "En France, l'intégration de la technologie DAB+ devient obligatoire dans les récepteurs de radio proposés à la vente.",
+        "year": 1937,
+        "text": "ouverture au trafic du Lincoln Tunnel, tunnel routier qui traverse le fleuve Hudson américain pour relier New York à Weehawken (New Jersey).",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 2006,
-        "text": "Cooper Flagg, joueur de basket-ball américain.",
+        "year": 2001,
+        "text": "CC, Copy Cat, chatte américaine texane, première animale de compagnie clonée connue (° 3 mars 2020).",
         "kind": "birth"
       },
       {
-        "year": 1996,
-        "text": "Kaitlyn Dever, actrice américaine.",
+        "year": 2001,
+        "text": "Camila Osorio, joueuse de tennis colombienne.",
+        "kind": "birth"
+      },
+      {
+        "year": 1998,
+        "text": "Genevieve Hannelius, chanteuse et actrice américaine.",
+        "kind": "birth"
+      },
+      {
+        "year": 1997,
+        "text": "Clémence Beretta, athlète française.",
+        "kind": "birth"
+      },
+      {
+        "year": 1994,
+        "text": "Brendan Chardonnet, footballeur français.",
         "kind": "birth"
       },
       {
         "year": 1993,
-        "text": "Cody Ceci, hockeyeur sur glace canadien.",
-        "kind": "birth"
-      },
-      {
-        "year": 1990,
-        "text": "Hercule Nze Souala, ancien rappeur devenu aujourd'hui entrepreneur, politicien et auteur gabonais.",
-        "kind": "birth"
-      },
-      {
-        "year": 1988,
-        "text": "Kevin Anderson, basketteur américain.",
-        "kind": "birth"
-      },
-      {
-        "year": 1988,
-        "text": "Markeith Cummings, basketteur américain.",
+        "text": "Meghan Trainor, chanteuse, compositrice, musicienne et productrice américaine.",
         "kind": "birth"
       }
     ]
