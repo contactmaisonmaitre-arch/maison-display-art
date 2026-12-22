@@ -45,6 +45,7 @@ export const DEFAULT_PLAYLIST: PlaylistEntry[] = [
   { type: "anecdote", seconds: 14 },
   { type: "annonce", seconds: 14 },
   { type: "club", seconds: 30, from: "2026-11-04" },
+  { type: "evie-theory", seconds: 78 },
 ];
 
 /**

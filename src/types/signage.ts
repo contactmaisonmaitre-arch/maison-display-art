@@ -52,7 +52,8 @@ export type SceneType =
   | "conseil"
   | "grain"
   | "edito"
-  | "plan";
+  | "plan"
+  | "evie-theory";
 
 export interface Scene {
   type: SceneType;

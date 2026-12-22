@@ -113,6 +113,13 @@ n'apparaît pas sur la TV. Sans jeton : les 25 photos choisies à la main.
   platine, bronze, noir). Annonce « le Club » du 4 au 30/11 dans `annonces.json`.
 - Aperçus : `?scene=club&pause`, `?scene=cheminee&pause`, `?scene=video&pause`.
 
+## Pub Evie Theory (scène `evie-theory`)
+
+Cheffe privée à domicile : 6 écrans, 78 s, un seul QR code vers evietheory.com/particuliers.
+Textes et prix dans `src/components/signage/scenes/EvieTheoryScene.tsx` (à garder d'accord avec son site),
+photos dans `public/evie-theory/`. Aperçu : `?scene=evie-theory&pause&step=1` (1 à 6).
+Pour la couper : `"enabled": false` sur ses entrées dans `public/data/playlist.json`.
+
 ## Dev
 
 ```bash

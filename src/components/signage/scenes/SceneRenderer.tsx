@@ -31,6 +31,7 @@ import { NoelMenuScene } from "./NoelMenuScene";
 import { ConseilScene } from "./ConseilScene";
 import { GrainScene } from "./GrainScene";
 import { EditoScene } from "./EditoScene";
+import { EvieTheoryScene } from "./EvieTheoryScene";
 
 interface SceneRendererProps {
   scene: Scene;
@@ -124,6 +125,8 @@ export const SceneRenderer = memo(({ scene, weather, active }: SceneRendererProp
       return <EditoScene id={scene.slide} />;
     case "club":
       return <ClubScene active={active} duration={scene.duration} />;
+    case "evie-theory":
+      return <EvieTheoryScene active={active} duration={scene.duration} />;
     default:
       return null;
   }
