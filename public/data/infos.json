@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-22T10:47:13.396Z",
+  "fetchedAt": "2026-12-23T10:54:26.231Z",
   "ephemerides": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "events": [
       {
-        "year": 1937,
-        "text": "à New York, ouverture du tunnel Lincoln.",
+        "year": 1913,
+        "text": "création de la Réserve fédérale des États-Unis.",
         "kind": "event"
       },
       {
-        "year": 1666,
-        "text": "à Paris, séance inaugurale de l'Académie royale des sciences.",
+        "year": 1865,
+        "text": "la France, l'Italie, la Suisse et la Belgique fondent l'Union monétaire latine.",
         "kind": "event"
       },
       {
-        "year": 2012,
-        "text": "le pape Benoît XVI gracie son majordome, Paolo Gabriele, qui avait été condamné par le Tribunal de la Cité du Vatican pour son implication dans les Vatileaks.",
+        "year": 562,
+        "text": "à Constantinople, consécration de la nouvelle basilique Sainte-Sophie.",
         "kind": "event"
       },
       {
-        "year": 2012,
-        "text": "125e anniversaire de la naissance de Srinivasa Ramanujan, point d'orgue de l'Année nationale des mathématiques en Inde.",
+        "year": 2025,
+        "text": "les États-Unis interdisent de séjour Thierry Breton et quatre autres supposées « figures de proue du complexe industriel mondial de la censure ».",
         "kind": "event"
       },
       {
-        "year": 1949,
-        "text": "en Côte d'Ivoire, début de la marche des femmes sur Grand-Bassam pour demander la libération de prisonniers politiques.",
+        "year": 2020,
+        "text": "début d'une phase de \"gibbosité montante\" de la Lune, entre premier quartier du 22 et pleine Lune du 30 (hémisphère nord terrestre).",
         "kind": "event"
       },
       {
-        "year": 1937,
-        "text": "ouverture au trafic du Lincoln Tunnel, tunnel routier qui traverse le fleuve Hudson américain pour relier New York à Weehawken (New Jersey).",
+        "year": 2020,
+        "text": "en Éthiopie, au moins cent personnes sont massacrées avant l'aube dans la zone Metekel de l'État du Benishangul-Gumuz.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 2001,
-        "text": "CC, Copy Cat, chatte américaine texane, première animale de compagnie clonée connue (° 3 mars 2020).",
-        "kind": "birth"
-      },
-      {
-        "year": 2001,
-        "text": "Camila Osorio, joueuse de tennis colombienne.",
-        "kind": "birth"
-      },
-      {
-        "year": 1998,
-        "text": "Genevieve Hannelius, chanteuse et actrice américaine.",
+        "year": 2002,
+        "text": "Finn Wolfhard, acteur, musicien et réalisateur canadien.",
         "kind": "birth"
       },
       {
         "year": 1997,
-        "text": "Clémence Beretta, athlète française.",
+        "text": "Luka Jović, footballeur international serbe.",
         "kind": "birth"
       },
       {
-        "year": 1994,
-        "text": "Brendan Chardonnet, footballeur français.",
+        "year": 1992,
+        "text": "Fabian Halbig, musicien allemand, batteur et trompettiste du groupe Killerpilze.",
         "kind": "birth"
       },
       {
-        "year": 1993,
-        "text": "Meghan Trainor, chanteuse, compositrice, musicienne et productrice américaine.",
+        "year": 1988,
+        "text": "Erika Jones, archère américaine.",
+        "kind": "birth"
+      },
+      {
+        "year": 1988,
+        "text": "Yuka Kashino (樫野有香), chanteuse japonaise du groupe Perfume.",
+        "kind": "birth"
+      },
+      {
+        "year": 1987,
+        "text": "Andreas Engqvist, hockeyeur professionnel suédois.",
         "kind": "birth"
       }
     ]
