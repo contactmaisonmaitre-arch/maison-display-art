@@ -1,19 +1,7 @@
 {
   "source": "https://www.sortiradole.fr/",
-  "fetchedAt": "2026-12-23T12:36:44.415Z",
+  "fetchedAt": "2026-12-24T12:44:49.419Z",
   "facts": [
-    {
-      "emoji": "📍",
-      "title": "Visite guidée, Dole s’illumine",
-      "body": "Mercredi 23 déc. à Dole · Dole Tourisme.",
-      "date": "2026-12-23"
-    },
-    {
-      "emoji": "👨‍👩‍👧",
-      "title": "Atelier Famille : Science des couleurs",
-      "body": "Mercredi 23 déc. à Dole · Maison Natale de Louis Pasteur.",
-      "date": "2026-12-23"
-    },
     {
       "emoji": "📍",
       "title": "Montées au clocher",
@@ -39,12 +27,6 @@
       "date": "2026-12-28"
     },
     {
-      "emoji": "📍",
-      "title": "Noël ouvre les portes des chapelles",
-      "body": "Mercredi 30 déc. à Dole · Dole Tourisme.",
-      "date": "2026-12-30"
-    },
-    {
       "emoji": "👨‍👩‍👧",
       "title": "Atelier Famille : Chocolat",
       "body": "Mercredi 30 déc. à Dole · Maison Natale de Louis Pasteur.",
@@ -54,6 +36,12 @@
       "emoji": "🏺",
       "title": "RDV DU PATRIMOINE : Les secrets de l'apothicairerie",
       "body": "Mercredi 30 déc. à Dole · L'Apothicairerie de l'hôtel-Dieu.",
+      "date": "2026-12-30"
+    },
+    {
+      "emoji": "📍",
+      "title": "Noël ouvre les portes des chapelles",
+      "body": "Mercredi 30 déc. à Dole · Dole Tourisme.",
       "date": "2026-12-30"
     }
   ]
