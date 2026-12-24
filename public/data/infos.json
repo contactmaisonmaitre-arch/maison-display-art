@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-23T10:54:26.231Z",
+  "fetchedAt": "2026-12-24T10:55:19.570Z",
   "ephemerides": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "events": [
       {
-        "year": 1913,
-        "text": "création de la Réserve fédérale des États-Unis.",
+        "year": 1979,
+        "text": "en Guyane, la première fusée Ariane décolle du Centre spatial guyanais.",
         "kind": "event"
       },
       {
-        "year": 1865,
-        "text": "la France, l'Italie, la Suisse et la Belgique fondent l'Union monétaire latine.",
+        "year": 1794,
+        "text": "en France, la Convention thermidorienne abolit la loi du Maximum général, votée le 29 septembre 1793 par la Convention montagnarde.",
         "kind": "event"
       },
       {
-        "year": 562,
-        "text": "à Constantinople, consécration de la nouvelle basilique Sainte-Sophie.",
-        "kind": "event"
-      },
-      {
-        "year": 2025,
-        "text": "les États-Unis interdisent de séjour Thierry Breton et quatre autres supposées « figures de proue du complexe industriel mondial de la censure ».",
+        "year": 2024,
+        "text": "la sonde solaire Parker s'approche au plus près du Soleil.",
         "kind": "event"
       },
       {
         "year": 2020,
-        "text": "début d'une phase de \"gibbosité montante\" de la Lune, entre premier quartier du 22 et pleine Lune du 30 (hémisphère nord terrestre).",
+        "text": "l'Union européenne et le Royaume-Uni concluent un accord commercial qui doit entrer en vigueur le 1er janvier 2021.",
         "kind": "event"
       },
       {
-        "year": 2020,
-        "text": "en Éthiopie, au moins cent personnes sont massacrées avant l'aube dans la zone Metekel de l'État du Benishangul-Gumuz.",
+        "year": 1951,
+        "text": "indépendance du royaume uni de Libye (fête commémorative ci-après).",
+        "kind": "event"
+      },
+      {
+        "year": 1949,
+        "text": "marche des femmes sur Grand-Bassam, en actuelle Côte d'Ivoire, pour faire libérer des prisonniers politiques.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 2002,
-        "text": "Finn Wolfhard, acteur, musicien et réalisateur canadien.",
+        "year": 1998,
+        "text": "Thijs Goedknegt, acteur néerlandais.",
         "kind": "birth"
       },
       {
-        "year": 1997,
-        "text": "Luka Jović, footballeur international serbe.",
+        "year": 1995,
+        "text": "Anett Kontaveit, joueuse de tennis estonienne.",
+        "kind": "birth"
+      },
+      {
+        "year": 1995,
+        "text": "Fabrice Ondoa, footballeur camerounais.",
+        "kind": "birth"
+      },
+      {
+        "year": 1994,
+        "text": "Frédéric Guilbert, footballeur français.",
+        "kind": "birth"
+      },
+      {
+        "year": 1994,
+        "text": "Ève Périsset, footballeuse française.",
         "kind": "birth"
       },
       {
         "year": 1992,
-        "text": "Fabian Halbig, musicien allemand, batteur et trompettiste du groupe Killerpilze.",
-        "kind": "birth"
-      },
-      {
-        "year": 1988,
-        "text": "Erika Jones, archère américaine.",
-        "kind": "birth"
-      },
-      {
-        "year": 1988,
-        "text": "Yuka Kashino (樫野有香), chanteuse japonaise du groupe Perfume.",
-        "kind": "birth"
-      },
-      {
-        "year": 1987,
-        "text": "Andreas Engqvist, hockeyeur professionnel suédois.",
+        "text": "Serge Aurier, footballeur ivoirien.",
         "kind": "birth"
       }
     ]

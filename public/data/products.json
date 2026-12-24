@@ -1,6 +1,6 @@
 {
   "source": "https://maisonmaitre.com",
-  "fetchedAt": "2026-12-23T10:54:22.831Z",
+  "fetchedAt": "2026-12-24T10:55:18.538Z",
   "products": [
     {
       "handle": "bourbon-cafe-colombie-huila-250-g-sapidite",
@@ -22,7 +22,7 @@
       "type": "infusion",
       "notes": "Le Chat Heureux, l’infusion phare de Maison Maitre.",
       "price": "11,50 €",
-      "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/le-chat-heureux-packshot-sachet.jpg?v=1796902428",
+      "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/le-chat-heureux-packshot-2027.jpg?v=1798029935",
       "available": true,
       "vendor": "Thé des Maitre",
       "createdAt": "2025-02-04",
@@ -671,7 +671,7 @@
       "cat": "Maison Maitre",
       "type": "thé vert grand cru",
       "notes": "THÉ VERT Origine : Japon · Région de Kakegawa Ce sencha vient d'une zone de culture…",
-      "price": "15,90 € · 100 g",
+      "price": "3,90 € · 20 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/vrac-macro-sencha-kakegawa.jpg?v=1797080767",
       "available": true,
       "vendor": "Thé des Maitre",
@@ -686,7 +686,7 @@
       "notes": "THÉ VERT AROMATISÉ Ingrédients : THÉ VERT, PÉTALES DE ROSE, ARÔME Préparation : 12 g/L…",
       "price": "11,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/vrac-macro-printemps-japonais.jpg?v=1797080706",
-      "available": true,
+      "available": false,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
