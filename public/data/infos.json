@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-24T10:55:19.570Z",
+  "fetchedAt": "2026-12-25T11:05:43.868Z",
   "ephemerides": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "events": [
       {
-        "year": 1979,
-        "text": "en Guyane, la première fusée Ariane décolle du Centre spatial guyanais.",
+        "year": 2003,
+        "text": "la sonde Mars Express se met en orbite autour de la planète Mars.",
         "kind": "event"
       },
       {
-        "year": 1794,
-        "text": "en France, la Convention thermidorienne abolit la loi du Maximum général, votée le 29 septembre 1793 par la Convention montagnarde.",
+        "year": 1991,
+        "text": "dissolution de l'Union des républiques socialistes soviétiques.",
         "kind": "event"
       },
       {
-        "year": 2024,
-        "text": "la sonde solaire Parker s'approche au plus près du Soleil.",
+        "year": 1969,
+        "text": "les Vedettes de Cherbourg quittent la France pour gagner Haïfa en Israël.",
         "kind": "event"
       },
       {
-        "year": 2020,
-        "text": "l'Union européenne et le Royaume-Uni concluent un accord commercial qui doit entrer en vigueur le 1er janvier 2021.",
+        "year": 1952,
+        "text": "à Paris, à l’hôpital Necker, une équipe de chirurgiens réalise la première transplantation rénale sur le jeune Marius Renard.",
         "kind": "event"
       },
       {
-        "year": 1951,
-        "text": "indépendance du royaume uni de Libye (fête commémorative ci-après).",
+        "year": 1758,
+        "text": "comme prévu par l'astronome britannique Edmond Halley, la comète qui porte son nom fait son apparition.",
         "kind": "event"
       },
       {
-        "year": 1949,
-        "text": "marche des femmes sur Grand-Bassam, en actuelle Côte d'Ivoire, pour faire libérer des prisonniers politiques.",
+        "year": 800,
+        "text": "à Rome, Charlemagne est couronné empereur par le pape Léon III (miniature).",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 1998,
-        "text": "Thijs Goedknegt, acteur néerlandais.",
+        "year": 2007,
+        "text": "Massimo Pessina, footballeur italien.",
         "kind": "birth"
       },
       {
-        "year": 1995,
-        "text": "Anett Kontaveit, joueuse de tennis estonienne.",
+        "year": 2006,
+        "text": "Chrístos Mouzakítis, footballeur international grec.",
         "kind": "birth"
       },
       {
-        "year": 1995,
-        "text": "Fabrice Ondoa, footballeur camerounais.",
+        "year": 2005,
+        "text": "Thomas Sorber, basketteur américain.",
         "kind": "birth"
       },
       {
-        "year": 1994,
-        "text": "Frédéric Guilbert, footballeur français.",
+        "year": 2005,
+        "text": "Diyor Takhirov, coureur cycliste ouzbek.",
         "kind": "birth"
       },
       {
-        "year": 1994,
-        "text": "Ève Périsset, footballeuse française.",
+        "year": 2005,
+        "text": "James Bass, basketteur américain.",
         "kind": "birth"
       },
       {
-        "year": 1992,
-        "text": "Serge Aurier, footballeur ivoirien.",
+        "year": 2004,
+        "text": "Kao Cheng-jui, pongiste taïwanais",
         "kind": "birth"
       }
     ]
