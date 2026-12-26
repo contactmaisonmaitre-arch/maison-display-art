@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildScenes, DEFAULT_PLAYLIST } from "@/data/scenes";
+import { buildScenes, DEFAULT_PLAYLIST, insertPubs } from "@/data/scenes";
 import { selectProducts } from "@/hooks/useProducts";
 import { ephemeresActive, type CarteJson } from "@/data/carte";
 import { mapProduct, isTvEligible } from "../../scripts/lib/products-map.mjs";
@@ -37,6 +37,12 @@ describe("programmation", () => {
   it("chaque passage produits montre un produit différent", () => {
     const s = buildScenes(DEFAULT_PLAYLIST, at("2026-10-10"), ctx).filter((x) => x.type === "produits");
     expect(new Set(s.map((x) => x.productOffset)).size).toBe(s.length);
+  });
+
+  it("la pub Evie Theory passe deux fois par tour", () => {
+    const l = insertPubs(playlist.scenes as never, playlist.pubs as never);
+    const at = l.flatMap((e, i) => (e.type === "evie-theory" ? [l[i + 1]?.slide] : []));
+    expect(at).toEqual(["dole-pasteur", "dole-patrimoine"]);
   });
 
   it("playlist.json est valide", () => {

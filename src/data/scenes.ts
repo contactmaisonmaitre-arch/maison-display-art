@@ -173,3 +173,22 @@ export const insertInterludes = (
   });
   return out;
 };
+
+export interface PubEntry extends PlaylistEntry {
+  /** Identifiant de la slide « edito » devant laquelle passe la pub. */
+  avant?: string;
+}
+
+/**
+ * Glisse les pubs dans le programme. Elles sont à part dans playlist.json (clé
+ * « pubs ») : une version publiée qui ne connaît pas encore la pub l'ignore, au
+ * lieu d'afficher un écran vide.
+ */
+export const insertPubs = (scenes: PlaylistEntry[], pubs: PubEntry[] = []): PlaylistEntry[] => {
+  const out = [...scenes];
+  pubs.forEach(({ avant, ...pub }) => {
+    const i = avant ? out.findIndex((s) => s.slide === avant) : -1;
+    out.splice(i < 0 ? out.length : i, 0, pub);
+  });
+  return out;
+};
