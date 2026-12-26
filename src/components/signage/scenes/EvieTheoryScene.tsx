@@ -282,7 +282,7 @@ const Reserver = () => (
         <p style={{ ...sans, ...rise(1.2), marginTop: 30, fontSize: 36, fontWeight: 700, color: WINE }}>
           evietheory.com
           <br />
-          <span style={{ fontWeight: 400 }}>Instagram @evietheory_</span>
+          <span style={{ fontWeight: 400 }}>Instagram @evietheory</span>
         </p>
       </div>
       <div style={{ background: WINE, borderRadius: 40, padding: 34, ...pop(0.4) }}>
