@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-25T11:05:43.868Z",
+  "fetchedAt": "2026-12-26T10:37:00.913Z",
   "ephemerides": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "events": [
       {
-        "year": 2003,
-        "text": "la sonde Mars Express se met en orbite autour de la planète Mars.",
+        "year": 1991,
+        "text": "le Soviet suprême se réunit et dissout formellement l'URSS.",
+        "kind": "event"
+      },
+      {
+        "year": 1945,
+        "text": "la France ratifie les accords de Bretton Woods.",
+        "kind": "event"
+      },
+      {
+        "year": 2025,
+        "text": "Israël (en orange) devient le premier État membre de l'ONU à reconnaître officiellement l'indépendance du Somaliland (en vert), autoproclamée en 1991.",
+        "kind": "event"
+      },
+      {
+        "year": 1999,
+        "text": "la tempête Lothar dévaste des forêts européennes.",
         "kind": "event"
       },
       {
         "year": 1991,
-        "text": "dissolution de l'Union des républiques socialistes soviétiques.",
+        "text": "le Soviet Suprême se réunit à Moscou, et dissout formellement l'URSS.",
         "kind": "event"
       },
       {
-        "year": 1969,
-        "text": "les Vedettes de Cherbourg quittent la France pour gagner Haïfa en Israël.",
-        "kind": "event"
-      },
-      {
-        "year": 1952,
-        "text": "à Paris, à l’hôpital Necker, une équipe de chirurgiens réalise la première transplantation rénale sur le jeune Marius Renard.",
-        "kind": "event"
-      },
-      {
-        "year": 1758,
-        "text": "comme prévu par l'astronome britannique Edmond Halley, la comète qui porte son nom fait son apparition.",
-        "kind": "event"
-      },
-      {
-        "year": 800,
-        "text": "à Rome, Charlemagne est couronné empereur par le pape Léon III (miniature).",
+        "year": 1990,
+        "text": "le Parlement algérien décide la généralisation de l'utilisation de la langue arabe avant 1997.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 2007,
-        "text": "Massimo Pessina, footballeur italien.",
+        "year": 2006,
+        "text": "Maeline Mendy, footballeuse française.",
         "kind": "birth"
       },
       {
         "year": 2006,
-        "text": "Chrístos Mouzakítis, footballeur international grec.",
+        "text": "Rodolfo Aloko, footballeur béninois.",
         "kind": "birth"
       },
       {
         "year": 2005,
-        "text": "Thomas Sorber, basketteur américain.",
+        "text": "Elyaz Zidane, footballeur franco-espagnol.",
         "kind": "birth"
       },
       {
         "year": 2005,
-        "text": "Diyor Takhirov, coureur cycliste ouzbek.",
+        "text": "Xeniya Balabayeva, joueuse d'échecs kazakhe.",
         "kind": "birth"
       },
       {
         "year": 2005,
-        "text": "James Bass, basketteur américain.",
+        "text": "Bálint Feldhoffer, coureur cycliste hongrois.",
         "kind": "birth"
       },
       {
         "year": 2004,
-        "text": "Kao Cheng-jui, pongiste taïwanais",
+        "text": "Marius Broholm, footballeur norvégien.",
         "kind": "birth"
       }
     ]

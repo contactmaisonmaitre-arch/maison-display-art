@@ -1,6 +1,6 @@
 {
   "source": "https://maisonmaitre.com",
-  "fetchedAt": "2026-12-24T10:55:18.538Z",
+  "fetchedAt": "2026-12-26T10:36:55.497Z",
   "products": [
     {
       "handle": "bourbon-cafe-colombie-huila-250-g-sapidite",
@@ -153,7 +153,7 @@
       "notes": "THÉ NOIR AROMATISÉ Ingrédients : THÉ NOIR, ARÔME, TRANCHES D'ORANGE (5 %), PULPE…",
       "price": "10,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/hiver-a-chamonix-packshot.jpg?v=1797080708",
-      "available": true,
+      "available": false,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
@@ -166,7 +166,7 @@
       "notes": "THÉ NOIR AROMATISÉ Ingrédients : THÉ NOIR, CANNELLE, AMANDES , MORCEAUX DE POMME…",
       "price": "11,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/tresor-de-monsieur-noel-packshot.jpg?v=1797080767",
-      "available": true,
+      "available": false,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
@@ -192,7 +192,7 @@
       "notes": "THÉ VERT AROMATISÉ Ingrédients : THÉ VERT, CANNELLE, AMANDES , ARÔME, POIVRE ROSE,…",
       "price": "11,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/eclat-de-speculoos-packshot.jpg?v=1795894150",
-      "available": true,
+      "available": false,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
@@ -270,7 +270,7 @@
       "notes": "INFUSION AROMATISÉE Ingrédients : MORCEAUX DE POMME, HIBISCUS, CYNORHODON, ZESTES…",
       "price": "9,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/au-coin-du-feu-packshot.jpg?v=1797080706",
-      "available": true,
+      "available": false,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
@@ -296,7 +296,7 @@
       "notes": "INFUSION AROMATISÉE Ingrédients : MÉLANGE DE PLANTES (FENOUIL, MÉLISSE, ANIS, CARVI,…",
       "price": "10,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/sentier-givre-packshot.jpg?v=1795894142",
-      "available": true,
+      "available": false,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
@@ -322,7 +322,7 @@
       "notes": "THÉ BLANC AROMATISÉ Ingrédients : THÉ BLANC (63,5 %), FEUILLES DE MÛRE, POMME,…",
       "price": "20,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/premier-flocon-packshot.jpg?v=1797080707",
-      "available": true,
+      "available": false,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
@@ -946,7 +946,7 @@
       "notes": "INFUSION AROMATISÉE Ingrédients : COQUES DE CACAO, MORCEAUX DE CITROUILLE (15 %),…",
       "price": "11,90 € · 100 g",
       "img": "https://cdn.shopify.com/s/files/1/0798/8264/9933/files/vrac-macro-erable-farceur.jpg?v=1797080767",
-      "available": true,
+      "available": false,
       "vendor": "Thé des Maitre",
       "createdAt": "2026-11-28",
       "online": true
