@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-26T10:37:00.913Z",
+  "fetchedAt": "2026-12-27T10:43:08.143Z",
   "ephemerides": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "events": [
       {
-        "year": 1991,
-        "text": "le Soviet suprême se réunit et dissout formellement l'URSS.",
+        "year": 1958,
+        "text": "en France, le nouveau franc (pièce) valant cent anciens francs est adopté et sera mis en circulation le 1er janvier 1960.",
         "kind": "event"
       },
       {
         "year": 1945,
-        "text": "la France ratifie les accords de Bretton Woods.",
+        "text": "la Banque internationale pour la reconstruction et le développement et le Fonds monétaire international sont mis en place à la suite des accords de Bretton Woods.",
         "kind": "event"
       },
       {
-        "year": 2025,
-        "text": "Israël (en orange) devient le premier État membre de l'ONU à reconnaître officiellement l'indépendance du Somaliland (en vert), autoproclamée en 1991.",
+        "year": 1831,
+        "text": "à Plymouth, au Royaume-Uni, le HMS Beagle appareille avec à son bord Charles Darwin.",
+        "kind": "event"
+      },
+      {
+        "year": 2007,
+        "text": "La crise des violences post-électorales au Kenya commence.",
         "kind": "event"
       },
       {
         "year": 1999,
-        "text": "la tempête Lothar dévaste des forêts européennes.",
+        "text": "au lendemain du passage de la tempête Lothar dans le nord du continent, la tempête Martin dévaste quant à elle le sud de l'Europe.",
         "kind": "event"
       },
       {
         "year": 1991,
-        "text": "le Soviet Suprême se réunit à Moscou, et dissout formellement l'URSS.",
-        "kind": "event"
-      },
-      {
-        "year": 1990,
-        "text": "le Parlement algérien décide la généralisation de l'utilisation de la langue arabe avant 1997.",
+        "text": "l'UNESCO classe les quais de la Seine à Paris, et la cathédrale de Reims, sur sa liste du patrimoine mondial,.",
         "kind": "event"
       }
     ],
     "births": [
       {
         "year": 2006,
-        "text": "Maeline Mendy, footballeuse française.",
+        "text": "Andrija Bulatović, footballeur monténégrin.",
         "kind": "birth"
       },
       {
         "year": 2006,
-        "text": "Rodolfo Aloko, footballeur béninois.",
+        "text": "Eneli Jefimova, nageuse estonienne.",
         "kind": "birth"
       },
       {
         "year": 2005,
-        "text": "Elyaz Zidane, footballeur franco-espagnol.",
-        "kind": "birth"
-      },
-      {
-        "year": 2005,
-        "text": "Xeniya Balabayeva, joueuse d'échecs kazakhe.",
-        "kind": "birth"
-      },
-      {
-        "year": 2005,
-        "text": "Bálint Feldhoffer, coureur cycliste hongrois.",
+        "text": "Kristina Pimenova, mannequin et actrice russe.",
         "kind": "birth"
       },
       {
         "year": 2004,
-        "text": "Marius Broholm, footballeur norvégien.",
+        "text": "Hoani Bosmorin, joueur de rugby français.",
+        "kind": "birth"
+      },
+      {
+        "year": 2004,
+        "text": "Mahel Boyer, joueur d'échecs français.",
+        "kind": "birth"
+      },
+      {
+        "year": 2004,
+        "text": "Vladislav Lomko, pilote automobile russe.",
         "kind": "birth"
       }
     ]
