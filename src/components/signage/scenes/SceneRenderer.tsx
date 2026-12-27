@@ -126,7 +126,7 @@ export const SceneRenderer = memo(({ scene, weather, active }: SceneRendererProp
     case "club":
       return <ClubScene active={active} duration={scene.duration} />;
     case "evie-theory":
-      return <EvieTheoryScene active={active} duration={scene.duration} />;
+      return <EvieTheoryScene active={active} duration={scene.duration} page={scene.page} />;
     default:
       return null;
   }

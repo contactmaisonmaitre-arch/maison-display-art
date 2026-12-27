@@ -111,6 +111,7 @@ export const buildScenes = (
       if (e.src) scene.src = e.src;
       if (e.poster) scene.poster = e.poster;
       if (e.slide) scene.slide = e.slide;
+      if (e.page) scene.page = e.page;
       switch (e.type) {
         case "instagram":
           scene.reelIndex = n;
@@ -165,30 +166,45 @@ export const insertInterludes = (
   const out: Scene[] = [];
   // every : le feu toutes les N scènes (1 = après chaque scène, comportement d'origine).
   const every = Math.max(1, Math.round(interlude.every ?? 1));
+  // Les écrans de pub dispersés ne comptent pas : le feu garde son rythme.
+  let n = 0;
   scenes.forEach((s, i) => {
     out.push(s);
+    if (s.type === "evie-theory" && s.page) return;
+    n += 1;
     const next = scenes[(i + 1) % scenes.length];
-    if ((i + 1) % every !== 0) return;
+    if (n % every !== 0) return;
     if (s.type !== interlude.type && next.type !== interlude.type) out.push(make());
   });
   return out;
 };
 
-export interface PubEntry extends PlaylistEntry {
-  /** Identifiant de la slide « edito » devant laquelle passe la pub. */
-  avant?: string;
+/** Une pub en plusieurs écrans, dispersés un par un dans tout le programme. */
+export interface PubEclatee {
+  type: PlaylistEntry["type"];
+  enabled?: boolean;
+  /** Durée de chaque écran, en secondes, dans l'ordre. */
+  ecrans: number[];
+  /** Nombre de fois où la série complète passe par tour. */
+  passages?: number;
 }
 
 /**
- * Glisse les pubs dans le programme. Elles sont à part dans playlist.json (clé
- * « pubs ») : une version publiée qui ne connaît pas encore la pub l'ignore, au
- * lieu d'afficher un écran vide.
+ * Répartit les écrans d'une pub à intervalles réguliers entre les scènes du
+ * jour (déjà filtrées par date) : jamais deux à la suite s'il y a assez de scènes.
+ * Clé « pubEclatee » de playlist.json.
  */
-export const insertPubs = (scenes: PlaylistEntry[], pubs: PubEntry[] = []): PlaylistEntry[] => {
-  const out = [...scenes];
-  pubs.forEach(({ avant, ...pub }) => {
-    const i = avant ? out.findIndex((s) => s.slide === avant) : -1;
-    out.splice(i < 0 ? out.length : i, 0, pub);
+export const repartirPub = (scenes: PlaylistEntry[], pub?: PubEclatee | null): PlaylistEntry[] => {
+  if (!pub || pub.enabled === false || !pub.ecrans?.length) return scenes;
+  const pages = Array.from({ length: Math.max(1, pub.passages ?? 1) }).flatMap(() =>
+    pub.ecrans.map((seconds, i): PlaylistEntry => ({ type: pub.type, seconds, page: i + 1 })),
+  );
+  const pas = scenes.length / pages.length;
+  const out: PlaylistEntry[] = [];
+  let k = 0;
+  scenes.forEach((s, i) => {
+    out.push(s);
+    while (k < pages.length && i + 1 >= (k + 0.5) * pas) out.push(pages[k++]);
   });
-  return out;
+  return [...out, ...pages.slice(k)];
 };

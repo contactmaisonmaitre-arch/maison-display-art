@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildScenes, DEFAULT_PLAYLIST, insertPubs } from "@/data/scenes";
+import { buildScenes, DEFAULT_PLAYLIST, isEntryActive, repartirPub } from "@/data/scenes";
 import { selectProducts } from "@/hooks/useProducts";
 import { ephemeresActive, type CarteJson } from "@/data/carte";
 import { mapProduct, isTvEligible } from "../../scripts/lib/products-map.mjs";
@@ -39,10 +39,13 @@ describe("programmation", () => {
     expect(new Set(s.map((x) => x.productOffset)).size).toBe(s.length);
   });
 
-  it("la pub Evie Theory passe deux fois par tour", () => {
-    const l = insertPubs(playlist.scenes as never, playlist.pubs as never);
-    const at = l.flatMap((e, i) => (e.type === "evie-theory" ? [l[i + 1]?.slide] : []));
-    expect(at).toEqual(["dole-pasteur", "dole-patrimoine"]);
+  it("les 6 écrans d'Evie Theory sont dispersés, deux fois chacun, jamais deux à la suite", () => {
+    for (const jour of ["2026-12-27", "2027-01-20"]) {
+      const l = buildScenes(repartirPub((playlist.scenes as never[]).filter((e) => isEntryActive(e, at(jour), ctx)), playlist.pubEclatee as never), at(jour), ctx);
+      const evie = l.filter((x) => x.type === "evie-theory");
+      expect(evie.map((x) => x.page)).toEqual([1, 2, 3, 4, 5, 6, 1, 2, 3, 4, 5, 6]);
+      expect(l.some((x, i) => x.type === "evie-theory" && l[(i + 1) % l.length].type === "evie-theory")).toBe(false);
+    }
   });
 
   it("playlist.json est valide", () => {

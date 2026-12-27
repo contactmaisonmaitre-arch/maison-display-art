@@ -317,8 +317,9 @@ const ColonneQr = () => (
 
 const STEPS = [Accroche, PourTous, Saisons, Offres, Cadeau, Reserver];
 
-export const EvieTheoryScene = ({ active = true, duration = 78_000 }: { active?: boolean; duration?: number }) => {
-  const forced = Number(new URLSearchParams(window.location.search).get("step")) || 0;
+export const EvieTheoryScene = ({ active = true, duration = 78_000, page }: { active?: boolean; duration?: number; page?: number }) => {
+  // Écran imposé : par l'aperçu (?step=) ou par le programme (écrans dispersés).
+  const forced = Number(new URLSearchParams(window.location.search).get("step")) || page || 0;
   const [step, setStep] = useState(0);
   const [run, setRun] = useState(0);
 
@@ -333,13 +334,14 @@ export const EvieTheoryScene = ({ active = true, duration = 78_000 }: { active?:
     if (!active) return;
     setRun((r) => r + 1);
     setStep(0);
+    if (forced) return;
     let t = 0;
     const ids = WEIGHTS.slice(0, -1).map((w, i) => {
       t += (w / TOTAL) * duration;
       return window.setTimeout(() => setStep(i + 1), t);
     });
     return () => ids.forEach((id) => window.clearTimeout(id));
-  }, [active, duration]);
+  }, [active, duration, forced]);
 
   const current = forced ? Math.min(forced, STEPS.length) - 1 : step;
   const last = current === STEPS.length - 1;
@@ -348,7 +350,7 @@ export const EvieTheoryScene = ({ active = true, duration = 78_000 }: { active?:
     <div className="absolute inset-0 overflow-hidden" style={{ background: CREAM }}>
       {!last && <ColonneQr />}
       {/* L'écran précédent reste dessous pendant que le nouveau apparaît en fondu. */}
-      {[current - 1, current].map((i) => {
+      {(forced ? [current] : [current - 1, current]).map((i) => {
         const Step = STEPS[i];
         if (!Step) return null;
         return (

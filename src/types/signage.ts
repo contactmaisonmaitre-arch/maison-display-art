@@ -98,6 +98,8 @@ export interface PlaylistEntry {
   poster?: string;
   /** Scène « edito » : identifiant de la slide dans public/data/slides.json. */
   slide?: string;
+  /** Écran précis d'une scène en plusieurs écrans (evie-theory : 1 à 6). */
+  page?: number;
 }
 
 /**

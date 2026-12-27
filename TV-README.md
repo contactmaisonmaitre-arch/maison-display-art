@@ -118,7 +118,8 @@ n'apparaît pas sur la TV. Sans jeton : les 25 photos choisies à la main.
 Cheffe privée à domicile : 6 écrans, 78 s, un seul QR code vers evietheory.com/particuliers.
 Textes et prix dans `src/components/signage/scenes/EvieTheoryScene.tsx` (à garder d'accord avec son site),
 photos dans `public/evie-theory/`. Aperçu : `?scene=evie-theory&pause&step=1` (1 à 6).
-Pour la couper : `"enabled": false` sur ses entrées de « pubs » dans `public/data/playlist.json`.
+Ses écrans passent un par un, dispersés entre les autres scènes : clé `pubEclatee` de `public/data/playlist.json`
+(durées, nombre de passages, `"enabled": false` pour couper).
 
 ## Dev
 

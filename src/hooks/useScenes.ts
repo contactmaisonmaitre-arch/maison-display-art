@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 import type { InterludeEntry, PlaylistEntry, Scene } from "@/types/signage";
-import { DEFAULT_INTERLUDE, DEFAULT_PLAYLIST, buildScenes, insertPubs, type PubEntry } from "@/data/scenes";
+import { DEFAULT_INTERLUDE, DEFAULT_PLAYLIST, buildScenes, isEntryActive, repartirPub, type PubEclatee } from "@/data/scenes";
 import { useRemoteJson } from "./useRemoteJson";
 import { useToday } from "./useToday";
 import { useAnnonces } from "./useAnnonces";
@@ -9,8 +9,8 @@ import { useInfos } from "./useInfos";
 
 interface PlaylistJson {
   scenes: PlaylistEntry[];
-  /** Pubs glissées juste avant la slide « edito » indiquée par `avant` (sinon en fin de tour). */
-  pubs?: PubEntry[];
+  /** Pub en plusieurs écrans, dispersés un par un entre les scènes. */
+  pubEclatee?: PubEclatee | null;
   /** Feu de cheminée entre les scènes. Absent = interlude par défaut. */
   interlude?: InterludeEntry | null;
 }
@@ -30,9 +30,10 @@ export const useScenes = (): Scene[] => {
   const infos = useInfos();
   const todayIso = today.toLocaleDateString("sv-SE", { timeZone: "Europe/Paris" });
   const ephemeride = infos ? infos.ephemerides?.date === todayIso && (infos.ephemerides.events.length > 0) : false;
-  const playlist = json?.scenes?.length ? insertPubs(json.scenes, json.pubs) : DEFAULT_PLAYLIST;
+  const playlist = json?.scenes?.length ? json.scenes : DEFAULT_PLAYLIST;
   const interlude = json && "interlude" in json ? json.interlude ?? null : DEFAULT_INTERLUDE;
-  const key = JSON.stringify([playlist, interlude]);
+  const pub = json?.pubEclatee;
+  const key = JSON.stringify([playlist, interlude, pub]);
   // Aperçu : ?scene=club montre la scène même hors de ses dates (ex. avant son lancement).
   const wanted = new URLSearchParams(window.location.search).get("scene");
   // Aperçu d'une slide « edito » précise : ?scene=edito&slide=bienvenue
@@ -41,7 +42,8 @@ export const useScenes = (): Scene[] => {
     if (wanted === "edito" && wantedSlide) {
       return [{ type: "edito" as const, duration: 20_000, slide: wantedSlide }];
     }
-    const scenes = buildScenes(playlist, today, { annonceCount: annonces.length, ephemeres: eph, ephemeride }, interlude);
+    const ctx = { annonceCount: annonces.length, ephemeres: eph, ephemeride };
+    const scenes = buildScenes(repartirPub(playlist.filter((e) => isEntryActive(e, today, ctx)), pub), today, ctx, interlude);
     const entry = wanted && !scenes.some((s) => s.type === wanted) ? playlist.find((e) => e.type === wanted) : undefined;
     return entry ? [...scenes, { type: entry.type, duration: Math.max(4, entry.seconds) * 1000 }] : scenes;
     // eslint-disable-next-line react-hooks/exhaustive-deps
