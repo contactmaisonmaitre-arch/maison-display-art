@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-27T10:43:08.143Z",
+  "fetchedAt": "2026-12-28T12:26:45.687Z",
   "ephemerides": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "events": [
       {
-        "year": 1958,
-        "text": "en France, le nouveau franc (pièce) valant cent anciens francs est adopté et sera mis en circulation le 1er janvier 1960.",
+        "year": 1967,
+        "text": "l'adoption de la loi Neuwirth légalise la contraception en France.",
         "kind": "event"
       },
       {
-        "year": 1945,
-        "text": "la Banque internationale pour la reconstruction et le développement et le Fonds monétaire international sont mis en place à la suite des accords de Bretton Woods.",
+        "year": 1895,
+        "text": "le physicien allemand Wilhelm Röntgen publie un article détaillant la découverte d'un nouveau rayonnement électromagnétique, les rayons X.",
         "kind": "event"
       },
       {
-        "year": 1831,
-        "text": "à Plymouth, au Royaume-Uni, le HMS Beagle appareille avec à son bord Charles Darwin.",
+        "year": 1885,
+        "text": "dans le Raj britannique, le Congrès national indien est fondé à Bombay.",
         "kind": "event"
       },
       {
-        "year": 2007,
-        "text": "La crise des violences post-électorales au Kenya commence.",
+        "year": 1612,
+        "text": "en Italie, Galilée observe Neptune (photo) mais la prend pour une étoile fixe.",
         "kind": "event"
       },
       {
-        "year": 1999,
-        "text": "au lendemain du passage de la tempête Lothar dans le nord du continent, la tempête Martin dévaste quant à elle le sud de l'Europe.",
+        "year": 2021,
+        "text": "en Russie, la Cour suprême ordonne la fermeture de l'ONG Memorial.",
         "kind": "event"
       },
       {
-        "year": 1991,
-        "text": "l'UNESCO classe les quais de la Seine à Paris, et la cathédrale de Reims, sur sa liste du patrimoine mondial,.",
+        "year": 2005,
+        "text": "mise en orbite du premier satellite du projet européen de navigation par satellites Galileo.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 2006,
-        "text": "Andrija Bulatović, footballeur monténégrin.",
+        "year": 2008,
+        "text": "Joseph Bellahsen, footballeur maroco-allemand.",
         "kind": "birth"
       },
       {
-        "year": 2006,
-        "text": "Eneli Jefimova, nageuse estonienne.",
+        "year": 2007,
+        "text": "Andre Harriman-Annous, footballeur anglais.",
         "kind": "birth"
       },
       {
         "year": 2005,
-        "text": "Kristina Pimenova, mannequin et actrice russe.",
+        "text": "Veronika Stūriška, coureuse cycliste lettonne.",
+        "kind": "birth"
+      },
+      {
+        "year": 2005,
+        "text": "Victor Vaneeckhoutte, coureur cycliste belge.",
         "kind": "birth"
       },
       {
         "year": 2004,
-        "text": "Hoani Bosmorin, joueur de rugby français.",
+        "text": "Jannik Robatsch, footballeur autrichien.",
         "kind": "birth"
       },
       {
-        "year": 2004,
-        "text": "Mahel Boyer, joueur d'échecs français.",
-        "kind": "birth"
-      },
-      {
-        "year": 2004,
-        "text": "Vladislav Lomko, pilote automobile russe.",
+        "year": 2003,
+        "text": "Vittoria de Savoie, princesse de la maison de Savoie.",
         "kind": "birth"
       }
     ]
