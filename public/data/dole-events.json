@@ -1,19 +1,7 @@
 {
   "source": "https://www.sortiradole.fr/",
-  "fetchedAt": "2026-12-27T11:59:19.907Z",
+  "fetchedAt": "2026-12-28T14:45:08.116Z",
   "facts": [
-    {
-      "emoji": "📍",
-      "title": "La Société des amis de Pasteur, 100 ans de passion",
-      "body": "Dimanche 27 déc. à Dole · Maison Natale de Louis Pasteur.",
-      "date": "2026-12-27"
-    },
-    {
-      "emoji": "📍",
-      "title": "Marie Pasteur",
-      "body": "Dimanche 27 déc. à Dole · Maison Natale de Louis Pasteur.",
-      "date": "2026-12-27"
-    },
     {
       "emoji": "👨‍👩‍👧",
       "title": "Atelier Famille : Détective du goût",
@@ -27,15 +15,15 @@
       "date": "2026-12-30"
     },
     {
-      "emoji": "🏺",
-      "title": "RDV DU PATRIMOINE : Les secrets de l'apothicairerie",
-      "body": "Mercredi 30 déc. à Dole · L'Apothicairerie de l'hôtel-Dieu.",
-      "date": "2026-12-30"
-    },
-    {
       "emoji": "📍",
       "title": "Noël ouvre les portes des chapelles",
       "body": "Mercredi 30 déc. à Dole · Dole Tourisme.",
+      "date": "2026-12-30"
+    },
+    {
+      "emoji": "🏺",
+      "title": "RDV DU PATRIMOINE : Les secrets de l'apothicairerie",
+      "body": "Mercredi 30 déc. à Dole · L'Apothicairerie de l'hôtel-Dieu.",
       "date": "2026-12-30"
     }
   ]
