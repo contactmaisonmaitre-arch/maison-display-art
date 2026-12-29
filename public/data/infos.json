@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-28T12:26:45.687Z",
+  "fetchedAt": "2026-12-29T11:39:59.724Z",
   "ephemerides": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "events": [
       {
-        "year": 1967,
-        "text": "l'adoption de la loi Neuwirth légalise la contraception en France.",
+        "year": 1962,
+        "text": "les casques bleus se déploient dans Elisabethville, capitale de l'État du Katanga sécessionniste au cours de la crise congolaise.",
         "kind": "event"
       },
       {
-        "year": 1895,
-        "text": "le physicien allemand Wilhelm Röntgen publie un article détaillant la découverte d'un nouveau rayonnement électromagnétique, les rayons X.",
+        "year": 2024,
+        "text": "lors du vol Jeju Air 2216, un avion de la compagnie Jeju Air fait une sortie de piste après avoir heurté des oiseaux, à l'aéroport de Muan, en Corée du Sud.",
         "kind": "event"
       },
       {
-        "year": 1885,
-        "text": "dans le Raj britannique, le Congrès national indien est fondé à Bombay.",
+        "year": 2009,
+        "text": "en Afghanistan, enlèvement des journalistes français Hervé Ghesquière et Stéphane Taponier.",
         "kind": "event"
       },
       {
-        "year": 1612,
-        "text": "en Italie, Galilée observe Neptune (photo) mais la prend pour une étoile fixe.",
+        "year": 1998,
+        "text": "au Kosovo, l'OTAN menace les Serbes et l'UCK d'intervenir, si la trêve n'est pas rétablie.",
         "kind": "event"
       },
       {
-        "year": 2021,
-        "text": "en Russie, la Cour suprême ordonne la fermeture de l'ONG Memorial.",
+        "year": 1989,
+        "text": "la République populaire (communiste) de Pologne redevient la République de Pologne.",
         "kind": "event"
       },
       {
-        "year": 2005,
-        "text": "mise en orbite du premier satellite du projet européen de navigation par satellites Galileo.",
+        "year": 1987,
+        "text": "Iouri Romanenko, cosmonaute soviétique, revient sur terre après avoir établi le record de la plus longue mission dans l'espace, soit 326 jours, 11 heures et 38 minutes.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 2008,
-        "text": "Joseph Bellahsen, footballeur maroco-allemand.",
-        "kind": "birth"
-      },
-      {
         "year": 2007,
-        "text": "Andre Harriman-Annous, footballeur anglais.",
+        "text": "Gout Gout, athlète australien.",
+        "kind": "birth"
+      },
+      {
+        "year": 2006,
+        "text": "Ethan Mbappé, footballeur français.",
+        "kind": "birth"
+      },
+      {
+        "year": 2006,
+        "text": "Giacomo De Pieri, footballeur italien.",
+        "kind": "birth"
+      },
+      {
+        "year": 2006,
+        "text": "Raphael Luce, acteur franco-américain.",
         "kind": "birth"
       },
       {
         "year": 2005,
-        "text": "Veronika Stūriška, coureuse cycliste lettonne.",
+        "text": "Davide Bartesaghi, footballeur italien.",
         "kind": "birth"
       },
       {
         "year": 2005,
-        "text": "Victor Vaneeckhoutte, coureur cycliste belge.",
-        "kind": "birth"
-      },
-      {
-        "year": 2004,
-        "text": "Jannik Robatsch, footballeur autrichien.",
-        "kind": "birth"
-      },
-      {
-        "year": 2003,
-        "text": "Vittoria de Savoie, princesse de la maison de Savoie.",
+        "text": "Ewen Jaouen, footballeur français.",
         "kind": "birth"
       }
     ]
