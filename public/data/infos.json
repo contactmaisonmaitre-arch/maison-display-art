@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-29T11:39:59.724Z",
+  "fetchedAt": "2026-12-30T11:15:28.288Z",
   "ephemerides": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "events": [
       {
-        "year": 1962,
-        "text": "les casques bleus se déploient dans Elisabethville, capitale de l'État du Katanga sécessionniste au cours de la crise congolaise.",
+        "year": 1954,
+        "text": "la France ratifie les accords de Paris sur l'UEO et l'OTAN.",
         "kind": "event"
       },
       {
-        "year": 2024,
-        "text": "lors du vol Jeju Air 2216, un avion de la compagnie Jeju Air fait une sortie de piste après avoir heurté des oiseaux, à l'aéroport de Muan, en Corée du Sud.",
+        "year": 1924,
+        "text": "Edwin Hubble, astrophysicien américain, affirme l'existence d'autres galaxies que la nôtre.",
         "kind": "event"
       },
       {
-        "year": 2009,
-        "text": "en Afghanistan, enlèvement des journalistes français Hervé Ghesquière et Stéphane Taponier.",
+        "year": 1922,
+        "text": "création de l'Union des républiques socialistes soviétiques (URSS).",
         "kind": "event"
       },
       {
-        "year": 1998,
-        "text": "au Kosovo, l'OTAN menace les Serbes et l'UCK d'intervenir, si la trêve n'est pas rétablie.",
+        "year": 1853,
+        "text": "l'achat de terres au Mexique permet aux États-Unis d'agrandir de 76 800 km2 le territoire du Nouveau-Mexique.",
         "kind": "event"
       },
       {
-        "year": 1989,
-        "text": "la République populaire (communiste) de Pologne redevient la République de Pologne.",
+        "year": 1796,
+        "text": "en Italie, une assemblée réunie à Reggio d'Émilie confirme la fondation de la République cispadane, décidée à Modène le 15 octobre lors d'une réunion convoquée par Napoléon Bonaparte.",
         "kind": "event"
       },
       {
-        "year": 1987,
-        "text": "Iouri Romanenko, cosmonaute soviétique, revient sur terre après avoir établi le record de la plus longue mission dans l'espace, soit 326 jours, 11 heures et 38 minutes.",
+        "year": 533,
+        "text": "le Code Justinien acquiert force de loi dans tout l'Empire romain d'Orient.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 2007,
-        "text": "Gout Gout, athlète australien.",
-        "kind": "birth"
-      },
-      {
         "year": 2006,
-        "text": "Ethan Mbappé, footballeur français.",
-        "kind": "birth"
-      },
-      {
-        "year": 2006,
-        "text": "Giacomo De Pieri, footballeur italien.",
-        "kind": "birth"
-      },
-      {
-        "year": 2006,
-        "text": "Raphael Luce, acteur franco-américain.",
+        "text": "Kaylia Nemour, gymnaste franco-algérienne.",
         "kind": "birth"
       },
       {
         "year": 2005,
-        "text": "Davide Bartesaghi, footballeur italien.",
+        "text": "310babii, rappeur et auteur-compositeur américain.",
         "kind": "birth"
       },
       {
         "year": 2005,
-        "text": "Ewen Jaouen, footballeur français.",
+        "text": "Opeyemi Ajakaye, footballeuse nigériane.",
+        "kind": "birth"
+      },
+      {
+        "year": 2005,
+        "text": "Ulrich Chomche, basketteur camerounais.",
+        "kind": "birth"
+      },
+      {
+        "year": 2005,
+        "text": "Marie-Louisa Drouode, coureuse cycliste française.",
+        "kind": "birth"
+      },
+      {
+        "year": 2005,
+        "text": "Konstantin Schopp, footballeur autrichien.",
         "kind": "birth"
       }
     ]
