@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-30T11:15:28.288Z",
+  "fetchedAt": "2026-12-31T11:34:46.694Z",
   "ephemerides": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "events": [
       {
-        "year": 1954,
-        "text": "la France ratifie les accords de Paris sur l'UEO et l'OTAN.",
+        "year": 1999,
+        "text": "la zone du canal de Panama est pleinement rétrocédée au Panama par les États-Unis.",
         "kind": "event"
       },
       {
-        "year": 1924,
-        "text": "Edwin Hubble, astrophysicien américain, affirme l'existence d'autres galaxies que la nôtre.",
+        "year": 1992,
+        "text": "la Tchécoslovaquie est dissoute, divisée entre la République tchèque et la République slovaque.",
         "kind": "event"
       },
       {
-        "year": 1922,
-        "text": "création de l'Union des républiques socialistes soviétiques (URSS).",
+        "year": 2023,
+        "text": "retrait du Mali de la MINUSMA.",
         "kind": "event"
       },
       {
-        "year": 1853,
-        "text": "l'achat de terres au Mexique permet aux États-Unis d'agrandir de 76 800 km2 le territoire du Nouveau-Mexique.",
+        "year": 2019,
+        "text": "arrêt définitif de l'émetteur \"Grandes Ondes\" d'Europe 1.",
         "kind": "event"
       },
       {
-        "year": 1796,
-        "text": "en Italie, une assemblée réunie à Reggio d'Émilie confirme la fondation de la République cispadane, décidée à Modène le 15 octobre lors d'une réunion convoquée par Napoléon Bonaparte.",
+        "year": 2018,
+        "text": "la RTBF belge francophone arrête d'utiliser les ondes moyennes pour la diffusion de ses programmes.",
         "kind": "event"
       },
       {
-        "year": 533,
-        "text": "le Code Justinien acquiert force de loi dans tout l'Empire romain d'Orient.",
+        "year": 2016,
+        "text": "signature de l'accord de la Saint-Sylvestre, en république démocratique du Congo.",
         "kind": "event"
       }
     ],
     "births": [
       {
+        "year": 2009,
+        "text": "Max Dowman, footballeur anglais.",
+        "kind": "birth"
+      },
+      {
+        "year": 2007,
+        "text": "Bara Sapoko Ndiaye, footballeur sénégalais.",
+        "kind": "birth"
+      },
+      {
         "year": 2006,
-        "text": "Kaylia Nemour, gymnaste franco-algérienne.",
+        "text": "Serigne Fallou Diouf, footballeur sénégalais.",
+        "kind": "birth"
+      },
+      {
+        "year": 2006,
+        "text": "Carys Lloyd, coureuse cycliste britannique.",
         "kind": "birth"
       },
       {
         "year": 2005,
-        "text": "310babii, rappeur et auteur-compositeur américain.",
+        "text": "Lakshmi Tatma, fillette indienne souffrant d'ischiopagus, malformation humaine (née avec quatre bras et quatre jambes).",
         "kind": "birth"
       },
       {
         "year": 2005,
-        "text": "Opeyemi Ajakaye, footballeuse nigériane.",
-        "kind": "birth"
-      },
-      {
-        "year": 2005,
-        "text": "Ulrich Chomche, basketteur camerounais.",
-        "kind": "birth"
-      },
-      {
-        "year": 2005,
-        "text": "Marie-Louisa Drouode, coureuse cycliste française.",
-        "kind": "birth"
-      },
-      {
-        "year": 2005,
-        "text": "Konstantin Schopp, footballeur autrichien.",
+        "text": "Patrick Nuamah, footballeur italien.",
         "kind": "birth"
       }
     ]
