@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2026-12-31T11:34:46.694Z",
+  "fetchedAt": "2027-01-01T11:50:48.216Z",
   "ephemerides": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "events": [
       {
-        "year": 1999,
-        "text": "la zone du canal de Panama est pleinement rétrocédée au Panama par les États-Unis.",
+        "year": 1901,
+        "text": "fédération de l'Australie.",
         "kind": "event"
       },
       {
-        "year": 1992,
-        "text": "la Tchécoslovaquie est dissoute, divisée entre la République tchèque et la République slovaque.",
+        "year": 1880,
+        "text": "commencement de la construction du canal de Panama par Ferdinand de Lesseps.",
         "kind": "event"
       },
       {
-        "year": 2023,
-        "text": "retrait du Mali de la MINUSMA.",
+        "year": 1863,
+        "text": "aux États-Unis, Abraham Lincoln proclame l'émancipation des esclaves.",
         "kind": "event"
       },
       {
-        "year": 2019,
-        "text": "arrêt définitif de l'émetteur \"Grandes Ondes\" d'Europe 1.",
+        "year": 1801,
+        "text": "achèvement de l'union légale des royaumes de Grande-Bretagne et d'Irlande qui forment le Royaume-Uni de Grande-Bretagne et d'Irlande.",
         "kind": "event"
       },
       {
-        "year": 2018,
-        "text": "la RTBF belge francophone arrête d'utiliser les ondes moyennes pour la diffusion de ses programmes.",
+        "year": 1502,
+        "text": "découverte de la baie de Guanabara par les Portugais, appelée alors Rio de Janeiro (« rivière de janvier »).",
         "kind": "event"
       },
       {
-        "year": 2016,
-        "text": "signature de l'accord de la Saint-Sylvestre, en république démocratique du Congo.",
+        "year": 2026,
+        "text": "la Bulgarie rejoint la zone euro.",
         "kind": "event"
       }
     ],
     "births": [
       {
-        "year": 2009,
-        "text": "Max Dowman, footballeur anglais.",
+        "year": 2001,
+        "text": "Winter, chanteuse sud-coréenne.",
         "kind": "birth"
       },
       {
-        "year": 2007,
-        "text": "Bara Sapoko Ndiaye, footballeur sénégalais.",
+        "year": 2000,
+        "text": "Ekaterina Alexandrovskaïa, patineuse artistique russo-australienne († 18 juillet 2020).",
         "kind": "birth"
       },
       {
-        "year": 2006,
-        "text": "Serigne Fallou Diouf, footballeur sénégalais.",
+        "year": 1999,
+        "text": "Danick Martineau, humoriste et animateur de radio québécois.",
         "kind": "birth"
       },
       {
-        "year": 2006,
-        "text": "Carys Lloyd, coureuse cycliste britannique.",
+        "year": 1996,
+        "text": "Mahmoud Dahoud, footballeur germano-syrien.",
         "kind": "birth"
       },
       {
-        "year": 2005,
-        "text": "Lakshmi Tatma, fillette indienne souffrant d'ischiopagus, malformation humaine (née avec quatre bras et quatre jambes).",
+        "year": 1995,
+        "text": "Sardar Azmoun, footballeur iranien.",
         "kind": "birth"
       },
       {
-        "year": 2005,
-        "text": "Patrick Nuamah, footballeur italien.",
+        "year": 1995,
+        "text": "Bryan Róchez, footballeur hondurien.",
         "kind": "birth"
       }
     ]
