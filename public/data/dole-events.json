@@ -1,5 +1,60 @@
 {
   "source": "https://www.sortiradole.fr/",
-  "fetchedAt": "2026-12-31T13:24:54.421Z",
-  "facts": []
+  "fetchedAt": "2027-01-01T13:54:03.545Z",
+  "facts": [
+    {
+      "emoji": "🎨",
+      "title": "Ctrl + Alt + Art - Peindre le jeu vidéo",
+      "body": "Vendredi 01 janv. à Dole · Musée des Beaux-Arts.",
+      "date": "2027-01-01"
+    },
+    {
+      "emoji": "📍",
+      "title": "Le Village de Noël",
+      "body": "Vendredi 01 janv. à Dole · Place Nationale.",
+      "date": "2027-01-01"
+    },
+    {
+      "emoji": "📍",
+      "title": "Bière, des ferments et des hommes",
+      "body": "Vendredi 01 janv. à Dole · Maison Natale de Louis Pasteur.",
+      "date": "2027-01-01"
+    },
+    {
+      "emoji": "🎭",
+      "title": "Mémoires dansées",
+      "body": "Vendredi 08 janv. à Dole · Théâtre municipal.",
+      "date": "2027-01-08"
+    },
+    {
+      "emoji": "👨‍👩‍👧",
+      "title": "Jeux en famille avec la Ludothèque du Grand Dole",
+      "body": "Samedi 09 janv. à Dole · Maison de la Parentalité.",
+      "date": "2027-01-09"
+    },
+    {
+      "emoji": "🎨",
+      "title": "Prépare ton départ : Mobilité internationale",
+      "body": "Mercredi 13 janv. à Dole · Info Jeunesse Jura Dole.",
+      "date": "2027-01-13"
+    },
+    {
+      "emoji": "📍",
+      "title": "Moguiz « Coucou! »",
+      "body": "Samedi 16 janv. à Dole · La Commanderie.",
+      "date": "2027-01-16"
+    },
+    {
+      "emoji": "👨‍👩‍👧",
+      "title": "ATELIER BIENVENUE À LA RETRAITE",
+      "body": "Mardi 19 janv. à Dole · Centre Social Olympe de Gouges.",
+      "date": "2027-01-19"
+    },
+    {
+      "emoji": "👨‍👩‍👧",
+      "title": "Atelier inspiration SNOEZELEN",
+      "body": "Samedi 30 janv. à Dole · Maison de la Parentalité.",
+      "date": "2027-01-30"
+    }
+  ]
 }
