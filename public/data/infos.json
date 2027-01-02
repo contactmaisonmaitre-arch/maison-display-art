@@ -25,70 +25,70 @@
       "zone": "Zone A"
     }
   ],
-  "fetchedAt": "2027-01-01T11:50:48.216Z",
+  "fetchedAt": "2027-01-02T10:50:07.831Z",
   "ephemerides": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "events": [
       {
-        "year": 1901,
-        "text": "fédération de l'Australie.",
+        "year": 1988,
+        "text": "signature de l'Accord de libre-échange canado-américain par Brian Mulroney et Ronald Reagan.",
         "kind": "event"
       },
       {
-        "year": 1880,
-        "text": "commencement de la construction du canal de Panama par Ferdinand de Lesseps.",
+        "year": 1959,
+        "text": "lancement du satellite Luna 1, premier objet échappant à l'attraction terrestre.",
         "kind": "event"
       },
       {
-        "year": 1863,
-        "text": "aux États-Unis, Abraham Lincoln proclame l'émancipation des esclaves.",
+        "year": 2025,
+        "text": "au Royaume-Uni, des paléontologues de l'université d'Oxford annoncent la découverte du plus grand site d'empreintes de dinosaures du pays.",
         "kind": "event"
       },
       {
-        "year": 1801,
-        "text": "achèvement de l'union légale des royaumes de Grande-Bretagne et d'Irlande qui forment le Royaume-Uni de Grande-Bretagne et d'Irlande.",
+        "year": 2022,
+        "text": "Début des manifestations de 2022 au Kazakhstan.",
         "kind": "event"
       },
       {
-        "year": 1502,
-        "text": "découverte de la baie de Guanabara par les Portugais, appelée alors Rio de Janeiro (« rivière de janvier »).",
+        "year": 2007,
+        "text": "un photographe de l'Agence France-Presse, Jaime Razuri, est enlevé par des inconnus à Gaza, en Palestine.",
         "kind": "event"
       },
       {
-        "year": 2026,
-        "text": "la Bulgarie rejoint la zone euro.",
+        "year": 1996,
+        "text": "en France, un rapport de la Cour des comptes révèle que l'Association pour la recherche sur le cancer a versé à peine un tiers des fonds collectés en 1993 à la recherche.",
         "kind": "event"
       }
     ],
     "births": [
       {
+        "year": 2006,
+        "text": "Nathalie Armbruster, skieuse de nordique allemande.",
+        "kind": "birth"
+      },
+      {
+        "year": 2006,
+        "text": "Claudio Echeverri, footballeur argentin.",
+        "kind": "birth"
+      },
+      {
+        "year": 2003,
+        "text": "Adrien Boichis, coureur cycliste français spécialiste de VTT cross-country.",
+        "kind": "birth"
+      },
+      {
+        "year": 2003,
+        "text": "CJ Egan-Riley, footballeur anglais.",
+        "kind": "birth"
+      },
+      {
+        "year": 2003,
+        "text": "Kai Meriluoto, footballeur finlandais.",
+        "kind": "birth"
+      },
+      {
         "year": 2001,
-        "text": "Winter, chanteuse sud-coréenne.",
-        "kind": "birth"
-      },
-      {
-        "year": 2000,
-        "text": "Ekaterina Alexandrovskaïa, patineuse artistique russo-australienne († 18 juillet 2020).",
-        "kind": "birth"
-      },
-      {
-        "year": 1999,
-        "text": "Danick Martineau, humoriste et animateur de radio québécois.",
-        "kind": "birth"
-      },
-      {
-        "year": 1996,
-        "text": "Mahmoud Dahoud, footballeur germano-syrien.",
-        "kind": "birth"
-      },
-      {
-        "year": 1995,
-        "text": "Sardar Azmoun, footballeur iranien.",
-        "kind": "birth"
-      },
-      {
-        "year": 1995,
-        "text": "Bryan Róchez, footballeur hondurien.",
+        "text": "Juleisy Angulo, athlète de lancers de javelot équatorienne.",
         "kind": "birth"
       }
     ]
