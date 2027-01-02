@@ -1,24 +1,42 @@
 {
   "source": "https://www.sortiradole.fr/",
-  "fetchedAt": "2027-01-01T13:54:03.545Z",
+  "fetchedAt": "2027-01-02T12:34:31.725Z",
   "facts": [
     {
       "emoji": "🎨",
-      "title": "Ctrl + Alt + Art - Peindre le jeu vidéo",
-      "body": "Vendredi 01 janv. à Dole · Musée des Beaux-Arts.",
-      "date": "2027-01-01"
+      "title": "Un dimanche au musée - Concert classique",
+      "body": "Dimanche 03 janv. à Dole · Musée des Beaux-Arts.",
+      "date": "2027-01-03"
+    },
+    {
+      "emoji": "🎨",
+      "title": "Visite guidée - Exposition temporaire « Ctrl + Alt + Art - Peindre le jeu vidéo »",
+      "body": "Dimanche 03 janv. à Dole · Musée des Beaux-Arts.",
+      "date": "2027-01-03"
+    },
+    {
+      "emoji": "🎨",
+      "title": "Les RDV de l'Histoire de Dole : Les Vurry, un lignage dolois au service des princes de Bourgogne et de l’Eglise (XIVe-XVIe siècles)",
+      "body": "Mardi 05 janv. à Dole · Musée des Beaux-Arts.",
+      "date": "2027-01-05"
     },
     {
       "emoji": "📍",
-      "title": "Le Village de Noël",
-      "body": "Vendredi 01 janv. à Dole · Place Nationale.",
-      "date": "2027-01-01"
+      "title": "Le Bourgeois Gentilhomme",
+      "body": "Mercredi 06 janv. à Dole · La Commanderie.",
+      "date": "2027-01-06"
     },
     {
-      "emoji": "📍",
-      "title": "Bière, des ferments et des hommes",
-      "body": "Vendredi 01 janv. à Dole · Maison Natale de Louis Pasteur.",
-      "date": "2027-01-01"
+      "emoji": "🎭",
+      "title": "Mémoires dansées",
+      "body": "Jeudi 07 janv. à Dole · Théâtre municipal.",
+      "date": "2027-01-07"
+    },
+    {
+      "emoji": "👨‍👩‍👧",
+      "title": "Prévention/Eveil psychomoteur et Orthophonie",
+      "body": "Jeudi 07 janv. à Dole · Maison de la Parentalité.",
+      "date": "2027-01-07"
     },
     {
       "emoji": "🎭",
@@ -28,9 +46,45 @@
     },
     {
       "emoji": "👨‍👩‍👧",
+      "title": "Atelier Psycho-éducatif : \"quand les émotions s'affolent\"",
+      "body": "Samedi 09 janv. à Dole · Maison de la Parentalité.",
+      "date": "2027-01-09"
+    },
+    {
+      "emoji": "👨‍👩‍👧",
       "title": "Jeux en famille avec la Ludothèque du Grand Dole",
       "body": "Samedi 09 janv. à Dole · Maison de la Parentalité.",
       "date": "2027-01-09"
+    },
+    {
+      "emoji": "👨‍👩‍👧",
+      "title": "Cercles de parents",
+      "body": "Lundi 11 janv. à Dole · Maison de la Parentalité.",
+      "date": "2027-01-11"
+    },
+    {
+      "emoji": "🎶",
+      "title": "Paroles de Jazz",
+      "body": "Mardi 12 janv. à Dole · Librairie La Passerelle.",
+      "date": "2027-01-12"
+    },
+    {
+      "emoji": "🎶",
+      "title": "Auditeurs du soir - Musiques françaises",
+      "body": "Mardi 12 janv. à Dole · Théâtre municipal.",
+      "date": "2027-01-12"
+    },
+    {
+      "emoji": "👨‍👩‍👧",
+      "title": "Permanences ARA 39",
+      "body": "Mercredi 13 janv. à Dole · Maison de la Parentalité.",
+      "date": "2027-01-13"
+    },
+    {
+      "emoji": "👨‍👩‍👧",
+      "title": "Café des aidants : Autisme ou autres troubles du neurodéveloppement",
+      "body": "Mercredi 13 janv. à Dole · Maison de la Parentalité.",
+      "date": "2027-01-13"
     },
     {
       "emoji": "🎨",
@@ -39,22 +93,10 @@
       "date": "2027-01-13"
     },
     {
-      "emoji": "📍",
-      "title": "Moguiz « Coucou! »",
-      "body": "Samedi 16 janv. à Dole · La Commanderie.",
+      "emoji": "👨‍👩‍👧",
+      "title": "LA PARENDOLE : Lieu d'Accueil Enfant Parent",
+      "body": "Samedi 16 janv. à Dole · Maison de la Parentalité.",
       "date": "2027-01-16"
-    },
-    {
-      "emoji": "👨‍👩‍👧",
-      "title": "ATELIER BIENVENUE À LA RETRAITE",
-      "body": "Mardi 19 janv. à Dole · Centre Social Olympe de Gouges.",
-      "date": "2027-01-19"
-    },
-    {
-      "emoji": "👨‍👩‍👧",
-      "title": "Atelier inspiration SNOEZELEN",
-      "body": "Samedi 30 janv. à Dole · Maison de la Parentalité.",
-      "date": "2027-01-30"
     }
   ]
 }
